@@ -1,0 +1,24 @@
+
+{
+    "schema_version": "1.0",
+    "project": "CMUL8 Invoice Understanding and Extraction",
+    "frozen": true,
+    "fields": [
+        "Invoice_date",
+        "Invoice_number",
+        "total_amount",
+        "amount_due",
+        "Purchase_order",
+        "total_tax_amount",
+        "due_date"
+    ],
+    "field_count": 7,
+    "annotation_policy": {
+        "preserve_original_labels": true,
+        "preserve_multiple_occurrences": true,
+        "missing_fields": "Treat as absent ground truth, not extraction errors",
+        "missing_key_bbox": "Retain valid value annotation; do not fabricate key coordinates",
+        "missing_value_bbox": "Exclude affected value from bbox-based supervision",
+        "multi_page_documents": "Process page by page and retain page references"
+    }
+}
