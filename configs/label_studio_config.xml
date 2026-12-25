@@ -1,0 +1,14 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="true"/>
+  <RectangleLabels name="field" toName="image" choice="single">
+    <Label value="invoice_number" background="#1f77b4"/>
+    <Label value="purchase_order_number" background="#ff7f0e"/>
+    <Label value="invoice_date" background="#2ca02c"/>
+    <Label value="due_date" background="#d62728"/>
+    <Label value="amount_due" background="#9467bd"/>
+    <Label value="total_amount" background="#8c564b"/>
+    <Label value="total_tax" background="#e377c2"/>
+  </RectangleLabels>
+  <TextArea name="field_value" toName="image" perRegion="true" editable="true"
+            rows="1" placeholder="Enter or correct the extracted value"/>
+</View>

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8.local/schemas/extraction.schema.json",
+  "title": "CMUL8 document extraction record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "filename",
+    "fileurl",
+    "fields"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "filename": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fileurl": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "invoice_number",
+        "purchase_order_number",
+        "invoice_date",
+        "due_date",
+        "amount_due",
+        "total_amount",
+        "total_tax"
+      ],
+      "properties": {
+        "invoice_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "purchase_order_number": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "invoice_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "due_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "amount_due": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_amount": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_tax": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

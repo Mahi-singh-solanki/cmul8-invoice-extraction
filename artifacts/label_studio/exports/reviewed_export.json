@@ -1,0 +1,1583 @@
+[
+  {
+    "id": 6,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.02064896755162,
+              "y": 3.339517625231911,
+              "width": 19.410029498525073,
+              "height": 1.7625231910946195,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            },
+            "id": "fgwd0023__invoice_number__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.02064896755162,
+              "y": 3.339517625231911,
+              "width": 19.410029498525073,
+              "height": 1.7625231910946195,
+              "rotation": 0,
+              "text": [
+                "6316"
+              ]
+            },
+            "id": "fgwd0023__invoice_number__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.02064896755162,
+              "y": 27.27272727272727,
+              "width": 31.740412979351035,
+              "height": 1.8089053803339517,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            },
+            "id": "fgwd0023__invoice_date__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 47.02064896755162,
+              "y": 27.27272727272727,
+              "width": 31.740412979351035,
+              "height": 1.8089053803339517,
+              "rotation": 0,
+              "text": [
+                "FEBRUARY 1 1997"
+              ]
+            },
+            "id": "fgwd0023__invoice_date__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.19017724327459,
+              "y": 43.24786324786325,
+              "width": 7.3926833572851365,
+              "height": 2.7350427350427324,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            },
+            "id": "HECqZftvKV",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "manual"
+          },
+          {
+            "original_width": 1695,
+            "original_height": 2156,
+            "image_rotation": 0,
+            "value": {
+              "x": 87.19017724327459,
+              "y": 43.24786324786325,
+              "width": 7.3926833572851365,
+              "height": 2.7350427350427324,
+              "rotation": 0,
+              "text": [
+                "$3,000."
+              ]
+            },
+            "id": "HECqZftvKV",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "manual"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-25T11:40:09.270229Z",
+        "updated_at": "2026-12-25T11:40:09.270229Z",
+        "draft_created_at": "2026-12-25T11:39:44.710365Z",
+        "lead_time": 49.174,
+        "prediction": {
+          "id": 518,
+          "result": [
+            {
+              "id": "fgwd0023__invoice_number__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1695,
+              "original_height": 2156,
+              "image_rotation": 0,
+              "value": {
+                "x": 47.02064896755162,
+                "y": 3.339517625231911,
+                "width": 19.410029498525073,
+                "height": 1.7625231910946195,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_number"
+                ]
+              }
+            },
+            {
+              "id": "fgwd0023__invoice_number__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "6316"
+                ],
+                "x": 47.02064896755162,
+                "y": 3.339517625231911,
+                "width": 19.410029498525073,
+                "height": 1.7625231910946195,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "fgwd0023__invoice_date__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1695,
+              "original_height": 2156,
+              "image_rotation": 0,
+              "value": {
+                "x": 47.02064896755162,
+                "y": 27.27272727272727,
+                "width": 31.740412979351035,
+                "height": 1.8089053803339517,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_date"
+                ]
+              }
+            },
+            {
+              "id": "fgwd0023__invoice_date__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "FEBRUARY 1 1997"
+                ],
+                "x": 47.02064896755162,
+                "y": 27.27272727272727,
+                "width": 31.740412979351035,
+                "height": 1.8089053803339517,
+                "rotation": 0
+              }
+            }
+          ],
+          "model_version": "cmul8-rule-based-v1",
+          "created_ago": "34\u00a0minutes",
+          "score": 0.0,
+          "cluster": null,
+          "neighbors": null,
+          "mislabeling": 0.0,
+          "created_at": "2026-12-25T11:05:39.326558Z",
+          "updated_at": "2026-12-25T11:05:39.326558Z",
+          "model": null,
+          "model_run": null,
+          "task": 6,
+          "project": 1
+        },
+        "result_count": 3,
+        "unique_id": "6a45962d-8c87-4bd5-a212-02357996ba67",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": 518,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "bcff048d-tasks.json",
+    "drafts": [],
+    "predictions": [
+      518
+    ],
+    "data": {
+      "image": "/data/local-files/?d=artifacts/label_studio/images/fgwd0023_page_001.png",
+      "document_id": "fgwd0023",
+      "page": 1
+    },
+    "meta": {},
+    "created_at": "2026-12-25T11:05:39.304559Z",
+    "updated_at": "2026-12-25T11:40:09.348239Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 17,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.6189917936694,
+              "y": 29.153463105477588,
+              "width": 6.096131301289566,
+              "height": 1.4938886373924853,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            },
+            "id": "fmjb0108__purchase_order_number__p1__003",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction-changed"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.6189917936694,
+              "y": 29.153463105477588,
+              "width": 6.096131301289566,
+              "height": 1.4938886373924853,
+              "rotation": 0,
+              "text": [
+                "30052"
+              ]
+            },
+            "id": "fmjb0108__purchase_order_number__p1__003",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction-changed"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.316529894490035,
+              "y": 28.92711634223631,
+              "width": 9.964830011723329,
+              "height": 1.7202354006337708,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            },
+            "id": "fmjb0108__purchase_order_number__p1__004",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.316529894490035,
+              "y": 28.92711634223631,
+              "width": 9.964830011723329,
+              "height": 1.7202354006337708,
+              "rotation": 0,
+              "text": [
+                "032070001"
+              ]
+            },
+            "id": "fmjb0108__purchase_order_number__p1__004",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.42203985932005,
+              "y": 15.119963784517882,
+              "width": 8.73388042203986,
+              "height": 1.131733816206428,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            },
+            "id": "fmjb0108__invoice_date__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 80.42203985932005,
+              "y": 15.119963784517882,
+              "width": 8.73388042203986,
+              "height": 1.131733816206428,
+              "rotation": 0,
+              "text": [
+                "04/20/90"
+              ]
+            },
+            "id": "fmjb0108__invoice_date__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.6189917936694,
+              "y": 29.153463105477588,
+              "width": 6.096131301289566,
+              "height": 1.4938886373924853,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            },
+            "id": "fmjb0108__amount_due__p1__002",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1706,
+            "original_height": 2209,
+            "image_rotation": 0,
+            "value": {
+              "x": 24.6189917936694,
+              "y": 29.153463105477588,
+              "width": 6.096131301289566,
+              "height": 1.4938886373924853,
+              "rotation": 0,
+              "text": [
+                "30052"
+              ]
+            },
+            "id": "fmjb0108__amount_due__p1__002",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-25T11:20:47.930318Z",
+        "updated_at": "2026-12-25T11:20:47.930318Z",
+        "draft_created_at": "2026-12-25T11:18:46.189725Z",
+        "lead_time": 145.775,
+        "prediction": {
+          "id": 529,
+          "result": [
+            {
+              "id": "fmjb0108__purchase_order_number__p1__003",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1706,
+              "original_height": 2209,
+              "image_rotation": 0,
+              "value": {
+                "x": 24.6189917936694,
+                "y": 29.153463105477588,
+                "width": 6.096131301289566,
+                "height": 1.4938886373924853,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "purchase_order_number"
+                ]
+              }
+            },
+            {
+              "id": "fmjb0108__purchase_order_number__p1__003",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "30052"
+                ],
+                "x": 24.6189917936694,
+                "y": 29.153463105477588,
+                "width": 6.096131301289566,
+                "height": 1.4938886373924853,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "fmjb0108__purchase_order_number__p1__004",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1706,
+              "original_height": 2209,
+              "image_rotation": 0,
+              "value": {
+                "x": 10.316529894490035,
+                "y": 28.92711634223631,
+                "width": 9.964830011723329,
+                "height": 1.7202354006337708,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "purchase_order_number"
+                ]
+              }
+            },
+            {
+              "id": "fmjb0108__purchase_order_number__p1__004",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "032070001"
+                ],
+                "x": 10.316529894490035,
+                "y": 28.92711634223631,
+                "width": 9.964830011723329,
+                "height": 1.7202354006337708,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "fmjb0108__invoice_date__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1706,
+              "original_height": 2209,
+              "image_rotation": 0,
+              "value": {
+                "x": 80.42203985932005,
+                "y": 15.119963784517882,
+                "width": 8.73388042203986,
+                "height": 1.131733816206428,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_date"
+                ]
+              }
+            },
+            {
+              "id": "fmjb0108__invoice_date__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "04/20/90"
+                ],
+                "x": 80.42203985932005,
+                "y": 15.119963784517882,
+                "width": 8.73388042203986,
+                "height": 1.131733816206428,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "fmjb0108__amount_due__p1__002",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1706,
+              "original_height": 2209,
+              "image_rotation": 0,
+              "value": {
+                "x": 24.6189917936694,
+                "y": 29.153463105477588,
+                "width": 6.096131301289566,
+                "height": 1.4938886373924853,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "amount_due"
+                ]
+              }
+            },
+            {
+              "id": "fmjb0108__amount_due__p1__002",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "30052"
+                ],
+                "x": 24.6189917936694,
+                "y": 29.153463105477588,
+                "width": 6.096131301289566,
+                "height": 1.4938886373924853,
+                "rotation": 0
+              }
+            }
+          ],
+          "model_version": "cmul8-rule-based-v1",
+          "created_ago": "15\u00a0minutes",
+          "score": 0.0,
+          "cluster": null,
+          "neighbors": null,
+          "mislabeling": 0.0,
+          "created_at": "2026-12-25T11:05:39.327558Z",
+          "updated_at": "2026-12-25T11:05:39.327558Z",
+          "model": null,
+          "model_run": null,
+          "task": 17,
+          "project": 1
+        },
+        "result_count": 4,
+        "unique_id": "8e65882c-a45e-4039-9a98-1238546f67a7",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 17,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": 529,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "bcff048d-tasks.json",
+    "drafts": [],
+    "predictions": [
+      529
+    ],
+    "data": {
+      "image": "/data/local-files/?d=artifacts/label_studio/images/fmjb0108_page_001.png",
+      "document_id": "fmjb0108",
+      "page": 1
+    },
+    "meta": {},
+    "created_at": "2026-12-25T11:05:39.304559Z",
+    "updated_at": "2026-12-25T11:20:48.014279Z",
+    "allow_skip": true,
+    "inner_id": 17,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 64,
+    "annotations": [
+      {
+        "id": 4,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.297872340425535,
+              "y": 15.530303030303031,
+              "width": 13.238770685579196,
+              "height": 1.0416666666666665,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            },
+            "id": "gxbd0006__invoice_number__p1__002",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 63.297872340425535,
+              "y": 15.530303030303031,
+              "width": 13.238770685579196,
+              "height": 1.0416666666666665,
+              "rotation": 0,
+              "text": [
+                "PR12-018901"
+              ]
+            },
+            "id": "gxbd0006__invoice_number__p1__002",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.520094562647754,
+              "y": 15.293560606060606,
+              "width": 14.775413711583923,
+              "height": 1.4678030303030303,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            },
+            "id": "gxbd0006__invoice_date__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 10.520094562647754,
+              "y": 15.293560606060606,
+              "width": 14.775413711583923,
+              "height": 1.4678030303030303,
+              "rotation": 0,
+              "text": [
+                "DEC14 01"
+              ]
+            },
+            "id": "gxbd0006__invoice_date__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.26713947990544,
+              "y": 16.677107614607614,
+              "width": 6.146572104018912,
+              "height": 1.0312257187257186,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            },
+            "id": "gxbd0006__due_date__p1__003",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction-changed"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 19.26713947990544,
+              "y": 16.677107614607614,
+              "width": 6.146572104018912,
+              "height": 1.0312257187257186,
+              "rotation": 0,
+              "text": [
+                "JAN 03/02"
+              ]
+            },
+            "id": "gxbd0006__due_date__p1__003",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction-changed"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 33.03782505910166,
+              "y": 35.60606060606061,
+              "width": 21.926713947990546,
+              "height": 1.6098484848484849,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            },
+            "id": "gxbd0006__total_amount__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 33.03782505910166,
+              "y": 35.60606060606061,
+              "width": 21.926713947990546,
+              "height": 1.6098484848484849,
+              "rotation": 0,
+              "text": [
+                "2 020 00"
+              ]
+            },
+            "id": "gxbd0006__total_amount__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.56737588652481,
+              "y": 33.85416666666667,
+              "width": 5.851063829787234,
+              "height": 1.0416666666666665,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            },
+            "id": "gxbd0006__total_amount__p1__002",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 1692,
+            "original_height": 2112,
+            "image_rotation": 0,
+            "value": {
+              "x": 70.56737588652481,
+              "y": 33.85416666666667,
+              "width": 5.851063829787234,
+              "height": 1.0416666666666665,
+              "rotation": 0,
+              "text": [
+                "2820.00"
+              ]
+            },
+            "id": "gxbd0006__total_amount__p1__002",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-25T11:38:50.795293Z",
+        "updated_at": "2026-12-25T11:38:50.795293Z",
+        "draft_created_at": null,
+        "lead_time": 17.175,
+        "prediction": {
+          "id": 576,
+          "result": [
+            {
+              "id": "gxbd0006__invoice_number__p1__002",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1692,
+              "original_height": 2112,
+              "image_rotation": 0,
+              "value": {
+                "x": 63.297872340425535,
+                "y": 15.530303030303031,
+                "width": 13.238770685579196,
+                "height": 1.0416666666666665,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_number"
+                ]
+              }
+            },
+            {
+              "id": "gxbd0006__invoice_number__p1__002",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "PR12-018901"
+                ],
+                "x": 63.297872340425535,
+                "y": 15.530303030303031,
+                "width": 13.238770685579196,
+                "height": 1.0416666666666665,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxbd0006__invoice_date__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1692,
+              "original_height": 2112,
+              "image_rotation": 0,
+              "value": {
+                "x": 10.520094562647754,
+                "y": 15.293560606060606,
+                "width": 14.775413711583923,
+                "height": 1.4678030303030303,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_date"
+                ]
+              }
+            },
+            {
+              "id": "gxbd0006__invoice_date__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "DEC14 01"
+                ],
+                "x": 10.520094562647754,
+                "y": 15.293560606060606,
+                "width": 14.775413711583923,
+                "height": 1.4678030303030303,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxbd0006__due_date__p1__003",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1692,
+              "original_height": 2112,
+              "image_rotation": 0,
+              "value": {
+                "x": 19.26713947990544,
+                "y": 16.335227272727273,
+                "width": 6.1465721040189125,
+                "height": 1.3731060606060606,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "due_date"
+                ]
+              }
+            },
+            {
+              "id": "gxbd0006__due_date__p1__003",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "JAN 03/02"
+                ],
+                "x": 19.26713947990544,
+                "y": 16.335227272727273,
+                "width": 6.1465721040189125,
+                "height": 1.3731060606060606,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxbd0006__total_amount__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1692,
+              "original_height": 2112,
+              "image_rotation": 0,
+              "value": {
+                "x": 33.03782505910166,
+                "y": 35.60606060606061,
+                "width": 21.926713947990546,
+                "height": 1.6098484848484849,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "total_amount"
+                ]
+              }
+            },
+            {
+              "id": "gxbd0006__total_amount__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "2 020 00"
+                ],
+                "x": 33.03782505910166,
+                "y": 35.60606060606061,
+                "width": 21.926713947990546,
+                "height": 1.6098484848484849,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxbd0006__total_amount__p1__002",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 1692,
+              "original_height": 2112,
+              "image_rotation": 0,
+              "value": {
+                "x": 70.56737588652481,
+                "y": 33.85416666666667,
+                "width": 5.851063829787234,
+                "height": 1.0416666666666665,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "total_amount"
+                ]
+              }
+            },
+            {
+              "id": "gxbd0006__total_amount__p1__002",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "2820.00"
+                ],
+                "x": 70.56737588652481,
+                "y": 33.85416666666667,
+                "width": 5.851063829787234,
+                "height": 1.0416666666666665,
+                "rotation": 0
+              }
+            }
+          ],
+          "model_version": "cmul8-rule-based-v1",
+          "created_ago": "33\u00a0minutes",
+          "score": 0.0,
+          "cluster": null,
+          "neighbors": null,
+          "mislabeling": 0.0,
+          "created_at": "2026-12-25T11:05:39.329559Z",
+          "updated_at": "2026-12-25T11:05:39.329559Z",
+          "model": null,
+          "model_run": null,
+          "task": 64,
+          "project": 1
+        },
+        "result_count": 5,
+        "unique_id": "0eea80ba-c7c3-4c08-acbf-90da15caa579",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 64,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": 576,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "bcff048d-tasks.json",
+    "drafts": [],
+    "predictions": [
+      576
+    ],
+    "data": {
+      "image": "/data/local-files/?d=artifacts/label_studio/images/gxbd0006_page_001.png",
+      "document_id": "gxbd0006",
+      "page": 1
+    },
+    "meta": {},
+    "created_at": "2026-12-25T11:05:39.308563Z",
+    "updated_at": "2026-12-25T11:38:50.878072Z",
+    "allow_skip": true,
+    "inner_id": 64,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 68,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 2537,
+            "original_height": 3287,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.84193929838392,
+              "y": 19.47064192272589,
+              "width": 10.051241623965314,
+              "height": 1.1560693641618496,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            },
+            "id": "gxlh0027__purchase_order_number__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 2537,
+            "original_height": 3287,
+            "image_rotation": 0,
+            "value": {
+              "x": 72.84193929838392,
+              "y": 19.47064192272589,
+              "width": 10.051241623965314,
+              "height": 1.1560693641618496,
+              "rotation": 0,
+              "text": [
+                "1301-5201"
+              ]
+            },
+            "id": "gxlh0027__purchase_order_number__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 2537,
+            "original_height": 3287,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.7311785573512,
+              "y": 56.55613020991785,
+              "width": 7.765076862435947,
+              "height": 1.1560693641618496,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            },
+            "id": "gxlh0027__amount_due__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 2537,
+            "original_height": 3287,
+            "image_rotation": 0,
+            "value": {
+              "x": 85.7311785573512,
+              "y": 56.55613020991785,
+              "width": 7.765076862435947,
+              "height": 1.1560693641618496,
+              "rotation": 0,
+              "text": [
+                "1905.88"
+              ]
+            },
+            "id": "gxlh0027__amount_due__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-25T11:25:22.353541Z",
+        "updated_at": "2026-12-25T11:25:22.353541Z",
+        "draft_created_at": "2026-12-25T11:25:21.468098Z",
+        "lead_time": 31.985,
+        "prediction": {
+          "id": 580,
+          "result": [
+            {
+              "id": "gxlh0027__invoice_number__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2537,
+              "original_height": 3287,
+              "image_rotation": 0,
+              "value": {
+                "x": 61.962948364209694,
+                "y": 16.458777000304227,
+                "width": 20.10248324793063,
+                "height": 1.3386066321874048,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_number"
+                ]
+              }
+            },
+            {
+              "id": "gxlh0027__invoice_number__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "InvoiceDate: 09/30/90"
+                ],
+                "x": 61.962948364209694,
+                "y": 16.458777000304227,
+                "width": 20.10248324793063,
+                "height": 1.3386066321874048,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxlh0027__purchase_order_number__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2537,
+              "original_height": 3287,
+              "image_rotation": 0,
+              "value": {
+                "x": 72.84193929838392,
+                "y": 19.47064192272589,
+                "width": 10.051241623965314,
+                "height": 1.1560693641618496,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "purchase_order_number"
+                ]
+              }
+            },
+            {
+              "id": "gxlh0027__purchase_order_number__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "1301-5201"
+                ],
+                "x": 72.84193929838392,
+                "y": 19.47064192272589,
+                "width": 10.051241623965314,
+                "height": 1.1560693641618496,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxlh0027__invoice_date__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2537,
+              "original_height": 3287,
+              "image_rotation": 0,
+              "value": {
+                "x": 64.01261332282223,
+                "y": 17.91907514450867,
+                "width": 17.934568387859677,
+                "height": 1.3386066321874048,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_date"
+                ]
+              }
+            },
+            {
+              "id": "gxlh0027__invoice_date__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "08/29/90"
+                ],
+                "x": 64.01261332282223,
+                "y": 17.91907514450867,
+                "width": 17.934568387859677,
+                "height": 1.3386066321874048,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "gxlh0027__amount_due__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2537,
+              "original_height": 3287,
+              "image_rotation": 0,
+              "value": {
+                "x": 85.7311785573512,
+                "y": 56.55613020991785,
+                "width": 7.765076862435947,
+                "height": 1.1560693641618496,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "amount_due"
+                ]
+              }
+            },
+            {
+              "id": "gxlh0027__amount_due__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "1905.88"
+                ],
+                "x": 85.7311785573512,
+                "y": 56.55613020991785,
+                "width": 7.765076862435947,
+                "height": 1.1560693641618496,
+                "rotation": 0
+              }
+            }
+          ],
+          "model_version": "cmul8-rule-based-v1",
+          "created_ago": "19\u00a0minutes",
+          "score": 0.0,
+          "cluster": null,
+          "neighbors": null,
+          "mislabeling": 0.0,
+          "created_at": "2026-12-25T11:05:39.329559Z",
+          "updated_at": "2026-12-25T11:05:39.329559Z",
+          "model": null,
+          "model_run": null,
+          "task": 68,
+          "project": 1
+        },
+        "result_count": 2,
+        "unique_id": "8dbb3524-68a7-4d1d-a093-40db2687f2d2",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 68,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": 580,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "bcff048d-tasks.json",
+    "drafts": [],
+    "predictions": [
+      580
+    ],
+    "data": {
+      "image": "/data/local-files/?d=artifacts/label_studio/images/gxlh0027_page_001.png",
+      "document_id": "gxlh0027",
+      "page": 1
+    },
+    "meta": {},
+    "created_at": "2026-12-25T11:05:39.308563Z",
+    "updated_at": "2026-12-25T11:25:22.434784Z",
+    "allow_skip": true,
+    "inner_id": 68,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 101,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 1,
+        "result": [
+          {
+            "original_width": 2482,
+            "original_height": 3215,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.77115229653505,
+              "y": 13.21928460342146,
+              "width": 6.244963738920226,
+              "height": 1.4618973561430793,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            },
+            "id": "jygm0045__invoice_number__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 2482,
+            "original_height": 3215,
+            "image_rotation": 0,
+            "value": {
+              "x": 73.77115229653505,
+              "y": 13.21928460342146,
+              "width": 6.244963738920226,
+              "height": 1.4618973561430793,
+              "rotation": 0,
+              "text": [
+                "80717"
+              ]
+            },
+            "id": "jygm0045__invoice_number__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction"
+          },
+          {
+            "original_width": 2482,
+            "original_height": 3215,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.82514101531024,
+              "y": 43.950233281493,
+              "width": 7.332796132151491,
+              "height": 1.4618973561430793,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            },
+            "id": "jygm0045__amount_due__p1__001",
+            "from_name": "field",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "origin": "prediction-changed"
+          },
+          {
+            "original_width": 2482,
+            "original_height": 3215,
+            "image_rotation": 0,
+            "value": {
+              "x": 86.82514101531024,
+              "y": 43.950233281493,
+              "width": 7.332796132151491,
+              "height": 1.4618973561430793,
+              "rotation": 0,
+              "text": [
+                "523.00",
+                ""
+              ]
+            },
+            "id": "jygm0045__amount_due__p1__001",
+            "from_name": "field_value",
+            "to_name": "image",
+            "type": "textarea",
+            "origin": "prediction-changed"
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-25T11:34:40.971890Z",
+        "updated_at": "2026-12-25T11:36:18.048855Z",
+        "draft_created_at": "2026-12-25T11:28:06.583022Z",
+        "lead_time": 445.819,
+        "prediction": {
+          "id": 613,
+          "result": [
+            {
+              "id": "jygm0045__invoice_number__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2482,
+              "original_height": 3215,
+              "image_rotation": 0,
+              "value": {
+                "x": 73.77115229653505,
+                "y": 13.21928460342146,
+                "width": 6.244963738920226,
+                "height": 1.4618973561430793,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "invoice_number"
+                ]
+              }
+            },
+            {
+              "id": "jygm0045__invoice_number__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "80717"
+                ],
+                "x": 73.77115229653505,
+                "y": 13.21928460342146,
+                "width": 6.244963738920226,
+                "height": 1.4618973561430793,
+                "rotation": 0
+              }
+            },
+            {
+              "id": "jygm0045__amount_due__p1__001",
+              "from_name": "field",
+              "to_name": "image",
+              "type": "rectanglelabels",
+              "original_width": 2482,
+              "original_height": 3215,
+              "image_rotation": 0,
+              "value": {
+                "x": 86.82514101531024,
+                "y": 43.950233281493,
+                "width": 7.332796132151491,
+                "height": 1.4618973561430793,
+                "rotation": 0,
+                "rectanglelabels": [
+                  "amount_due"
+                ]
+              }
+            },
+            {
+              "id": "jygm0045__amount_due__p1__001",
+              "from_name": "field_value",
+              "to_name": "image",
+              "type": "textarea",
+              "value": {
+                "text": [
+                  "525.00"
+                ],
+                "x": 86.82514101531024,
+                "y": 43.950233281493,
+                "width": 7.332796132151491,
+                "height": 1.4618973561430793,
+                "rotation": 0
+              }
+            }
+          ],
+          "model_version": "cmul8-rule-based-v1",
+          "created_ago": "29\u00a0minutes",
+          "score": 0.0,
+          "cluster": null,
+          "neighbors": null,
+          "mislabeling": 0.0,
+          "created_at": "2026-12-25T11:05:39.332562Z",
+          "updated_at": "2026-12-25T11:05:39.332562Z",
+          "model": null,
+          "model_run": null,
+          "task": 101,
+          "project": 1
+        },
+        "result_count": 2,
+        "unique_id": "4d6452f0-4c97-4ce9-bbda-5d06b39177dc",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 101,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "file_upload": "bcff048d-tasks.json",
+    "drafts": [],
+    "predictions": [
+      613
+    ],
+    "data": {
+      "image": "/data/local-files/?d=artifacts/label_studio/images/jygm0045_page_001.png",
+      "document_id": "jygm0045",
+      "page": 1
+    },
+    "meta": {},
+    "created_at": "2026-12-25T11:05:39.309558Z",
+    "updated_at": "2026-12-25T11:36:18.196071Z",
+    "allow_skip": true,
+    "inner_id": 101,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 1,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  }
+]
