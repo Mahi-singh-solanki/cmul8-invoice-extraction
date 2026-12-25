@@ -1,19 +1,23 @@
-
 import csv
 import json
-import sys
 from pathlib import Path
 from collections import Counter
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-OCR_DIR = PROJECT_ROOT / "artifacts/development/ocr/paddleocr"
-REPORT_DIR = PROJECT_ROOT / "reports/evaluation/paddleocr"
+SPLIT = "test"
 
-# Import the existing evaluation logic.
-from cmul8_invoice_extraction.evaluation.evaluate_extraction import (
+OCR_DIR = (
+    PROJECT_ROOT / "artifacts" / SPLIT / "ocr" / "paddleocr"
+)
+
+REPORT_DIR = (
+    PROJECT_ROOT / "reports" / "evaluation" / SPLIT / "final"
+)
+
+from src.cmul8_invoice_extraction.evaluation.evaluate_extraction import (
     FIELDS,
-    load_train_ids,
+    load_document_ids,
     evaluate_document,
     load_json,
 )
@@ -160,7 +164,7 @@ def write_summary_csv(path, summary):
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    document_ids = load_train_ids()
+    document_ids = load_document_ids(SPLIT)
 
     all_details = []
     failed_documents = []

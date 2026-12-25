@@ -1,0 +1,36 @@
+{
+    "document_id": "szkp0031",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    2136,
+                    741,
+                    2856,
+                    785
+                ],
+                "value": "202",
+                "value_box": [
+                    2354,
+                    839,
+                    2692,
+                    883
+                ],
+                "confidence": 98.44,
+                "page": 1,
+                "label_confidence": 95.01,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.96
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

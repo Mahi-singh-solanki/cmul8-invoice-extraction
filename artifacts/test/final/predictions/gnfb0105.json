@@ -1,0 +1,129 @@
+{
+    "document_id": "gnfb0105",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1006,
+                    591,
+                    1128,
+                    615
+                ],
+                "value": "00444",
+                "value_box": [
+                    1239,
+                    588,
+                    1331,
+                    618
+                ],
+                "confidence": 99.6,
+                "page": 1,
+                "label_confidence": 99.59,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.64
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INV NO",
+                "label_box": [
+                    1131,
+                    1604,
+                    1215,
+                    1636
+                ],
+                "value": "C0444",
+                "value_box": [
+                    1268,
+                    1597,
+                    1407,
+                    1643
+                ],
+                "confidence": 77.39,
+                "page": 1,
+                "label_confidence": 92.28,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.67
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INV NO",
+                "label_box": [
+                    735,
+                    1560,
+                    824,
+                    1593
+                ],
+                "value": "6 -/6-88",
+                "value_box": [
+                    873,
+                    1598,
+                    1026,
+                    1638
+                ],
+                "confidence": 76.32,
+                "page": 1,
+                "label_confidence": 78.56,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 72.75
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INV NO",
+                "label_box": [
+                    317,
+                    1501,
+                    407,
+                    1540
+                ],
+                "value": "J4 040.30",
+                "value_box": [
+                    462,
+                    1584,
+                    653,
+                    1629
+                ],
+                "confidence": 75.19,
+                "page": 1,
+                "label_confidence": 90.16,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 71.27
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INV DATE",
+                "label_box": [
+                    1131,
+                    1645,
+                    1233,
+                    1676
+                ],
+                "value": "6-4-88",
+                "value_box": [
+                    862,
+                    1727,
+                    1026,
+                    1765
+                ],
+                "confidence": 92.58,
+                "page": 1,
+                "label_confidence": 90.49,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 76.29
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

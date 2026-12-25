@@ -1,0 +1,60 @@
+{
+    "document_id": "mlbd0006",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    934,
+                    233,
+                    1046,
+                    255
+                ],
+                "value": "PR09011327",
+                "value_box": [
+                    1073,
+                    226,
+                    1263,
+                    260
+                ],
+                "confidence": 99.79,
+                "page": 1,
+                "label_confidence": 94.2,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.15
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    994,
+                    517,
+                    1159,
+                    548
+                ],
+                "value": "20026",
+                "value_box": [
+                    994,
+                    517,
+                    1159,
+                    548
+                ],
+                "confidence": 96.03,
+                "page": 1,
+                "label_confidence": 96.03,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.22
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

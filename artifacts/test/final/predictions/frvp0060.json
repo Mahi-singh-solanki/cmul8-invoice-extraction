@@ -1,0 +1,60 @@
+{
+    "document_id": "frvp0060",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1157,
+                    979,
+                    1456,
+                    1049
+                ],
+                "value": "S040004",
+                "value_box": [
+                    1157,
+                    979,
+                    1456,
+                    1049
+                ],
+                "confidence": 96.02,
+                "page": 1,
+                "label_confidence": 96.02,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.21
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1132,
+                    1044,
+                    1511,
+                    1116
+                ],
+                "value": "04/15/1993",
+                "value_box": [
+                    1132,
+                    1044,
+                    1511,
+                    1116
+                ],
+                "confidence": 98.62,
+                "page": 1,
+                "label_confidence": 98.62,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.03
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

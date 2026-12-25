@@ -1,0 +1,84 @@
+{
+    "document_id": "fmcw0012",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    828,
+                    414,
+                    1181,
+                    444
+                ],
+                "value": "CO 06",
+                "value_box": [
+                    828,
+                    414,
+                    1181,
+                    444
+                ],
+                "confidence": 90.98,
+                "page": 1,
+                "label_confidence": 90.98,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.69
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    824,
+                    444,
+                    1199,
+                    484
+                ],
+                "value": "3/27/98",
+                "value_box": [
+                    824,
+                    444,
+                    1199,
+                    484
+                ],
+                "confidence": 98.8,
+                "page": 1,
+                "label_confidence": 98.8,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.16
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    733,
+                    1777,
+                    923,
+                    1822
+                ],
+                "value": "2070873341",
+                "value_box": [
+                    1445,
+                    1637,
+                    1485,
+                    1846
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 98.38,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 84.77
+            }
+        ]
+    }
+}

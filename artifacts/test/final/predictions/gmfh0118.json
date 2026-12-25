@@ -1,0 +1,60 @@
+{
+    "document_id": "gmfh0118",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1175,
+                    601,
+                    1316,
+                    624
+                ],
+                "value": "330528",
+                "value_box": [
+                    1188,
+                    643,
+                    1311,
+                    673
+                ],
+                "confidence": 99.72,
+                "page": 1,
+                "label_confidence": 90.73,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.7
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    1305,
+                    601,
+                    1493,
+                    622
+                ],
+                "value": "10",
+                "value_box": [
+                    1322,
+                    645,
+                    1365,
+                    671
+                ],
+                "confidence": 96.74,
+                "page": 1,
+                "label_confidence": 89.9,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.35
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

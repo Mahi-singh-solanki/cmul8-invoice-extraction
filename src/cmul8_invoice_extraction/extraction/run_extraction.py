@@ -1,4 +1,5 @@
 
+import argparse
 import json
 from pathlib import Path
 
@@ -7,38 +8,40 @@ from src.cmul8_invoice_extraction.extraction.label_value_extractor import (
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-
-OCR_DIR = PROJECT_ROOT / "artifacts" / "development" / "ocr" / "paddleocr"
 MANIFEST_PATH = PROJECT_ROOT / "data" / "splits" / "assignment_split.json"
-OUTPUT_DIR = PROJECT_ROOT / "artifacts" / "development" / "predictions" / "paddleocr"
 
 
-def load_train_ids():
+def load_document_ids(split):
     with MANIFEST_PATH.open("r", encoding="utf-8") as file:
         manifest = json.load(file)
 
-    train_ids = manifest["train_document_ids"]
-    test_ids = set(manifest["test_document_ids"])
+    if split == "development":
+        ids = manifest["train_document_ids"]
+        expected = 200
+    elif split == "test":
+        ids = manifest["test_document_ids"]
+        expected = 150
+    else:
+        raise ValueError("Split must be development or test")
 
-    if len(train_ids) != 200 or len(set(train_ids)) != 200:
-        raise ValueError("Invalid development split.")
+    if len(ids) != expected or len(set(ids)) != expected:
+        raise ValueError(f"Invalid {split} split")
 
-    if set(train_ids) & test_ids:
-        raise ValueError("Train/test overlap detected.")
-
-    return train_ids
+    return ids
 
 
-def run_extraction():
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+def run_extraction(split, ocr_dir, output_dir):
+    ocr_dir = Path(ocr_dir)
+    output_dir = Path(output_dir)
 
-    train_ids = load_train_ids()
+    document_ids = load_document_ids(split)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     successful = 0
     failed = []
 
-    for index, document_id in enumerate(train_ids, start=1):
-        ocr_path = OCR_DIR / f"{document_id}.json"
+    for index, document_id in enumerate(document_ids, start=1):
+        ocr_path = ocr_dir / f"{document_id}.json"
 
         if not ocr_path.exists():
             failed.append({
@@ -58,43 +61,58 @@ def run_extraction():
                 "predictions": predictions,
             }
 
-            output_path = OUTPUT_DIR / f"{document_id}.json"
+            output_path = output_dir / f"{document_id}.json"
 
             with output_path.open("w", encoding="utf-8") as file:
                 json.dump(output, file, indent=4, ensure_ascii=False)
 
             successful += 1
+            status = "SUCCESS"
 
         except Exception as error:
             failed.append({
                 "document_id": document_id,
                 "error": str(error),
             })
+            status = "FAILED"
 
-        print(
-            f"[{index}/200] {document_id} "
-            f"- {'SUCCESS' if document_id not in {
-                item['document_id'] for item in failed
-            } else 'FAILED'}"
-        )
+        print(f"[{index}/{len(document_ids)}] {document_id} - {status}")
 
     summary = {
-        "expected_documents": 200,
+        "split": split,
+        "expected_documents": len(document_ids),
         "successful_documents": successful,
         "failed_documents": failed,
     }
 
-    summary_path = OUTPUT_DIR / "batch_summary.json"
+    summary_path = output_dir / "batch_summary.json"
 
     with summary_path.open("w", encoding="utf-8") as file:
         json.dump(summary, file, indent=4)
 
     print("\n========== EXTRACTION SUMMARY ==========")
-    print(f"Expected documents: {200}")
+    print(f"Expected: {len(document_ids)}")
     print(f"Successful: {successful}")
     print(f"Failed: {len(failed)}")
-    print(f"Output directory: {OUTPUT_DIR}")
+    print(f"Output: {output_dir}")
 
 
 if __name__ == "__main__":
-    run_extraction()
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--split",
+        choices=["development", "test"],
+        default="development",
+    )
+
+    parser.add_argument("--ocr-dir", type=Path, required=True)
+    parser.add_argument("--output-dir", type=Path, required=True)
+
+    args = parser.parse_args()
+
+    run_extraction(
+        split=args.split,
+        ocr_dir=args.ocr_dir,
+        output_dir=args.output_dir,
+    )

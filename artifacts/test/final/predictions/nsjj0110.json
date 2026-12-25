@@ -1,0 +1,36 @@
+{
+    "document_id": "nsjj0110",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    83,
+                    1141,
+                    371,
+                    1171
+                ],
+                "value": "2850.00",
+                "value_box": [
+                    1368,
+                    1136,
+                    1539,
+                    1168
+                ],
+                "confidence": 99.44,
+                "page": 1,
+                "label_confidence": 93.6,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 68.75
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

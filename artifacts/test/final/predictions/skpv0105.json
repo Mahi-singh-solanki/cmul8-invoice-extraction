@@ -1,0 +1,60 @@
+{
+    "document_id": "skpv0105",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1326,
+                    513,
+                    1490,
+                    545
+                ],
+                "value": "5-129",
+                "value_box": [
+                    1363,
+                    561,
+                    1463,
+                    594
+                ],
+                "confidence": 99.48,
+                "page": 1,
+                "label_confidence": 94.69,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.38
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1143,
+                    1790,
+                    1326,
+                    1820
+                ],
+                "value": "577",
+                "value_box": [
+                    1618,
+                    1806,
+                    1664,
+                    1891
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 58.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 80.81
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "document_id": "xlwv0042",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1049,
+                    328,
+                    1251,
+                    364
+                ],
+                "value": "H067724H",
+                "value_box": [
+                    1296,
+                    332,
+                    1410,
+                    364
+                ],
+                "confidence": 98.7,
+                "page": 2,
+                "label_confidence": 99.94,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.3
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1049,
+                    319,
+                    1246,
+                    348
+                ],
+                "value": "H067557H",
+                "value_box": [
+                    1291,
+                    324,
+                    1406,
+                    348
+                ],
+                "confidence": 97.0,
+                "page": 1,
+                "label_confidence": 99.85,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.79
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

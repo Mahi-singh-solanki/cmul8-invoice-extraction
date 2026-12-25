@@ -1,0 +1,107 @@
+{
+    "document_id": "njkv0007",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1403,
+                    68,
+                    1602,
+                    99
+                ],
+                "value": "51109510230",
+                "value_box": [
+                    1394,
+                    121,
+                    1602,
+                    154
+                ],
+                "confidence": 87.41,
+                "page": 1,
+                "label_confidence": 96.46,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.58
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1429,
+                    193,
+                    1584,
+                    227
+                ],
+                "value": "8/24/95",
+                "value_box": [
+                    1447,
+                    249,
+                    1580,
+                    279
+                ],
+                "confidence": 98.81,
+                "page": 1,
+                "label_confidence": 99.38,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.0
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1113,
+                    473,
+                    1238,
+                    497
+                ],
+                "value": "601.87",
+                "value_box": [
+                    1480,
+                    469,
+                    1604,
+                    506
+                ],
+                "confidence": 97.9,
+                "page": 1,
+                "label_confidence": 99.62,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.31
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1366,
+                    684,
+                    1538,
+                    715
+                ],
+                "value": "30.38",
+                "value_box": [
+                    1500,
+                    986,
+                    1599,
+                    1016
+                ],
+                "confidence": 87.63,
+                "page": 1,
+                "label_confidence": 72.79,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 76.06
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

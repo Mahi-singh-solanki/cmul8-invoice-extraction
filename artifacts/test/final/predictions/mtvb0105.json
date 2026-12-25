@@ -1,0 +1,60 @@
+{
+    "document_id": "mtvb0105",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    992,
+                    456,
+                    1115,
+                    481
+                ],
+                "value": "00763",
+                "value_box": [
+                    1229,
+                    439,
+                    1328,
+                    472
+                ],
+                "confidence": 99.74,
+                "page": 1,
+                "label_confidence": 99.86,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.4
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAT",
+                "label_box": [
+                    111,
+                    796,
+                    211,
+                    831
+                ],
+                "value": "6.810",
+                "value_box": [
+                    1229,
+                    801,
+                    1409,
+                    833
+                ],
+                "confidence": 91.53,
+                "page": 1,
+                "label_confidence": 79.7,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 64.85
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

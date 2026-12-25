@@ -1,0 +1,60 @@
+{
+    "document_id": "ksgh0004",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    128,
+                    387,
+                    260,
+                    411
+                ],
+                "value": "05085",
+                "value_box": [
+                    253,
+                    378,
+                    341,
+                    409
+                ],
+                "confidence": 99.94,
+                "page": 1,
+                "label_confidence": 99.09,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.32
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL AMOUNT THIS INVOICE",
+                "label_box": [
+                    271,
+                    1412,
+                    661,
+                    1443
+                ],
+                "value": "11250.00",
+                "value_box": [
+                    1031,
+                    1410,
+                    1210,
+                    1448
+                ],
+                "confidence": 99.03,
+                "page": 1,
+                "label_confidence": 99.3,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 88.92
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

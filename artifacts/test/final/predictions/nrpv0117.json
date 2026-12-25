@@ -1,0 +1,60 @@
+{
+    "document_id": "nrpv0117",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1002,
+                    525,
+                    1115,
+                    550
+                ],
+                "value": "2412",
+                "value_box": [
+                    1266,
+                    521,
+                    1337,
+                    555
+                ],
+                "confidence": 98.22,
+                "page": 1,
+                "label_confidence": 94.79,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.06
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    364,
+                    1222,
+                    578,
+                    1251
+                ],
+                "value": "12233.00",
+                "value_box": [
+                    1399,
+                    1222,
+                    1570,
+                    1253
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 91.38,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 76.03
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

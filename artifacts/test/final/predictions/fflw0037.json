@@ -1,0 +1,175 @@
+{
+    "document_id": "fflw0037",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    2026,
+                    101,
+                    2218,
+                    134
+                ],
+                "value": "309445389",
+                "value_box": [
+                    2063,
+                    174,
+                    2327,
+                    225
+                ],
+                "confidence": 99.97,
+                "page": 4,
+                "label_confidence": 80.59,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.97
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    2013,
+                    97,
+                    2199,
+                    131
+                ],
+                "value": "309445389",
+                "value_box": [
+                    2060,
+                    178,
+                    2314,
+                    225
+                ],
+                "confidence": 99.98,
+                "page": 2,
+                "label_confidence": 98.79,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.57
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    2020,
+                    97,
+                    2206,
+                    131
+                ],
+                "value": "309445389",
+                "value_box": [
+                    2057,
+                    178,
+                    2307,
+                    215
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 90.35,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.98
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    2011,
+                    104,
+                    2203,
+                    141
+                ],
+                "value": "309445389",
+                "value_box": [
+                    2058,
+                    184,
+                    2308,
+                    221
+                ],
+                "confidence": 99.95,
+                "page": 3,
+                "label_confidence": 90.33,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.83
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    537,
+                    872,
+                    929,
+                    905
+                ],
+                "value": "8601WJ0289",
+                "value_box": [
+                    415,
+                    959,
+                    699,
+                    1002
+                ],
+                "confidence": 94.51,
+                "page": 2,
+                "label_confidence": 94.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 88.19
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    534,
+                    875,
+                    922,
+                    909
+                ],
+                "value": "8601WJ0289",
+                "value_box": [
+                    416,
+                    966,
+                    696,
+                    1009
+                ],
+                "confidence": 92.35,
+                "page": 3,
+                "label_confidence": 89.03,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 87.61
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    534,
+                    879,
+                    933,
+                    923
+                ],
+                "value": "8601WJ0289",
+                "value_box": [
+                    409,
+                    973,
+                    690,
+                    1017
+                ],
+                "confidence": 93.3,
+                "page": 4,
+                "label_confidence": 98.9,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.63
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

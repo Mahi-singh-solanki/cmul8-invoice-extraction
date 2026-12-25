@@ -1,0 +1,59 @@
+{
+    "document_id": "ffpm0094",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    998,
+                    1593,
+                    1276,
+                    1625
+                ],
+                "value": "64.79",
+                "value_box": [
+                    1429,
+                    1587,
+                    1529,
+                    1628
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 96.54,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.53
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    837,
+                    1632,
+                    1276,
+                    1665
+                ],
+                "value": "3.94",
+                "value_box": [
+                    1448,
+                    1628,
+                    1529,
+                    1663
+                ],
+                "confidence": 100.0,
+                "page": 1,
+                "label_confidence": 99.44,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.77
+            }
+        ]
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "document_id": "qpjd0006",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1346,
+                    178,
+                    1511,
+                    209
+                ],
+                "value": "14097",
+                "value_box": [
+                    1392,
+                    244,
+                    1472,
+                    268
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 92.04,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.97
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

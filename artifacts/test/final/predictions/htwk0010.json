@@ -1,0 +1,36 @@
+{
+    "document_id": "htwk0010",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1112,
+                    1075,
+                    1285,
+                    1106
+                ],
+                "value": "023939",
+                "value_box": [
+                    1296,
+                    1085,
+                    1424,
+                    1123
+                ],
+                "confidence": 97.17,
+                "page": 1,
+                "label_confidence": 99.45,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.38
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

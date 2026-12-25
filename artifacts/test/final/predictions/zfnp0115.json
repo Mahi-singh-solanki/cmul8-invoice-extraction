@@ -1,0 +1,36 @@
+{
+    "document_id": "zfnp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    155,
+                    623,
+                    304,
+                    668
+                ],
+                "value": "November 7, 1985",
+                "value_box": [
+                    308,
+                    616,
+                    591,
+                    654
+                ],
+                "confidence": 98.62,
+                "page": 1,
+                "label_confidence": 95.42,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.79
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

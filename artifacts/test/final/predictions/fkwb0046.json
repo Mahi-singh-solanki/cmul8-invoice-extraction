@@ -1,0 +1,36 @@
+{
+    "document_id": "fkwb0046",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1320,
+                    506,
+                    1486,
+                    529
+                ],
+                "value": "095810305",
+                "value_box": [
+                    1316,
+                    534,
+                    1461,
+                    566
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 96.35,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.29
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

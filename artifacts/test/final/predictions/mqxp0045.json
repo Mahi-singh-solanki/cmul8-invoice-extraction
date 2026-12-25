@@ -1,0 +1,36 @@
+{
+    "document_id": "mqxp0045",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1015,
+                    1548,
+                    1320,
+                    1578
+                ],
+                "value": "558",
+                "value_box": [
+                    1463,
+                    1548,
+                    1657,
+                    1582
+                ],
+                "confidence": 92.15,
+                "page": 1,
+                "label_confidence": 91.19,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.47
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

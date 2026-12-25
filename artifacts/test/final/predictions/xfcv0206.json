@@ -1,0 +1,60 @@
+{
+    "document_id": "xfcv0206",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    883,
+                    771,
+                    1284,
+                    802
+                ],
+                "value": "MJA 730762",
+                "value_box": [
+                    883,
+                    771,
+                    1284,
+                    802
+                ],
+                "confidence": 94.73,
+                "page": 1,
+                "label_confidence": 94.73,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.98
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL COST",
+                "label_box": [
+                    350,
+                    1709,
+                    510,
+                    1734
+                ],
+                "value": "2469.00",
+                "value_box": [
+                    1050,
+                    1709,
+                    1162,
+                    1734
+                ],
+                "confidence": 99.89,
+                "page": 1,
+                "label_confidence": 99.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 84.22
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

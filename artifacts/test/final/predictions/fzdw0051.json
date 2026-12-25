@@ -1,0 +1,108 @@
+{
+    "document_id": "fzdw0051",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1584,
+                    473,
+                    1807,
+                    510
+                ],
+                "value": "Ship Date: 06/14/88",
+                "value_box": [
+                    1590,
+                    556,
+                    2054,
+                    624
+                ],
+                "confidence": 99.13,
+                "page": 1,
+                "label_confidence": 99.86,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.86
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1540,
+                    506,
+                    2058,
+                    577
+                ],
+                "value": "07/22/88",
+                "value_box": [
+                    1540,
+                    506,
+                    2058,
+                    577
+                ],
+                "confidence": 98.39,
+                "page": 1,
+                "label_confidence": 98.39,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.87
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    1533,
+                    607,
+                    1821,
+                    657
+                ],
+                "value": "72010",
+                "value_box": [
+                    1854,
+                    721,
+                    1996,
+                    758
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 95.13,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 78.13
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMT DUE",
+                "label_box": [
+                    1604,
+                    1800,
+                    1808,
+                    1855
+                ],
+                "value": "3154.00",
+                "value_box": [
+                    2141,
+                    1801,
+                    2344,
+                    1848
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 99.46,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.28
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

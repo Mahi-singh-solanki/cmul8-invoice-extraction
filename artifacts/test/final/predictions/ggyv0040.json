@@ -1,0 +1,60 @@
+{
+    "document_id": "ggyv0040",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    1906,
+                    127,
+                    2266,
+                    180
+                ],
+                "value": "10/02/91",
+                "value_box": [
+                    2004,
+                    210,
+                    2198,
+                    248
+                ],
+                "confidence": 99.85,
+                "page": 1,
+                "label_confidence": 86.26,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.08
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL AMOUNT",
+                "label_box": [
+                    2011,
+                    607,
+                    2256,
+                    663
+                ],
+                "value": "13.00",
+                "value_box": [
+                    2120,
+                    1117,
+                    2242,
+                    1155
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 99.53,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.73
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "document_id": "rkfg0101",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    998,
+                    433,
+                    1501,
+                    463
+                ],
+                "value": "07/01/91",
+                "value_box": [
+                    1074,
+                    463,
+                    1163,
+                    489
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 91.96,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.99
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    1184,
+                    1621,
+                    1414,
+                    1653
+                ],
+                "value": "1099.00",
+                "value_box": [
+                    1308,
+                    1656,
+                    1405,
+                    1679
+                ],
+                "confidence": 99.57,
+                "page": 1,
+                "label_confidence": 98.9,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.78
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

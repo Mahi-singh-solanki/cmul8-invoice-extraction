@@ -1,0 +1,36 @@
+{
+    "document_id": "tnfm0044",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1028,
+                    381,
+                    1209,
+                    422
+                ],
+                "value": "6292",
+                "value_box": [
+                    1028,
+                    381,
+                    1209,
+                    422
+                ],
+                "confidence": 92.72,
+                "page": 1,
+                "label_confidence": 92.72,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.9
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

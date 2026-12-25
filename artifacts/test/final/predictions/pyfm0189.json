@@ -1,0 +1,60 @@
+{
+    "document_id": "pyfm0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    836,
+                    139,
+                    922,
+                    163
+                ],
+                "value": "8100011566",
+                "value_box": [
+                    833,
+                    163,
+                    967,
+                    190
+                ],
+                "confidence": 99.48,
+                "page": 1,
+                "label_confidence": 99.2,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.84
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    1156,
+                    1536,
+                    1253,
+                    1561
+                ],
+                "value": "61280.00",
+                "value_box": [
+                    1341,
+                    1546,
+                    1445,
+                    1581
+                ],
+                "confidence": 99.74,
+                "page": 1,
+                "label_confidence": 99.41,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.36
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,2057 @@
+{
+    "document_id": "pkjv0131",
+    "source": "C:\\Users\\Admin\\Mahipal\\cmul8-invoice-extraction\\data\\raw\\invoices\\pkjv0131.pdf",
+    "dpi": 200,
+    "ocr_config": "--oem 3 --psm 11",
+    "pages": [
+        {
+            "page": 1,
+            "width": 1706,
+            "height": 2198,
+            "regions": [
+                {
+                    "text": "INVOICE",
+                    "confidence": 92.24,
+                    "box": [
+                        792,
+                        535,
+                        928,
+                        566
+                    ],
+                    "words": [
+                        {
+                            "text": "INVOICE",
+                            "confidence": 92.24,
+                            "box": [
+                                792,
+                                535,
+                                928,
+                                566
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 1,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "*HILLER^TRAVELSERVICE, INC",
+                    "confidence": 95.75,
+                    "box": [
+                        554,
+                        588,
+                        1140,
+                        627
+                    ],
+                    "words": [
+                        {
+                            "text": "*HILLER^TRAVELSERVICE,",
+                            "confidence": 95.75,
+                            "box": [
+                                554,
+                                588,
+                                1070,
+                                627
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 2,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "INC",
+                            "confidence": 95.75,
+                            "box": [
+                                1070,
+                                588,
+                                1140,
+                                627
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 2,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "200 EAST 42nd STREET",
+                    "confidence": 98.9,
+                    "box": [
+                        695,
+                        630,
+                        1020,
+                        659
+                    ],
+                    "words": [
+                        {
+                            "text": "200",
+                            "confidence": 98.9,
+                            "box": [
+                                695,
+                                630,
+                                752,
+                                659
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 3,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "EAST",
+                            "confidence": 98.9,
+                            "box": [
+                                752,
+                                630,
+                                828,
+                                659
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 3,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "42nd",
+                            "confidence": 98.9,
+                            "box": [
+                                828,
+                                630,
+                                904,
+                                659
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 3,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "STREET",
+                            "confidence": 98.9,
+                            "box": [
+                                904,
+                                630,
+                                1020,
+                                659
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 3,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "NEW YORK, NEW YORK 10017",
+                    "confidence": 98.94,
+                    "box": [
+                        642,
+                        655,
+                        1062,
+                        689
+                    ],
+                    "words": [
+                        {
+                            "text": "NEW",
+                            "confidence": 98.94,
+                            "box": [
+                                642,
+                                655,
+                                705,
+                                689
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 4,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "YORK,",
+                            "confidence": 98.94,
+                            "box": [
+                                705,
+                                655,
+                                810,
+                                689
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 4,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "NEW",
+                            "confidence": 98.94,
+                            "box": [
+                                810,
+                                655,
+                                873,
+                                689
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 4,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "YORK",
+                            "confidence": 98.94,
+                            "box": [
+                                873,
+                                655,
+                                957,
+                                689
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 4,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "10017",
+                            "confidence": 98.94,
+                            "box": [
+                                957,
+                                655,
+                                1062,
+                                689
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 4,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Phone: (212) 986-0380",
+                    "confidence": 98.1,
+                    "box": [
+                        716,
+                        687,
+                        1006,
+                        717
+                    ],
+                    "words": [
+                        {
+                            "text": "Phone:",
+                            "confidence": 98.1,
+                            "box": [
+                                716,
+                                687,
+                                808,
+                                717
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 5,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "(212)",
+                            "confidence": 98.1,
+                            "box": [
+                                808,
+                                687,
+                                884,
+                                717
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 5,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "986-0380",
+                            "confidence": 98.1,
+                            "box": [
+                                884,
+                                687,
+                                1006,
+                                717
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 5,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "(",
+                    "confidence": 96.35,
+                    "box": [
+                        53,
+                        783,
+                        90,
+                        831
+                    ],
+                    "words": [
+                        {
+                            "text": "(",
+                            "confidence": 96.35,
+                            "box": [
+                                53,
+                                783,
+                                90,
+                                831
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 6,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "to:",
+                    "confidence": 79.4,
+                    "box": [
+                        132,
+                        875,
+                        190,
+                        900
+                    ],
+                    "words": [
+                        {
+                            "text": "to:",
+                            "confidence": 79.4,
+                            "box": [
+                                132,
+                                875,
+                                190,
+                                900
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 7,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Dr. Ragnar Ryiander",
+                    "confidence": 97.5,
+                    "box": [
+                        241,
+                        879,
+                        568,
+                        911
+                    ],
+                    "words": [
+                        {
+                            "text": "Dr.",
+                            "confidence": 97.5,
+                            "box": [
+                                241,
+                                879,
+                                299,
+                                911
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 8,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Ragnar",
+                            "confidence": 97.5,
+                            "box": [
+                                299,
+                                879,
+                                414,
+                                911
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 8,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Ryiander",
+                            "confidence": 97.5,
+                            "box": [
+                                414,
+                                879,
+                                568,
+                                911
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 8,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "No. 15296",
+                    "confidence": 94.6,
+                    "box": [
+                        1379,
+                        879,
+                        1620,
+                        927
+                    ],
+                    "words": [
+                        {
+                            "text": "No.",
+                            "confidence": 94.6,
+                            "box": [
+                                1379,
+                                879,
+                                1469,
+                                927
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 9,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "15296",
+                            "confidence": 94.6,
+                            "box": [
+                                1469,
+                                879,
+                                1620,
+                                927
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 9,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Department of Enviromm",
+                    "confidence": 91.64,
+                    "box": [
+                        246,
+                        914,
+                        619,
+                        946
+                    ],
+                    "words": [
+                        {
+                            "text": "Department",
+                            "confidence": 91.64,
+                            "box": [
+                                246,
+                                914,
+                                432,
+                                946
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 10,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "of",
+                            "confidence": 91.64,
+                            "box": [
+                                432,
+                                914,
+                                469,
+                                946
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 10,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Enviromm",
+                            "confidence": 91.64,
+                            "box": [
+                                469,
+                                914,
+                                619,
+                                946
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 10,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "atal Hygieny",
+                    "confidence": 92.5,
+                    "box": [
+                        623,
+                        913,
+                        823,
+                        944
+                    ],
+                    "words": [
+                        {
+                            "text": "atal",
+                            "confidence": 92.5,
+                            "box": [
+                                623,
+                                913,
+                                696,
+                                944
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 11,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Hygieny",
+                            "confidence": 92.5,
+                            "box": [
+                                696,
+                                913,
+                                823,
+                                944
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 11,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "University of Gothenburg",
+                    "confidence": 97.27,
+                    "box": [
+                        243,
+                        941,
+                        654,
+                        982
+                    ],
+                    "words": [
+                        {
+                            "text": "University",
+                            "confidence": 97.27,
+                            "box": [
+                                243,
+                                941,
+                                430,
+                                982
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 12,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "of",
+                            "confidence": 97.27,
+                            "box": [
+                                430,
+                                941,
+                                467,
+                                982
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 12,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Gothenburg",
+                            "confidence": 97.27,
+                            "box": [
+                                467,
+                                941,
+                                654,
+                                982
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 12,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "400 33 Gothenburg 33",
+                    "confidence": 99.24,
+                    "box": [
+                        248,
+                        980,
+                        586,
+                        1012
+                    ],
+                    "words": [
+                        {
+                            "text": "400",
+                            "confidence": 99.24,
+                            "box": [
+                                248,
+                                980,
+                                308,
+                                1012
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 13,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "33",
+                            "confidence": 99.24,
+                            "box": [
+                                308,
+                                980,
+                                348,
+                                1012
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 13,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Gothenburg",
+                            "confidence": 99.24,
+                            "box": [
+                                348,
+                                980,
+                                547,
+                                1012
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 13,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "33",
+                            "confidence": 99.24,
+                            "box": [
+                                547,
+                                980,
+                                586,
+                                1012
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 13,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "SWEDEN",
+                    "confidence": 99.49,
+                    "box": [
+                        246,
+                        1012,
+                        357,
+                        1044
+                    ],
+                    "words": [
+                        {
+                            "text": "SWEDEN",
+                            "confidence": 99.49,
+                            "box": [
+                                246,
+                                1012,
+                                357,
+                                1044
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 14,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Date:",
+                    "confidence": 73.7,
+                    "box": [
+                        1161,
+                        1007,
+                        1256,
+                        1033
+                    ],
+                    "words": [
+                        {
+                            "text": "Date:",
+                            "confidence": 73.7,
+                            "box": [
+                                1161,
+                                1007,
+                                1256,
+                                1033
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 15,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "October 27.",
+                    "confidence": 98.0,
+                    "box": [
+                        1298,
+                        1005,
+                        1472,
+                        1028
+                    ],
+                    "words": [
+                        {
+                            "text": "October",
+                            "confidence": 98.0,
+                            "box": [
+                                1298,
+                                1005,
+                                1420,
+                                1028
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 16,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "27.",
+                            "confidence": 98.0,
+                            "box": [
+                                1420,
+                                1005,
+                                1472,
+                                1028
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 16,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "1977",
+                    "confidence": 99.97,
+                    "box": [
+                        1495,
+                        1003,
+                        1560,
+                        1028
+                    ],
+                    "words": [
+                        {
+                            "text": "1977",
+                            "confidence": 99.97,
+                            "box": [
+                                1495,
+                                1003,
+                                1560,
+                                1028
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 17,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "a/c Dr. R. Rylander",
+                    "confidence": 94.51,
+                    "box": [
+                        248,
+                        1168,
+                        570,
+                        1200
+                    ],
+                    "words": [
+                        {
+                            "text": "a/c",
+                            "confidence": 94.51,
+                            "box": [
+                                248,
+                                1168,
+                                308,
+                                1200
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 18,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Dr.",
+                            "confidence": 94.51,
+                            "box": [
+                                308,
+                                1168,
+                                368,
+                                1200
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 18,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "R.",
+                            "confidence": 94.51,
+                            "box": [
+                                368,
+                                1168,
+                                408,
+                                1200
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 18,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "Rylander",
+                            "confidence": 94.51,
+                            "box": [
+                                408,
+                                1168,
+                                570,
+                                1200
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 18,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "via BA tkt # 125 8820 742 610",
+                    "confidence": 96.87,
+                    "box": [
+                        250,
+                        1239,
+                        735,
+                        1268
+                    ],
+                    "words": [
+                        {
+                            "text": "via",
+                            "confidence": 96.87,
+                            "box": [
+                                250,
+                                1239,
+                                316,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "BA",
+                            "confidence": 96.87,
+                            "box": [
+                                316,
+                                1239,
+                                360,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "tkt",
+                            "confidence": 96.87,
+                            "box": [
+                                360,
+                                1239,
+                                426,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "#",
+                            "confidence": 96.87,
+                            "box": [
+                                426,
+                                1239,
+                                448,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "125",
+                            "confidence": 96.87,
+                            "box": [
+                                448,
+                                1239,
+                                514,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "8820",
+                            "confidence": 96.87,
+                            "box": [
+                                514,
+                                1239,
+                                602,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "742",
+                            "confidence": 96.87,
+                            "box": [
+                                602,
+                                1239,
+                                668,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "610",
+                            "confidence": 96.87,
+                            "box": [
+                                668,
+                                1239,
+                                735,
+                                1268
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 19,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "F/R",
+                    "confidence": 82.22,
+                    "box": [
+                        911,
+                        1234,
+                        974,
+                        1271
+                    ],
+                    "words": [
+                        {
+                            "text": "F/R",
+                            "confidence": 82.22,
+                            "box": [
+                                911,
+                                1234,
+                                974,
+                                1271
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 20,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Gothenburg/Stockhole",
+                    "confidence": 95.1,
+                    "box": [
+                        250,
+                        1305,
+                        586,
+                        1337
+                    ],
+                    "words": [
+                        {
+                            "text": "Gothenburg/Stockhole",
+                            "confidence": 95.1,
+                            "box": [
+                                250,
+                                1305,
+                                586,
+                                1337
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 21,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "xH 11/5",
+                    "confidence": 76.33,
+                    "box": [
+                        906,
+                        1300,
+                        1038,
+                        1339
+                    ],
+                    "words": [
+                        {
+                            "text": "xH",
+                            "confidence": 76.33,
+                            "box": [
+                                906,
+                                1300,
+                                950,
+                                1339
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 22,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "11/5",
+                            "confidence": 76.33,
+                            "box": [
+                                950,
+                                1300,
+                                1038,
+                                1339
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 22,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Stockholm/London",
+                    "confidence": 95.84,
+                    "box": [
+                        250,
+                        1339,
+                        524,
+                        1371
+                    ],
+                    "words": [
+                        {
+                            "text": "Stockholm/London",
+                            "confidence": 95.84,
+                            "box": [
+                                250,
+                                1339,
+                                524,
+                                1371
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 23,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "11/6",
+                    "confidence": 99.91,
+                    "box": [
+                        911,
+                        1337,
+                        987,
+                        1371
+                    ],
+                    "words": [
+                        {
+                            "text": "11/6",
+                            "confidence": 99.91,
+                            "box": [
+                                911,
+                                1337,
+                                987,
+                                1371
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 24,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "London/Washington",
+                    "confidence": 99.85,
+                    "box": [
+                        250,
+                        1374,
+                        540,
+                        1406
+                    ],
+                    "words": [
+                        {
+                            "text": "London/Washington",
+                            "confidence": 99.85,
+                            "box": [
+                                250,
+                                1374,
+                                540,
+                                1406
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 25,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "11/6",
+                    "confidence": 99.98,
+                    "box": [
+                        911,
+                        1369,
+                        987,
+                        1404
+                    ],
+                    "words": [
+                        {
+                            "text": "11/6",
+                            "confidence": 99.98,
+                            "box": [
+                                911,
+                                1369,
+                                987,
+                                1404
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 26,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": ".043.00",
+                    "confidence": 99.89,
+                    "box": [
+                        1335,
+                        1369,
+                        1447,
+                        1399
+                    ],
+                    "words": [
+                        {
+                            "text": ".043.00",
+                            "confidence": 99.89,
+                            "box": [
+                                1335,
+                                1369,
+                                1447,
+                                1399
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 27,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "via SK tkt f 1l7 8820 742 614",
+                    "confidence": 93.97,
+                    "box": [
+                        253,
+                        1440,
+                        735,
+                        1470
+                    ],
+                    "words": [
+                        {
+                            "text": "via",
+                            "confidence": 93.97,
+                            "box": [
+                                253,
+                                1440,
+                                319,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "SK",
+                            "confidence": 93.97,
+                            "box": [
+                                319,
+                                1440,
+                                363,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "tkt",
+                            "confidence": 93.97,
+                            "box": [
+                                363,
+                                1440,
+                                429,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "f",
+                            "confidence": 93.97,
+                            "box": [
+                                429,
+                                1440,
+                                451,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "1l7",
+                            "confidence": 93.97,
+                            "box": [
+                                451,
+                                1440,
+                                517,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "8820",
+                            "confidence": 93.97,
+                            "box": [
+                                517,
+                                1440,
+                                605,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "742",
+                            "confidence": 93.97,
+                            "box": [
+                                605,
+                                1440,
+                                671,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "614",
+                            "confidence": 93.97,
+                            "box": [
+                                671,
+                                1440,
+                                735,
+                                1470
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 28,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Richmond/LaGuardia",
+                    "confidence": 97.23,
+                    "box": [
+                        253,
+                        1507,
+                        554,
+                        1539
+                    ],
+                    "words": [
+                        {
+                            "text": "Richmond/LaGuardia",
+                            "confidence": 97.23,
+                            "box": [
+                                253,
+                                1507,
+                                554,
+                                1539
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 29,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "11/9",
+                    "confidence": 99.96,
+                    "box": [
+                        911,
+                        1504,
+                        990,
+                        1536
+                    ],
+                    "words": [
+                        {
+                            "text": "11/9",
+                            "confidence": 99.96,
+                            "box": [
+                                911,
+                                1504,
+                                990,
+                                1536
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 30,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "000004731",
+                    "confidence": 98.48,
+                    "box": [
+                        1553,
+                        1504,
+                        1604,
+                        1768
+                    ],
+                    "words": [
+                        {
+                            "text": "000004731",
+                            "confidence": 98.48,
+                            "box": [
+                                1553,
+                                1504,
+                                1604,
+                                1768
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 31,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "LaGuardia/Kennedy",
+                    "confidence": 98.12,
+                    "box": [
+                        248,
+                        1536,
+                        540,
+                        1573
+                    ],
+                    "words": [
+                        {
+                            "text": "LaGuardia/Kennedy",
+                            "confidence": 98.12,
+                            "box": [
+                                248,
+                                1536,
+                                540,
+                                1573
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 32,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "surface",
+                    "confidence": 99.33,
+                    "box": [
+                        918,
+                        1543,
+                        1036,
+                        1568
+                    ],
+                    "words": [
+                        {
+                            "text": "surface",
+                            "confidence": 99.33,
+                            "box": [
+                                918,
+                                1543,
+                                1036,
+                                1568
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 33,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Kannedy/Stockholm",
+                    "confidence": 95.94,
+                    "box": [
+                        250,
+                        1573,
+                        538,
+                        1605
+                    ],
+                    "words": [
+                        {
+                            "text": "Kannedy/Stockholm",
+                            "confidence": 95.94,
+                            "box": [
+                                250,
+                                1573,
+                                538,
+                                1605
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 34,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "11/9",
+                    "confidence": 99.97,
+                    "box": [
+                        913,
+                        1571,
+                        990,
+                        1603
+                    ],
+                    "words": [
+                        {
+                            "text": "11/9",
+                            "confidence": 99.97,
+                            "box": [
+                                913,
+                                1571,
+                                990,
+                                1603
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 35,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Stockhola/Gothenburg",
+                    "confidence": 99.27,
+                    "box": [
+                        246,
+                        1600,
+                        587,
+                        1640
+                    ],
+                    "words": [
+                        {
+                            "text": "Stockhola/Gothenburg",
+                            "confidence": 99.27,
+                            "box": [
+                                246,
+                                1600,
+                                587,
+                                1640
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 36,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "11/11",
+                    "confidence": 99.34,
+                    "box": [
+                        913,
+                        1603,
+                        1001,
+                        1637
+                    ],
+                    "words": [
+                        {
+                            "text": "11/11",
+                            "confidence": 99.34,
+                            "box": [
+                                913,
+                                1603,
+                                1001,
+                                1637
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 37,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "874.00",
+                    "confidence": 99.98,
+                    "box": [
+                        1344,
+                        1603,
+                        1458,
+                        1635
+                    ],
+                    "words": [
+                        {
+                            "text": "874.00",
+                            "confidence": 99.98,
+                            "box": [
+                                1344,
+                                1603,
+                                1458,
+                                1635
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 38,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "Total",
+                    "confidence": 96.8,
+                    "box": [
+                        1048,
+                        1639,
+                        1136,
+                        1671
+                    ],
+                    "words": [
+                        {
+                            "text": "Total",
+                            "confidence": 96.8,
+                            "box": [
+                                1048,
+                                1639,
+                                1136,
+                                1671
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 39,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "$1,917.00",
+                    "confidence": 99.97,
+                    "box": [
+                        1298,
+                        1637,
+                        1456,
+                        1669
+                    ],
+                    "words": [
+                        {
+                            "text": "$1,917.00",
+                            "confidence": 99.97,
+                            "box": [
+                                1298,
+                                1637,
+                                1456,
+                                1669
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 40,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "(",
+                    "confidence": 94.74,
+                    "box": [
+                        70,
+                        1678,
+                        97,
+                        1717
+                    ],
+                    "words": [
+                        {
+                            "text": "(",
+                            "confidence": 94.74,
+                            "box": [
+                                70,
+                                1678,
+                                97,
+                                1717
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 41,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "THIS INVOICE REPRESENTS AN IMMEDIATE TRANSFER OF FUNDS FROM OUR AGENCY TO THE PARTICIPATING",
+                    "confidence": 99.25,
+                    "box": [
+                        197,
+                        1745,
+                        1525,
+                        1779
+                    ],
+                    "words": [
+                        {
+                            "text": "THIS",
+                            "confidence": 99.25,
+                            "box": [
+                                197,
+                                1745,
+                                265,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "INVOICE",
+                            "confidence": 99.25,
+                            "box": [
+                                265,
+                                1745,
+                                384,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "REPRESENTS",
+                            "confidence": 99.25,
+                            "box": [
+                                384,
+                                1745,
+                                554,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "AN",
+                            "confidence": 99.25,
+                            "box": [
+                                554,
+                                1745,
+                                588,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "IMMEDIATE",
+                            "confidence": 99.25,
+                            "box": [
+                                588,
+                                1745,
+                                741,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "TRANSFER",
+                            "confidence": 99.25,
+                            "box": [
+                                741,
+                                1745,
+                                877,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "OF",
+                            "confidence": 99.25,
+                            "box": [
+                                877,
+                                1745,
+                                911,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "FUNDS",
+                            "confidence": 99.25,
+                            "box": [
+                                911,
+                                1745,
+                                996,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "FROM",
+                            "confidence": 99.25,
+                            "box": [
+                                996,
+                                1745,
+                                1064,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "OUR",
+                            "confidence": 99.25,
+                            "box": [
+                                1064,
+                                1745,
+                                1115,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "AGENCY",
+                            "confidence": 99.25,
+                            "box": [
+                                1115,
+                                1745,
+                                1217,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "TO",
+                            "confidence": 99.25,
+                            "box": [
+                                1217,
+                                1745,
+                                1251,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "THE",
+                            "confidence": 99.25,
+                            "box": [
+                                1251,
+                                1745,
+                                1302,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "PARTICIPATING",
+                            "confidence": 99.25,
+                            "box": [
+                                1302,
+                                1745,
+                                1525,
+                                1779
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 42,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "CARRIERS UPON ISSUANCE OF TICKETS. YOUR PROMPT REMITTANCE WILL BE APPRECIATED.",
+                    "confidence": 98.83,
+                    "box": [
+                        304,
+                        1779,
+                        1421,
+                        1809
+                    ],
+                    "words": [
+                        {
+                            "text": "CARRIERS",
+                            "confidence": 98.83,
+                            "box": [
+                                304,
+                                1779,
+                                435,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "UPON",
+                            "confidence": 98.83,
+                            "box": [
+                                435,
+                                1779,
+                                501,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "ISSUANCE",
+                            "confidence": 98.83,
+                            "box": [
+                                501,
+                                1779,
+                                632,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "OF",
+                            "confidence": 98.83,
+                            "box": [
+                                632,
+                                1779,
+                                665,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "TICKETS.",
+                            "confidence": 98.83,
+                            "box": [
+                                665,
+                                1779,
+                                796,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "YOUR",
+                            "confidence": 98.83,
+                            "box": [
+                                796,
+                                1779,
+                                862,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "PROMPT",
+                            "confidence": 98.83,
+                            "box": [
+                                862,
+                                1779,
+                                961,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "REMITTANCE",
+                            "confidence": 98.83,
+                            "box": [
+                                961,
+                                1779,
+                                1125,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "WILL",
+                            "confidence": 98.83,
+                            "box": [
+                                1125,
+                                1779,
+                                1191,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "BE",
+                            "confidence": 98.83,
+                            "box": [
+                                1191,
+                                1779,
+                                1224,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "APPRECIATED.",
+                            "confidence": 98.83,
+                            "box": [
+                                1224,
+                                1779,
+                                1421,
+                                1809
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 43,
+                            "box_estimated": true
+                        }
+                    ]
+                },
+                {
+                    "text": "ce: https://www.industrydocuments.ucsf.edu/docs/pkjy0.131",
+                    "confidence": 98.22,
+                    "box": [
+                        459,
+                        2154,
+                        1328,
+                        2187
+                    ],
+                    "words": [
+                        {
+                            "text": "ce:",
+                            "confidence": 98.22,
+                            "box": [
+                                459,
+                                2154,
+                                506,
+                                2187
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 44,
+                            "box_estimated": true
+                        },
+                        {
+                            "text": "https://www.industrydocuments.ucsf.edu/docs/pkjy0.131",
+                            "confidence": 98.22,
+                            "box": [
+                                506,
+                                2154,
+                                1328,
+                                2187
+                            ],
+                            "block_num": 0,
+                            "par_num": 0,
+                            "line_num": 44,
+                            "box_estimated": true
+                        }
+                    ]
+                }
+            ],
+            "ocr_engine": "paddleocr"
+        }
+    ],
+    "errors": []
+}

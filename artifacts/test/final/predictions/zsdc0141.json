@@ -1,0 +1,60 @@
+{
+    "document_id": "zsdc0141",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    950,
+                    289,
+                    1154,
+                    317
+                ],
+                "value": "17429",
+                "value_box": [
+                    1224,
+                    269,
+                    1302,
+                    300
+                ],
+                "confidence": 99.94,
+                "page": 1,
+                "label_confidence": 96.47,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 85.8
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    839,
+                    1295,
+                    980,
+                    1326
+                ],
+                "value": "48934.6",
+                "value_box": [
+                    1317,
+                    1293,
+                    1470,
+                    1323
+                ],
+                "confidence": 92.68,
+                "page": 1,
+                "label_confidence": 98.44,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.64
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

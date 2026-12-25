@@ -1,0 +1,36 @@
+{
+    "document_id": "rhld0148",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1044,
+                    382,
+                    1249,
+                    433
+                ],
+                "value": "5720",
+                "value_box": [
+                    1044,
+                    382,
+                    1249,
+                    433
+                ],
+                "confidence": 97.52,
+                "page": 1,
+                "label_confidence": 97.52,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.26
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

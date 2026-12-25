@@ -1,0 +1,36 @@
+{
+    "document_id": "hngg0037",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1613,
+                    459,
+                    1906,
+                    502
+                ],
+                "value": "G081119G",
+                "value_box": [
+                    1969,
+                    452,
+                    2136,
+                    506
+                ],
+                "confidence": 99.01,
+                "page": 1,
+                "label_confidence": 99.18,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.87
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

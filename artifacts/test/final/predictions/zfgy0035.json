@@ -1,0 +1,36 @@
+{
+    "document_id": "zfgy0035",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL INVOICE",
+                "label_box": [
+                    1097,
+                    1894,
+                    1311,
+                    1931
+                ],
+                "value": "100.50",
+                "value_box": [
+                    1421,
+                    1892,
+                    1551,
+                    1930
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 99.75,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.24
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

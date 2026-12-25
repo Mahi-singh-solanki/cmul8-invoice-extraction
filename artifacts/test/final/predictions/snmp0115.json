@@ -1,0 +1,36 @@
+{
+    "document_id": "snmp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    417,
+                    1292,
+                    615,
+                    1337
+                ],
+                "value": "O12A",
+                "value_box": [
+                    417,
+                    1292,
+                    615,
+                    1337
+                ],
+                "confidence": 69.76,
+                "page": 2,
+                "label_confidence": 69.76,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 78.83
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

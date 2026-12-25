@@ -1,0 +1,5130 @@
+{
+    "document_id": "rpmp0137",
+    "source": "C:\\Users\\Admin\\Mahipal\\cmul8-invoice-extraction\\data\\raw\\invoices\\rpmp0137.pdf",
+    "dpi": 200,
+    "ocr_config": "--oem 3 --psm 11",
+    "pages": [
+        {
+            "page": 1,
+            "width": 1600,
+            "height": 2100,
+            "regions": [
+                {
+                    "text": "DIXON & PARTNERS",
+                    "confidence": 94.0,
+                    "box": [
+                        419,
+                        101,
+                        1096,
+                        203
+                    ],
+                    "words": [
+                        {
+                            "text": "DIXON",
+                            "confidence": 93.0,
+                            "box": [
+                                419,
+                                101,
+                                645,
+                                201
+                            ],
+                            "block_num": 1,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "&",
+                            "confidence": 93.0,
+                            "box": [
+                                655,
+                                107,
+                                715,
+                                203
+                            ],
+                            "block_num": 1,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PARTNERS",
+                            "confidence": 96.0,
+                            "box": [
+                                727,
+                                103,
+                                1096,
+                                203
+                            ],
+                            "block_num": 1,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Marketing * Strategy * Promotion",
+                    "confidence": 84.2,
+                    "box": [
+                        585,
+                        224,
+                        933,
+                        248
+                    ],
+                    "words": [
+                        {
+                            "text": "Marketing",
+                            "confidence": 91.0,
+                            "box": [
+                                585,
+                                224,
+                                685,
+                                247
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 84.0,
+                            "box": [
+                                700,
+                                228,
+                                707,
+                                236
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Strategy",
+                            "confidence": 91.0,
+                            "box": [
+                                721,
+                                225,
+                                801,
+                                248
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 71.0,
+                            "box": [
+                                817,
+                                229,
+                                823,
+                                236
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Promotion",
+                            "confidence": 84.0,
+                            "box": [
+                                836,
+                                225,
+                                933,
+                                241
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "INVOICE",
+                    "confidence": 95.0,
+                    "box": [
+                        560,
+                        316,
+                        731,
+                        344
+                    ],
+                    "words": [
+                        {
+                            "text": "INVOICE",
+                            "confidence": 95.0,
+                            "box": [
+                                560,
+                                316,
+                                731,
+                                344
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TO",
+                    "confidence": 96.0,
+                    "box": [
+                        80,
+                        447,
+                        117,
+                        468
+                    ],
+                    "words": [
+                        {
+                            "text": "TO",
+                            "confidence": 96.0,
+                            "box": [
+                                80,
+                                447,
+                                117,
+                                468
+                            ],
+                            "block_num": 4,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Tony Yensen",
+                    "confidence": 92.5,
+                    "box": [
+                        165,
+                        447,
+                        323,
+                        476
+                    ],
+                    "words": [
+                        {
+                            "text": "Tony",
+                            "confidence": 93.0,
+                            "box": [
+                                165,
+                                447,
+                                225,
+                                476
+                            ],
+                            "block_num": 5,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Yensen",
+                            "confidence": 92.0,
+                            "box": [
+                                235,
+                                447,
+                                323,
+                                469
+                            ],
+                            "block_num": 5,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "INVOICE #",
+                    "confidence": 90.0,
+                    "box": [
+                        893,
+                        445,
+                        1036,
+                        468
+                    ],
+                    "words": [
+                        {
+                            "text": "INVOICE",
+                            "confidence": 90.0,
+                            "box": [
+                                893,
+                                445,
+                                1013,
+                                468
+                            ],
+                            "block_num": 6,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "#",
+                            "confidence": 90.0,
+                            "box": [
+                                1022,
+                                445,
+                                1036,
+                                467
+                            ],
+                            "block_num": 6,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "1020",
+                    "confidence": 95.0,
+                    "box": [
+                        1171,
+                        445,
+                        1225,
+                        467
+                    ],
+                    "words": [
+                        {
+                            "text": "1020",
+                            "confidence": 95.0,
+                            "box": [
+                                1171,
+                                445,
+                                1225,
+                                467
+                            ],
+                            "block_num": 7,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "American Tobacco Co.",
+                    "confidence": 92.67,
+                    "box": [
+                        164,
+                        488,
+                        436,
+                        511
+                    ],
+                    "words": [
+                        {
+                            "text": "American",
+                            "confidence": 96.0,
+                            "box": [
+                                164,
+                                488,
+                                277,
+                                511
+                            ],
+                            "block_num": 8,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Tobacco",
+                            "confidence": 96.0,
+                            "box": [
+                                287,
+                                488,
+                                388,
+                                511
+                            ],
+                            "block_num": 8,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Co.",
+                            "confidence": 86.0,
+                            "box": [
+                                397,
+                                488,
+                                436,
+                                511
+                            ],
+                            "block_num": 8,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "DATE",
+                    "confidence": 96.0,
+                    "box": [
+                        892,
+                        488,
+                        969,
+                        509
+                    ],
+                    "words": [
+                        {
+                            "text": "DATE",
+                            "confidence": 96.0,
+                            "box": [
+                                892,
+                                488,
+                                969,
+                                509
+                            ],
+                            "block_num": 9,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "12/3/93",
+                    "confidence": 96.0,
+                    "box": [
+                        1139,
+                        487,
+                        1223,
+                        508
+                    ],
+                    "words": [
+                        {
+                            "text": "12/3/93",
+                            "confidence": 96.0,
+                            "box": [
+                                1139,
+                                487,
+                                1223,
+                                508
+                            ],
+                            "block_num": 10,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "6 Stamford Forum",
+                    "confidence": 92.0,
+                    "box": [
+                        164,
+                        529,
+                        384,
+                        552
+                    ],
+                    "words": [
+                        {
+                            "text": "6",
+                            "confidence": 85.0,
+                            "box": [
+                                164,
+                                529,
+                                179,
+                                551
+                            ],
+                            "block_num": 11,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Stamford",
+                            "confidence": 96.0,
+                            "box": [
+                                189,
+                                529,
+                                296,
+                                552
+                            ],
+                            "block_num": 11,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Forum",
+                            "confidence": 95.0,
+                            "box": [
+                                304,
+                                531,
+                                384,
+                                551
+                            ],
+                            "block_num": 11,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "ACCOUNT",
+                    "confidence": 96.0,
+                    "box": [
+                        893,
+                        528,
+                        1033,
+                        551
+                    ],
+                    "words": [
+                        {
+                            "text": "ACCOUNT",
+                            "confidence": 96.0,
+                            "box": [
+                                893,
+                                528,
+                                1033,
+                                551
+                            ],
+                            "block_num": 12,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "2432",
+                    "confidence": 96.0,
+                    "box": [
+                        1167,
+                        529,
+                        1225,
+                        549
+                    ],
+                    "words": [
+                        {
+                            "text": "2432",
+                            "confidence": 96.0,
+                            "box": [
+                                1167,
+                                529,
+                                1225,
+                                549
+                            ],
+                            "block_num": 13,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "P.O. NUMB",
+                    "confidence": 90.5,
+                    "box": [
+                        892,
+                        571,
+                        1040,
+                        592
+                    ],
+                    "words": [
+                        {
+                            "text": "P.O.",
+                            "confidence": 90.0,
+                            "box": [
+                                892,
+                                571,
+                                943,
+                                592
+                            ],
+                            "block_num": 14,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "NUMB",
+                            "confidence": 91.0,
+                            "box": [
+                                952,
+                                571,
+                                1040,
+                                592
+                            ],
+                            "block_num": 14,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Estimate",
+                    "confidence": 96.0,
+                    "box": [
+                        1123,
+                        569,
+                        1225,
+                        591
+                    ],
+                    "words": [
+                        {
+                            "text": "Estimate",
+                            "confidence": 96.0,
+                            "box": [
+                                1123,
+                                569,
+                                1225,
+                                591
+                            ],
+                            "block_num": 15,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Stamford, CT 06901-3222",
+                    "confidence": 66.67,
+                    "box": [
+                        165,
+                        571,
+                        485,
+                        596
+                    ],
+                    "words": [
+                        {
+                            "text": "Stamford,",
+                            "confidence": 96.0,
+                            "box": [
+                                165,
+                                571,
+                                280,
+                                596
+                            ],
+                            "block_num": 16,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "CT",
+                            "confidence": 52.0,
+                            "box": [
+                                291,
+                                571,
+                                327,
+                                592
+                            ],
+                            "block_num": 16,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "06901-3222",
+                            "confidence": 52.0,
+                            "box": [
+                                344,
+                                572,
+                                485,
+                                592
+                            ],
+                            "block_num": 16,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TERMS",
+                    "confidence": 96.0,
+                    "box": [
+                        892,
+                        611,
+                        988,
+                        632
+                    ],
+                    "words": [
+                        {
+                            "text": "TERMS",
+                            "confidence": 96.0,
+                            "box": [
+                                892,
+                                611,
+                                988,
+                                632
+                            ],
+                            "block_num": 17,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Upon Receipt",
+                    "confidence": 96.0,
+                    "box": [
+                        1063,
+                        610,
+                        1225,
+                        639
+                    ],
+                    "words": [
+                        {
+                            "text": "Upon",
+                            "confidence": 96.0,
+                            "box": [
+                                1063,
+                                611,
+                                1128,
+                                639
+                            ],
+                            "block_num": 18,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Receipt",
+                            "confidence": 96.0,
+                            "box": [
+                                1136,
+                                610,
+                                1225,
+                                639
+                            ],
+                            "block_num": 18,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SHIP TO:",
+                    "confidence": 92.5,
+                    "box": [
+                        80,
+                        652,
+                        195,
+                        675
+                    ],
+                    "words": [
+                        {
+                            "text": "SHIP",
+                            "confidence": 96.0,
+                            "box": [
+                                80,
+                                652,
+                                141,
+                                673
+                            ],
+                            "block_num": 19,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "TO:",
+                            "confidence": 89.0,
+                            "box": [
+                                151,
+                                653,
+                                195,
+                                675
+                            ],
+                            "block_num": 19,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SHIP VIA",
+                    "confidence": 92.0,
+                    "box": [
+                        893,
+                        652,
+                        1016,
+                        673
+                    ],
+                    "words": [
+                        {
+                            "text": "SHIP",
+                            "confidence": 95.0,
+                            "box": [
+                                893,
+                                652,
+                                955,
+                                673
+                            ],
+                            "block_num": 20,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "VIA",
+                            "confidence": 89.0,
+                            "box": [
+                                964,
+                                653,
+                                1016,
+                                673
+                            ],
+                            "block_num": 20,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Delivered",
+                    "confidence": 96.0,
+                    "box": [
+                        1112,
+                        651,
+                        1225,
+                        673
+                    ],
+                    "words": [
+                        {
+                            "text": "Delivered",
+                            "confidence": 96.0,
+                            "box": [
+                                1112,
+                                651,
+                                1225,
+                                673
+                            ],
+                            "block_num": 21,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "FOB",
+                    "confidence": 96.0,
+                    "box": [
+                        892,
+                        693,
+                        947,
+                        715
+                    ],
+                    "words": [
+                        {
+                            "text": "FOB",
+                            "confidence": 96.0,
+                            "box": [
+                                892,
+                                693,
+                                947,
+                                715
+                            ],
+                            "block_num": 22,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "CT",
+                    "confidence": 94.0,
+                    "box": [
+                        1189,
+                        693,
+                        1225,
+                        715
+                    ],
+                    "words": [
+                        {
+                            "text": "CT",
+                            "confidence": 94.0,
+                            "box": [
+                                1189,
+                                693,
+                                1225,
+                                715
+                            ],
+                            "block_num": 23,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SALESMA.",
+                    "confidence": 70.0,
+                    "box": [
+                        893,
+                        735,
+                        1028,
+                        756
+                    ],
+                    "words": [
+                        {
+                            "text": "SALESMA.",
+                            "confidence": 70.0,
+                            "box": [
+                                893,
+                                735,
+                                1028,
+                                756
+                            ],
+                            "block_num": 24,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "001",
+                    "confidence": 81.0,
+                    "box": [
+                        1181,
+                        735,
+                        1221,
+                        756
+                    ],
+                    "words": [
+                        {
+                            "text": "001",
+                            "confidence": 81.0,
+                            "box": [
+                                1181,
+                                735,
+                                1221,
+                                756
+                            ],
+                            "block_num": 25,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "NOTES:",
+                    "confidence": 96.0,
+                    "box": [
+                        892,
+                        776,
+                        992,
+                        797
+                    ],
+                    "words": [
+                        {
+                            "text": "NOTES:",
+                            "confidence": 96.0,
+                            "box": [
+                                892,
+                                776,
+                                992,
+                                797
+                            ],
+                            "block_num": 26,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "—-",
+                    "confidence": 57.0,
+                    "box": [
+                        72,
+                        880,
+                        108,
+                        881
+                    ],
+                    "words": [
+                        {
+                            "text": "—-",
+                            "confidence": 57.0,
+                            "box": [
+                                72,
+                                880,
+                                108,
+                                881
+                            ],
+                            "block_num": 27,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "=",
+                    "confidence": 28.0,
+                    "box": [
+                        931,
+                        879,
+                        947,
+                        881
+                    ],
+                    "words": [
+                        {
+                            "text": "=",
+                            "confidence": 28.0,
+                            "box": [
+                                931,
+                                879,
+                                947,
+                                881
+                            ],
+                            "block_num": 28,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "=",
+                    "confidence": 20.0,
+                    "box": [
+                        1195,
+                        879,
+                        1204,
+                        881
+                    ],
+                    "words": [
+                        {
+                            "text": "=",
+                            "confidence": 20.0,
+                            "box": [
+                                1195,
+                                879,
+                                1204,
+                                881
+                            ],
+                            "block_num": 29,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "(3]%",
+                    "confidence": 14.0,
+                    "box": [
+                        83,
+                        905,
+                        133,
+                        923
+                    ],
+                    "words": [
+                        {
+                            "text": "(3]%",
+                            "confidence": 14.0,
+                            "box": [
+                                83,
+                                905,
+                                133,
+                                923
+                            ],
+                            "block_num": 30,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Isl",
+                    "confidence": 46.0,
+                    "box": [
+                        177,
+                        905,
+                        237,
+                        923
+                    ],
+                    "words": [
+                        {
+                            "text": "Isl",
+                            "confidence": 46.0,
+                            "box": [
+                                177,
+                                905,
+                                237,
+                                923
+                            ],
+                            "block_num": 31,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "--—-",
+                    "confidence": 39.0,
+                    "box": [
+                        276,
+                        932,
+                        331,
+                        933
+                    ],
+                    "words": [
+                        {
+                            "text": "--—-",
+                            "confidence": 39.0,
+                            "box": [
+                                276,
+                                932,
+                                331,
+                                933
+                            ],
+                            "block_num": 32,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "“Pst LET TOns",
+                    "confidence": 19.0,
+                    "box": [
+                        447,
+                        905,
+                        671,
+                        933
+                    ],
+                    "words": [
+                        {
+                            "text": "“Pst",
+                            "confidence": 40.0,
+                            "box": [
+                                447,
+                                905,
+                                535,
+                                933
+                            ],
+                            "block_num": 33,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "LET",
+                            "confidence": 17.0,
+                            "box": [
+                                556,
+                                905,
+                                589,
+                                933
+                            ],
+                            "block_num": 33,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "TOns",
+                            "confidence": 0.0,
+                            "box": [
+                                609,
+                                905,
+                                671,
+                                924
+                            ],
+                            "block_num": 33,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "L NIE PRIC AMOUNT. j",
+                    "confidence": 55.0,
+                    "box": [
+                        885,
+                        879,
+                        1229,
+                        931
+                    ],
+                    "words": [
+                        {
+                            "text": "L",
+                            "confidence": 23.0,
+                            "box": [
+                                885,
+                                904,
+                                895,
+                                925
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "NIE",
+                            "confidence": 23.0,
+                            "box": [
+                                905,
+                                904,
+                                953,
+                                923
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PRIC",
+                            "confidence": 74.0,
+                            "box": [
+                                964,
+                                879,
+                                1032,
+                                924
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "AMOUNT.",
+                            "confidence": 81.0,
+                            "box": [
+                                1074,
+                                904,
+                                1199,
+                                924
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "j",
+                            "confidence": 74.0,
+                            "box": [
+                                1228,
+                                912,
+                                1229,
+                                931
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "lea",
+                    "confidence": 68.0,
+                    "box": [
+                        139,
+                        991,
+                        187,
+                        1011
+                    ],
+                    "words": [
+                        {
+                            "text": "lea",
+                            "confidence": 68.0,
+                            "box": [
+                                139,
+                                991,
+                                187,
+                                1011
+                            ],
+                            "block_num": 35,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Design/Layout/Copy - Direct Mailer",
+                    "confidence": 94.25,
+                    "box": [
+                        264,
+                        989,
+                        695,
+                        1017
+                    ],
+                    "words": [
+                        {
+                            "text": "Design/Layout/Copy",
+                            "confidence": 92.0,
+                            "box": [
+                                264,
+                                989,
+                                511,
+                                1017
+                            ],
+                            "block_num": 36,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "-",
+                            "confidence": 93.0,
+                            "box": [
+                                519,
+                                1001,
+                                527,
+                                1005
+                            ],
+                            "block_num": 36,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Direct",
+                            "confidence": 96.0,
+                            "box": [
+                                536,
+                                989,
+                                608,
+                                1012
+                            ],
+                            "block_num": 36,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Mailer",
+                            "confidence": 96.0,
+                            "box": [
+                                617,
+                                989,
+                                695,
+                                1012
+                            ],
+                            "block_num": 36,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$450.00",
+                    "confidence": 76.0,
+                    "box": [
+                        1119,
+                        989,
+                        1212,
+                        1011
+                    ],
+                    "words": [
+                        {
+                            "text": "$450.00",
+                            "confidence": 76.0,
+                            "box": [
+                                1119,
+                                989,
+                                1212,
+                                1011
+                            ],
+                            "block_num": 37,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "lea",
+                    "confidence": 89.0,
+                    "box": [
+                        139,
+                        1032,
+                        187,
+                        1053
+                    ],
+                    "words": [
+                        {
+                            "text": "lea",
+                            "confidence": 89.0,
+                            "box": [
+                                139,
+                                1032,
+                                187,
+                                1053
+                            ],
+                            "block_num": 38,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Tight Super Package Comp",
+                    "confidence": 95.75,
+                    "box": [
+                        265,
+                        1032,
+                        589,
+                        1060
+                    ],
+                    "words": [
+                        {
+                            "text": "Tight",
+                            "confidence": 96.0,
+                            "box": [
+                                265,
+                                1032,
+                                327,
+                                1059
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Super",
+                            "confidence": 96.0,
+                            "box": [
+                                337,
+                                1032,
+                                405,
+                                1060
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Package",
+                            "confidence": 96.0,
+                            "box": [
+                                413,
+                                1032,
+                                511,
+                                1060
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Comp",
+                            "confidence": 95.0,
+                            "box": [
+                                520,
+                                1032,
+                                589,
+                                1059
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$525.00",
+                    "confidence": 93.0,
+                    "box": [
+                        1119,
+                        1032,
+                        1212,
+                        1053
+                    ],
+                    "words": [
+                        {
+                            "text": "$525.00",
+                            "confidence": 93.0,
+                            "box": [
+                                1119,
+                                1032,
+                                1212,
+                                1053
+                            ],
+                            "block_num": 40,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "1 ea",
+                    "confidence": 91.0,
+                    "box": [
+                        139,
+                        1075,
+                        185,
+                        1096
+                    ],
+                    "words": [
+                        {
+                            "text": "1",
+                            "confidence": 91.0,
+                            "box": [
+                                139,
+                                1075,
+                                145,
+                                1095
+                            ],
+                            "block_num": 41,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ea",
+                            "confidence": 91.0,
+                            "box": [
+                                161,
+                                1081,
+                                185,
+                                1096
+                            ],
+                            "block_num": 41,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Mechanical For Mailer",
+                    "confidence": 96.0,
+                    "box": [
+                        264,
+                        1075,
+                        531,
+                        1097
+                    ],
+                    "words": [
+                        {
+                            "text": "Mechanical",
+                            "confidence": 96.0,
+                            "box": [
+                                264,
+                                1075,
+                                399,
+                                1096
+                            ],
+                            "block_num": 42,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "For",
+                            "confidence": 96.0,
+                            "box": [
+                                407,
+                                1076,
+                                448,
+                                1096
+                            ],
+                            "block_num": 42,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Mailer",
+                            "confidence": 96.0,
+                            "box": [
+                                455,
+                                1075,
+                                531,
+                                1097
+                            ],
+                            "block_num": 42,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "a",
+                    "confidence": 38.0,
+                    "box": [
+                        735,
+                        1085,
+                        760,
+                        1088
+                    ],
+                    "words": [
+                        {
+                            "text": "a",
+                            "confidence": 38.0,
+                            "box": [
+                                735,
+                                1085,
+                                760,
+                                1088
+                            ],
+                            "block_num": 43,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "“$375.00",
+                    "confidence": 59.0,
+                    "box": [
+                        1094,
+                        1075,
+                        1212,
+                        1097
+                    ],
+                    "words": [
+                        {
+                            "text": "“$375.00",
+                            "confidence": 59.0,
+                            "box": [
+                                1094,
+                                1075,
+                                1212,
+                                1097
+                            ],
+                            "block_num": 44,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "a",
+                    "confidence": 29.0,
+                    "box": [
+                        888,
+                        1113,
+                        949,
+                        1122
+                    ],
+                    "words": [
+                        {
+                            "text": "a",
+                            "confidence": 29.0,
+                            "box": [
+                                888,
+                                1113,
+                                949,
+                                1122
+                            ],
+                            "block_num": 45,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "we",
+                    "confidence": 41.0,
+                    "box": [
+                        857,
+                        1227,
+                        888,
+                        1236
+                    ],
+                    "words": [
+                        {
+                            "text": "we",
+                            "confidence": 41.0,
+                            "box": [
+                                857,
+                                1227,
+                                888,
+                                1236
+                            ],
+                            "block_num": 46,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Pe",
+                    "confidence": 39.0,
+                    "box": [
+                        864,
+                        1220,
+                        928,
+                        1227
+                    ],
+                    "words": [
+                        {
+                            "text": "Pe",
+                            "confidence": 39.0,
+                            "box": [
+                                864,
+                                1220,
+                                928,
+                                1227
+                            ],
+                            "block_num": 47,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "oer]",
+                    "confidence": 23.0,
+                    "box": [
+                        927,
+                        1225,
+                        953,
+                        1237
+                    ],
+                    "words": [
+                        {
+                            "text": "oer]",
+                            "confidence": 23.0,
+                            "box": [
+                                927,
+                                1225,
+                                953,
+                                1237
+                            ],
+                            "block_num": 48,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "an",
+                    "confidence": 44.0,
+                    "box": [
+                        709,
+                        1264,
+                        741,
+                        1268
+                    ],
+                    "words": [
+                        {
+                            "text": "an",
+                            "confidence": 44.0,
+                            "box": [
+                                709,
+                                1264,
+                                741,
+                                1268
+                            ],
+                            "block_num": 49,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "FZ",
+                    "confidence": 10.0,
+                    "box": [
+                        960,
+                        1216,
+                        999,
+                        1247
+                    ],
+                    "words": [
+                        {
+                            "text": "FZ",
+                            "confidence": 10.0,
+                            "box": [
+                                960,
+                                1216,
+                                999,
+                                1247
+                            ],
+                            "block_num": 50,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "=,",
+                    "confidence": 18.0,
+                    "box": [
+                        740,
+                        1284,
+                        761,
+                        1288
+                    ],
+                    "words": [
+                        {
+                            "text": "=,",
+                            "confidence": 18.0,
+                            "box": [
+                                740,
+                                1284,
+                                761,
+                                1288
+                            ],
+                            "block_num": 51,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "——",
+                    "confidence": 47.0,
+                    "box": [
+                        918,
+                        1269,
+                        963,
+                        1273
+                    ],
+                    "words": [
+                        {
+                            "text": "——",
+                            "confidence": 47.0,
+                            "box": [
+                                918,
+                                1269,
+                                963,
+                                1273
+                            ],
+                            "block_num": 52,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "-.",
+                    "confidence": 9.0,
+                    "box": [
+                        1067,
+                        1352,
+                        1077,
+                        1355
+                    ],
+                    "words": [
+                        {
+                            "text": "-.",
+                            "confidence": 9.0,
+                            "box": [
+                                1067,
+                                1352,
+                                1077,
+                                1355
+                            ],
+                            "block_num": 53,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "a EE",
+                    "confidence": 18.5,
+                    "box": [
+                        859,
+                        1373,
+                        1072,
+                        1401
+                    ],
+                    "words": [
+                        {
+                            "text": "a",
+                            "confidence": 19.0,
+                            "box": [
+                                859,
+                                1373,
+                                918,
+                                1401
+                            ],
+                            "block_num": 54,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "EE",
+                            "confidence": 18.0,
+                            "box": [
+                                1010,
+                                1385,
+                                1072,
+                                1393
+                            ],
+                            "block_num": 54,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "|",
+                    "confidence": 48.0,
+                    "box": [
+                        968,
+                        1428,
+                        1075,
+                        1432
+                    ],
+                    "words": [
+                        {
+                            "text": "|",
+                            "confidence": 48.0,
+                            "box": [
+                                968,
+                                1428,
+                                1075,
+                                1432
+                            ],
+                            "block_num": 55,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "PLEASE PAY FROM THIS INVOICE",
+                    "confidence": 95.8,
+                    "box": [
+                        69,
+                        1660,
+                        540,
+                        1681
+                    ],
+                    "words": [
+                        {
+                            "text": "PLEASE",
+                            "confidence": 96.0,
+                            "box": [
+                                69,
+                                1660,
+                                179,
+                                1681
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PAY",
+                            "confidence": 96.0,
+                            "box": [
+                                187,
+                                1660,
+                                245,
+                                1681
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "FROM",
+                            "confidence": 96.0,
+                            "box": [
+                                253,
+                                1660,
+                                337,
+                                1681
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "THIS",
+                            "confidence": 96.0,
+                            "box": [
+                                345,
+                                1660,
+                                409,
+                                1681
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "INVOICE",
+                            "confidence": 95.0,
+                            "box": [
+                                420,
+                                1660,
+                                540,
+                                1681
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SUBTOTAL",
+                    "confidence": 96.0,
+                    "box": [
+                        888,
+                        1660,
+                        1039,
+                        1681
+                    ],
+                    "words": [
+                        {
+                            "text": "SUBTOTAL",
+                            "confidence": 96.0,
+                            "box": [
+                                888,
+                                1660,
+                                1039,
+                                1681
+                            ],
+                            "block_num": 57,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$1,350.00",
+                    "confidence": 0.0,
+                    "box": [
+                        1092,
+                        1660,
+                        1208,
+                        1685
+                    ],
+                    "words": [
+                        {
+                            "text": "$1,350.00",
+                            "confidence": 0.0,
+                            "box": [
+                                1092,
+                                1660,
+                                1208,
+                                1685
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "A FINANCE CHARGE OF 1.5% PER MONTH",
+                    "confidence": 81.43,
+                    "box": [
+                        69,
+                        1696,
+                        649,
+                        1719
+                    ],
+                    "words": [
+                        {
+                            "text": "A",
+                            "confidence": 46.0,
+                            "box": [
+                                69,
+                                1696,
+                                87,
+                                1717
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "FINANCE",
+                            "confidence": 46.0,
+                            "box": [
+                                95,
+                                1696,
+                                225,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "CHARGE",
+                            "confidence": 95.0,
+                            "box": [
+                                235,
+                                1697,
+                                355,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "OF",
+                            "confidence": 95.0,
+                            "box": [
+                                364,
+                                1697,
+                                400,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "1.5%",
+                            "confidence": 96.0,
+                            "box": [
+                                412,
+                                1697,
+                                469,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PER",
+                            "confidence": 96.0,
+                            "box": [
+                                479,
+                                1699,
+                                532,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "MONTH",
+                            "confidence": 96.0,
+                            "box": [
+                                540,
+                                1697,
+                                649,
+                                1719
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TAX",
+                    "confidence": 96.0,
+                    "box": [
+                        885,
+                        1697,
+                        944,
+                        1719
+                    ],
+                    "words": [
+                        {
+                            "text": "TAX",
+                            "confidence": 96.0,
+                            "box": [
+                                885,
+                                1697,
+                                944,
+                                1719
+                            ],
+                            "block_num": 60,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$0.00",
+                    "confidence": 90.0,
+                    "box": [
+                        1144,
+                        1696,
+                        1208,
+                        1720
+                    ],
+                    "words": [
+                        {
+                            "text": "$0.00",
+                            "confidence": 90.0,
+                            "box": [
+                                1144,
+                                1696,
+                                1208,
+                                1720
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "WILL APPLY TO UNPAID BALANCES OVER 30 DAYS.",
+                    "confidence": 93.88,
+                    "box": [
+                        69,
+                        1735,
+                        792,
+                        1757
+                    ],
+                    "words": [
+                        {
+                            "text": "WILL",
+                            "confidence": 94.0,
+                            "box": [
+                                69,
+                                1735,
+                                142,
+                                1756
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "APPLY",
+                            "confidence": 95.0,
+                            "box": [
+                                151,
+                                1735,
+                                244,
+                                1756
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "TO",
+                            "confidence": 95.0,
+                            "box": [
+                                252,
+                                1735,
+                                291,
+                                1756
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "UNPAID",
+                            "confidence": 95.0,
+                            "box": [
+                                300,
+                                1735,
+                                411,
+                                1756
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "BALANCES",
+                            "confidence": 96.0,
+                            "box": [
+                                419,
+                                1735,
+                                572,
+                                1757
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "OVER",
+                            "confidence": 96.0,
+                            "box": [
+                                583,
+                                1735,
+                                663,
+                                1757
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "30",
+                            "confidence": 95.0,
+                            "box": [
+                                671,
+                                1736,
+                                699,
+                                1756
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "DAYS.",
+                            "confidence": 85.0,
+                            "box": [
+                                707,
+                                1736,
+                                792,
+                                1757
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TOTAL",
+                    "confidence": 96.0,
+                    "box": [
+                        885,
+                        1735,
+                        980,
+                        1757
+                    ],
+                    "words": [
+                        {
+                            "text": "TOTAL",
+                            "confidence": 96.0,
+                            "box": [
+                                885,
+                                1735,
+                                980,
+                                1757
+                            ],
+                            "block_num": 63,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$1,350.00",
+                    "confidence": 96.0,
+                    "box": [
+                        1091,
+                        1735,
+                        1208,
+                        1761
+                    ],
+                    "words": [
+                        {
+                            "text": "$1,350.00",
+                            "confidence": 96.0,
+                            "box": [
+                                1091,
+                                1735,
+                                1208,
+                                1761
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Dixon & Partners, Inc. * 3 Morgan Avenue",
+                    "confidence": 87.12,
+                    "box": [
+                        222,
+                        1829,
+                        580,
+                        1849
+                    ],
+                    "words": [
+                        {
+                            "text": "Dixon",
+                            "confidence": 92.0,
+                            "box": [
+                                222,
+                                1829,
+                                269,
+                                1844
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "&",
+                            "confidence": 92.0,
+                            "box": [
+                                276,
+                                1831,
+                                291,
+                                1844
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Partners,",
+                            "confidence": 96.0,
+                            "box": [
+                                296,
+                                1831,
+                                369,
+                                1845
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Inc.",
+                            "confidence": 91.0,
+                            "box": [
+                                376,
+                                1831,
+                                405,
+                                1844
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 88.0,
+                            "box": [
+                                417,
+                                1832,
+                                421,
+                                1839
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "3",
+                            "confidence": 96.0,
+                            "box": [
+                                435,
+                                1831,
+                                444,
+                                1844
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Morgan",
+                            "confidence": 90.0,
+                            "box": [
+                                449,
+                                1831,
+                                513,
+                                1849
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Avenue",
+                            "confidence": 52.0,
+                            "box": [
+                                520,
+                                1832,
+                                580,
+                                1844
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Norwatk, Connecticut 06851-5006",
+                    "confidence": 83.0,
+                    "box": [
+                        611,
+                        1832,
+                        888,
+                        1848
+                    ],
+                    "words": [
+                        {
+                            "text": "Norwatk,",
+                            "confidence": 85.0,
+                            "box": [
+                                611,
+                                1832,
+                                684,
+                                1848
+                            ],
+                            "block_num": 66,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Connecticut",
+                            "confidence": 84.0,
+                            "box": [
+                                689,
+                                1832,
+                                784,
+                                1845
+                            ],
+                            "block_num": 66,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "06851-5006",
+                            "confidence": 80.0,
+                            "box": [
+                                795,
+                                1832,
+                                888,
+                                1847
+                            ],
+                            "block_num": 66,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Office: 203-854-9516 * Fux: 203-638-6451",
+                    "confidence": 89.8,
+                    "box": [
+                        916,
+                        1829,
+                        1265,
+                        1857
+                    ],
+                    "words": [
+                        {
+                            "text": "Office:",
+                            "confidence": 92.0,
+                            "box": [
+                                916,
+                                1829,
+                                971,
+                                1857
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "203-854-9516",
+                            "confidence": 90.0,
+                            "box": [
+                                981,
+                                1829,
+                                1087,
+                                1857
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 89.0,
+                            "box": [
+                                1100,
+                                1835,
+                                1105,
+                                1841
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Fux:",
+                            "confidence": 93.0,
+                            "box": [
+                                1118,
+                                1833,
+                                1148,
+                                1847
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "203-638-6451",
+                            "confidence": 85.0,
+                            "box": [
+                                1156,
+                                1833,
+                                1265,
+                                1848
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                }
+            ],
+            "ocr_engine": "tesseract"
+        },
+        {
+            "page": 2,
+            "width": 1600,
+            "height": 2100,
+            "regions": [
+                {
+                    "text": "of?",
+                    "confidence": 20.0,
+                    "box": [
+                        123,
+                        115,
+                        144,
+                        129
+                    ],
+                    "words": [
+                        {
+                            "text": "of?",
+                            "confidence": 20.0,
+                            "box": [
+                                123,
+                                115,
+                                144,
+                                129
+                            ],
+                            "block_num": 1,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "DIXON & PARTN ERS",
+                    "confidence": 90.25,
+                    "box": [
+                        459,
+                        89,
+                        1125,
+                        244
+                    ],
+                    "words": [
+                        {
+                            "text": "DIXON",
+                            "confidence": 93.0,
+                            "box": [
+                                459,
+                                89,
+                                686,
+                                189
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "&",
+                            "confidence": 93.0,
+                            "box": [
+                                695,
+                                96,
+                                755,
+                                189
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PARTN",
+                            "confidence": 81.0,
+                            "box": [
+                                765,
+                                91,
+                                999,
+                                189
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ERS",
+                            "confidence": 94.0,
+                            "box": [
+                                997,
+                                101,
+                                1125,
+                                244
+                            ],
+                            "block_num": 2,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Marketing + Strategy + Promotion",
+                    "confidence": 84.4,
+                    "box": [
+                        625,
+                        207,
+                        969,
+                        241
+                    ],
+                    "words": [
+                        {
+                            "text": "Marketing",
+                            "confidence": 96.0,
+                            "box": [
+                                625,
+                                211,
+                                744,
+                                236
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "+",
+                            "confidence": 41.0,
+                            "box": [
+                                740,
+                                207,
+                                746,
+                                241
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Strategy",
+                            "confidence": 96.0,
+                            "box": [
+                                759,
+                                212,
+                                860,
+                                236
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "+",
+                            "confidence": 94.0,
+                            "box": [
+                                850,
+                                207,
+                                862,
+                                241
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Promotion",
+                            "confidence": 95.0,
+                            "box": [
+                                873,
+                                212,
+                                969,
+                                231
+                            ],
+                            "block_num": 3,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "INVOICE",
+                    "confidence": 96.0,
+                    "box": [
+                        599,
+                        305,
+                        768,
+                        333
+                    ],
+                    "words": [
+                        {
+                            "text": "INVOICE",
+                            "confidence": 96.0,
+                            "box": [
+                                599,
+                                305,
+                                768,
+                                333
+                            ],
+                            "block_num": 4,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TO.",
+                    "confidence": 79.0,
+                    "box": [
+                        119,
+                        435,
+                        157,
+                        456
+                    ],
+                    "words": [
+                        {
+                            "text": "TO.",
+                            "confidence": 79.0,
+                            "box": [
+                                119,
+                                435,
+                                157,
+                                456
+                            ],
+                            "block_num": 5,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Tony Yensen",
+                    "confidence": 92.5,
+                    "box": [
+                        205,
+                        435,
+                        361,
+                        456
+                    ],
+                    "words": [
+                        {
+                            "text": "Tony",
+                            "confidence": 93.0,
+                            "box": [
+                                205,
+                                435,
+                                252,
+                                456
+                            ],
+                            "block_num": 6,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Yensen",
+                            "confidence": 92.0,
+                            "box": [
+                                275,
+                                435,
+                                361,
+                                456
+                            ],
+                            "block_num": 6,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "INVOICE #",
+                    "confidence": 91.0,
+                    "box": [
+                        927,
+                        435,
+                        1069,
+                        456
+                    ],
+                    "words": [
+                        {
+                            "text": "INVOICE",
+                            "confidence": 93.0,
+                            "box": [
+                                927,
+                                435,
+                                1047,
+                                456
+                            ],
+                            "block_num": 7,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "#",
+                            "confidence": 89.0,
+                            "box": [
+                                1056,
+                                435,
+                                1069,
+                                456
+                            ],
+                            "block_num": 7,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "1020",
+                    "confidence": 96.0,
+                    "box": [
+                        1203,
+                        435,
+                        1259,
+                        456
+                    ],
+                    "words": [
+                        {
+                            "text": "1020",
+                            "confidence": 96.0,
+                            "box": [
+                                1203,
+                                435,
+                                1259,
+                                456
+                            ],
+                            "block_num": 8,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "American Tobacco Co.",
+                    "confidence": 94.0,
+                    "box": [
+                        204,
+                        476,
+                        469,
+                        499
+                    ],
+                    "words": [
+                        {
+                            "text": "American",
+                            "confidence": 94.0,
+                            "box": [
+                                204,
+                                476,
+                                317,
+                                498
+                            ],
+                            "block_num": 9,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Tobacco",
+                            "confidence": 96.0,
+                            "box": [
+                                325,
+                                476,
+                                427,
+                                499
+                            ],
+                            "block_num": 9,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Co.",
+                            "confidence": 92.0,
+                            "box": [
+                                436,
+                                476,
+                                469,
+                                499
+                            ],
+                            "block_num": 9,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "DATE",
+                    "confidence": 96.0,
+                    "box": [
+                        927,
+                        476,
+                        1004,
+                        497
+                    ],
+                    "words": [
+                        {
+                            "text": "DATE",
+                            "confidence": 96.0,
+                            "box": [
+                                927,
+                                476,
+                                1004,
+                                497
+                            ],
+                            "block_num": 10,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "12/3/93",
+                    "confidence": 96.0,
+                    "box": [
+                        1169,
+                        476,
+                        1256,
+                        497
+                    ],
+                    "words": [
+                        {
+                            "text": "12/3/93",
+                            "confidence": 96.0,
+                            "box": [
+                                1169,
+                                476,
+                                1256,
+                                497
+                            ],
+                            "block_num": 11,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "6 Stamford Forum",
+                    "confidence": 96.0,
+                    "box": [
+                        204,
+                        517,
+                        422,
+                        540
+                    ],
+                    "words": [
+                        {
+                            "text": "6",
+                            "confidence": 96.0,
+                            "box": [
+                                204,
+                                517,
+                                217,
+                                539
+                            ],
+                            "block_num": 12,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Stamford",
+                            "confidence": 96.0,
+                            "box": [
+                                228,
+                                517,
+                                336,
+                                540
+                            ],
+                            "block_num": 12,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Forum",
+                            "confidence": 96.0,
+                            "box": [
+                                343,
+                                519,
+                                422,
+                                540
+                            ],
+                            "block_num": 12,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "ACCOUNT",
+                    "confidence": 96.0,
+                    "box": [
+                        927,
+                        517,
+                        1065,
+                        540
+                    ],
+                    "words": [
+                        {
+                            "text": "ACCOUNT",
+                            "confidence": 96.0,
+                            "box": [
+                                927,
+                                517,
+                                1065,
+                                540
+                            ],
+                            "block_num": 13,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "2432",
+                    "confidence": 96.0,
+                    "box": [
+                        1199,
+                        517,
+                        1257,
+                        539
+                    ],
+                    "words": [
+                        {
+                            "text": "2432",
+                            "confidence": 96.0,
+                            "box": [
+                                1199,
+                                517,
+                                1257,
+                                539
+                            ],
+                            "block_num": 14,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Stamford, CT 06901-3222",
+                    "confidence": 74.67,
+                    "box": [
+                        205,
+                        559,
+                        524,
+                        581
+                    ],
+                    "words": [
+                        {
+                            "text": "Stamford,",
+                            "confidence": 96.0,
+                            "box": [
+                                205,
+                                559,
+                                312,
+                                581
+                            ],
+                            "block_num": 15,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "CT",
+                            "confidence": 64.0,
+                            "box": [
+                                329,
+                                560,
+                                367,
+                                581
+                            ],
+                            "block_num": 15,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "06901-3222",
+                            "confidence": 64.0,
+                            "box": [
+                                383,
+                                560,
+                                524,
+                                581
+                            ],
+                            "block_num": 15,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "P.O. NUMB",
+                    "confidence": 89.5,
+                    "box": [
+                        925,
+                        556,
+                        1076,
+                        593
+                    ],
+                    "words": [
+                        {
+                            "text": "P.O.",
+                            "confidence": 87.0,
+                            "box": [
+                                925,
+                                556,
+                                986,
+                                593
+                            ],
+                            "block_num": 16,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "NUMB",
+                            "confidence": 92.0,
+                            "box": [
+                                1001,
+                                556,
+                                1076,
+                                593
+                            ],
+                            "block_num": 16,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Estimate",
+                    "confidence": 96.0,
+                    "box": [
+                        1153,
+                        560,
+                        1257,
+                        581
+                    ],
+                    "words": [
+                        {
+                            "text": "Estimate",
+                            "confidence": 96.0,
+                            "box": [
+                                1153,
+                                560,
+                                1257,
+                                581
+                            ],
+                            "block_num": 17,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TERMS",
+                    "confidence": 95.0,
+                    "box": [
+                        925,
+                        601,
+                        1021,
+                        623
+                    ],
+                    "words": [
+                        {
+                            "text": "TERMS",
+                            "confidence": 95.0,
+                            "box": [
+                                925,
+                                601,
+                                1021,
+                                623
+                            ],
+                            "block_num": 18,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Upon Receipt",
+                    "confidence": 96.0,
+                    "box": [
+                        1094,
+                        600,
+                        1257,
+                        628
+                    ],
+                    "words": [
+                        {
+                            "text": "Upon",
+                            "confidence": 96.0,
+                            "box": [
+                                1094,
+                                600,
+                                1159,
+                                628
+                            ],
+                            "block_num": 19,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Receipt",
+                            "confidence": 96.0,
+                            "box": [
+                                1167,
+                                601,
+                                1257,
+                                628
+                            ],
+                            "block_num": 19,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SHIP TO",
+                    "confidence": 95.5,
+                    "box": [
+                        117,
+                        641,
+                        228,
+                        664
+                    ],
+                    "words": [
+                        {
+                            "text": "SHIP",
+                            "confidence": 95.0,
+                            "box": [
+                                117,
+                                641,
+                                180,
+                                663
+                            ],
+                            "block_num": 20,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "TO",
+                            "confidence": 96.0,
+                            "box": [
+                                189,
+                                641,
+                                228,
+                                664
+                            ],
+                            "block_num": 20,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SHIP VIA",
+                    "confidence": 96.0,
+                    "box": [
+                        927,
+                        637,
+                        1050,
+                        676
+                    ],
+                    "words": [
+                        {
+                            "text": "SHIP",
+                            "confidence": 96.0,
+                            "box": [
+                                927,
+                                637,
+                                985,
+                                676
+                            ],
+                            "block_num": 21,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "VIA",
+                            "confidence": 96.0,
+                            "box": [
+                                1001,
+                                637,
+                                1050,
+                                676
+                            ],
+                            "block_num": 21,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Delivered",
+                    "confidence": 96.0,
+                    "box": [
+                        1143,
+                        641,
+                        1256,
+                        664
+                    ],
+                    "words": [
+                        {
+                            "text": "Delivered",
+                            "confidence": 96.0,
+                            "box": [
+                                1143,
+                                641,
+                                1256,
+                                664
+                            ],
+                            "block_num": 22,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "FOB",
+                    "confidence": 96.0,
+                    "box": [
+                        924,
+                        683,
+                        979,
+                        704
+                    ],
+                    "words": [
+                        {
+                            "text": "FOB",
+                            "confidence": 96.0,
+                            "box": [
+                                924,
+                                683,
+                                979,
+                                704
+                            ],
+                            "block_num": 23,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "CT",
+                    "confidence": 96.0,
+                    "box": [
+                        1220,
+                        683,
+                        1256,
+                        704
+                    ],
+                    "words": [
+                        {
+                            "text": "CT",
+                            "confidence": 96.0,
+                            "box": [
+                                1220,
+                                683,
+                                1256,
+                                704
+                            ],
+                            "block_num": 24,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SALESMA",
+                    "confidence": 41.0,
+                    "box": [
+                        925,
+                        725,
+                        1060,
+                        747
+                    ],
+                    "words": [
+                        {
+                            "text": "SALESMA",
+                            "confidence": 41.0,
+                            "box": [
+                                925,
+                                725,
+                                1060,
+                                747
+                            ],
+                            "block_num": 25,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "001",
+                    "confidence": 95.0,
+                    "box": [
+                        1212,
+                        725,
+                        1252,
+                        745
+                    ],
+                    "words": [
+                        {
+                            "text": "001",
+                            "confidence": 95.0,
+                            "box": [
+                                1212,
+                                725,
+                                1252,
+                                745
+                            ],
+                            "block_num": 26,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "NOTES",
+                    "confidence": 96.0,
+                    "box": [
+                        924,
+                        767,
+                        1017,
+                        788
+                    ],
+                    "words": [
+                        {
+                            "text": "NOTES",
+                            "confidence": 96.0,
+                            "box": [
+                                924,
+                                767,
+                                1017,
+                                788
+                            ],
+                            "block_num": 27,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "-",
+                    "confidence": 75.0,
+                    "box": [
+                        1137,
+                        871,
+                        1145,
+                        872
+                    ],
+                    "words": [
+                        {
+                            "text": "-",
+                            "confidence": 75.0,
+                            "box": [
+                                1137,
+                                871,
+                                1145,
+                                872
+                            ],
+                            "block_num": 28,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "-",
+                    "confidence": 73.0,
+                    "box": [
+                        1180,
+                        871,
+                        1188,
+                        872
+                    ],
+                    "words": [
+                        {
+                            "text": "-",
+                            "confidence": 73.0,
+                            "box": [
+                                1180,
+                                871,
+                                1188,
+                                872
+                            ],
+                            "block_num": 29,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "|",
+                    "confidence": 43.0,
+                    "box": [
+                        213,
+                        896,
+                        216,
+                        912
+                    ],
+                    "words": [
+                        {
+                            "text": "|",
+                            "confidence": 43.0,
+                            "box": [
+                                213,
+                                896,
+                                216,
+                                912
+                            ],
+                            "block_num": 30,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "fol y",
+                    "confidence": 0.0,
+                    "box": [
+                        119,
+                        892,
+                        174,
+                        919
+                    ],
+                    "words": [
+                        {
+                            "text": "fol",
+                            "confidence": 0.0,
+                            "box": [
+                                119,
+                                896,
+                                171,
+                                913
+                            ],
+                            "block_num": 31,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "y",
+                            "confidence": 0.0,
+                            "box": [
+                                160,
+                                892,
+                                174,
+                                919
+                            ],
+                            "block_num": 31,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "a",
+                    "confidence": 28.0,
+                    "box": [
+                        257,
+                        896,
+                        275,
+                        913
+                    ],
+                    "words": [
+                        {
+                            "text": "a",
+                            "confidence": 28.0,
+                            "box": [
+                                257,
+                                896,
+                                275,
+                                913
+                            ],
+                            "block_num": 32,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "[1",
+                    "confidence": 53.0,
+                    "box": [
+                        512,
+                        897,
+                        535,
+                        915
+                    ],
+                    "words": [
+                        {
+                            "text": "[1",
+                            "confidence": 53.0,
+                            "box": [
+                                512,
+                                897,
+                                535,
+                                915
+                            ],
+                            "block_num": 33,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Clb ddes",
+                    "confidence": 0.0,
+                    "box": [
+                        568,
+                        893,
+                        687,
+                        925
+                    ],
+                    "words": [
+                        {
+                            "text": "Clb",
+                            "confidence": 0.0,
+                            "box": [
+                                568,
+                                897,
+                                627,
+                                915
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ddes",
+                            "confidence": 0.0,
+                            "box": [
+                                645,
+                                893,
+                                687,
+                                925
+                            ],
+                            "block_num": 34,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Pvt vil",
+                    "confidence": 41.0,
+                    "box": [
+                        918,
+                        896,
+                        1048,
+                        915
+                    ],
+                    "words": [
+                        {
+                            "text": "Pvt",
+                            "confidence": 41.0,
+                            "box": [
+                                918,
+                                897,
+                                977,
+                                915
+                            ],
+                            "block_num": 35,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "vil",
+                            "confidence": 41.0,
+                            "box": [
+                                998,
+                                896,
+                                1048,
+                                915
+                            ],
+                            "block_num": 35,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "leek",
+                    "confidence": 0.0,
+                    "box": [
+                        1144,
+                        896,
+                        1183,
+                        913
+                    ],
+                    "words": [
+                        {
+                            "text": "leek",
+                            "confidence": 0.0,
+                            "box": [
+                                1144,
+                                896,
+                                1183,
+                                913
+                            ],
+                            "block_num": 36,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "+ |",
+                    "confidence": 33.0,
+                    "box": [
+                        1207,
+                        896,
+                        1229,
+                        913
+                    ],
+                    "words": [
+                        {
+                            "text": "+",
+                            "confidence": 2.0,
+                            "box": [
+                                1207,
+                                901,
+                                1213,
+                                909
+                            ],
+                            "block_num": 37,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "|",
+                            "confidence": 64.0,
+                            "box": [
+                                1227,
+                                896,
+                                1229,
+                                913
+                            ],
+                            "block_num": 37,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "lea",
+                    "confidence": 66.0,
+                    "box": [
+                        175,
+                        980,
+                        224,
+                        1000
+                    ],
+                    "words": [
+                        {
+                            "text": "lea",
+                            "confidence": 66.0,
+                            "box": [
+                                175,
+                                980,
+                                224,
+                                1000
+                            ],
+                            "block_num": 38,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Design/Layout/Copy - Direct Mailer",
+                    "confidence": 94.25,
+                    "box": [
+                        300,
+                        976,
+                        728,
+                        1012
+                    ],
+                    "words": [
+                        {
+                            "text": "Design/Layout/Copy",
+                            "confidence": 92.0,
+                            "box": [
+                                300,
+                                980,
+                                545,
+                                1008
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "-",
+                            "confidence": 92.0,
+                            "box": [
+                                551,
+                                976,
+                                563,
+                                1012
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Direct",
+                            "confidence": 97.0,
+                            "box": [
+                                572,
+                                980,
+                                644,
+                                1001
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Mailer",
+                            "confidence": 96.0,
+                            "box": [
+                                652,
+                                980,
+                                728,
+                                1001
+                            ],
+                            "block_num": 39,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$450.00",
+                    "confidence": 95.0,
+                    "box": [
+                        1147,
+                        980,
+                        1243,
+                        1001
+                    ],
+                    "words": [
+                        {
+                            "text": "$450.00",
+                            "confidence": 95.0,
+                            "box": [
+                                1147,
+                                980,
+                                1243,
+                                1001
+                            ],
+                            "block_num": 40,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "1 ea",
+                    "confidence": 83.0,
+                    "box": [
+                        175,
+                        1023,
+                        224,
+                        1044
+                    ],
+                    "words": [
+                        {
+                            "text": "1",
+                            "confidence": 77.0,
+                            "box": [
+                                175,
+                                1023,
+                                183,
+                                1043
+                            ],
+                            "block_num": 41,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ea",
+                            "confidence": 89.0,
+                            "box": [
+                                199,
+                                1028,
+                                224,
+                                1044
+                            ],
+                            "block_num": 41,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$525,00",
+                    "confidence": 83.0,
+                    "box": [
+                        1147,
+                        1023,
+                        1241,
+                        1044
+                    ],
+                    "words": [
+                        {
+                            "text": "$525,00",
+                            "confidence": 83.0,
+                            "box": [
+                                1147,
+                                1023,
+                                1241,
+                                1044
+                            ],
+                            "block_num": 42,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Tight Super Package Comp",
+                    "confidence": 96.0,
+                    "box": [
+                        301,
+                        1023,
+                        625,
+                        1049
+                    ],
+                    "words": [
+                        {
+                            "text": "Tight",
+                            "confidence": 96.0,
+                            "box": [
+                                301,
+                                1023,
+                                363,
+                                1049
+                            ],
+                            "block_num": 43,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Super",
+                            "confidence": 96.0,
+                            "box": [
+                                373,
+                                1023,
+                                440,
+                                1049
+                            ],
+                            "block_num": 43,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Package",
+                            "confidence": 96.0,
+                            "box": [
+                                448,
+                                1023,
+                                547,
+                                1049
+                            ],
+                            "block_num": 43,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Comp",
+                            "confidence": 96.0,
+                            "box": [
+                                555,
+                                1023,
+                                625,
+                                1049
+                            ],
+                            "block_num": 43,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "lea",
+                    "confidence": 31.0,
+                    "box": [
+                        175,
+                        1064,
+                        223,
+                        1085
+                    ],
+                    "words": [
+                        {
+                            "text": "lea",
+                            "confidence": 31.0,
+                            "box": [
+                                175,
+                                1064,
+                                223,
+                                1085
+                            ],
+                            "block_num": 44,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Mechanical For Mailer",
+                    "confidence": 96.0,
+                    "box": [
+                        300,
+                        1064,
+                        567,
+                        1087
+                    ],
+                    "words": [
+                        {
+                            "text": "Mechanical",
+                            "confidence": 96.0,
+                            "box": [
+                                300,
+                                1064,
+                                432,
+                                1087
+                            ],
+                            "block_num": 45,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "For",
+                            "confidence": 96.0,
+                            "box": [
+                                440,
+                                1065,
+                                483,
+                                1087
+                            ],
+                            "block_num": 45,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Mailer",
+                            "confidence": 96.0,
+                            "box": [
+                                490,
+                                1065,
+                                567,
+                                1087
+                            ],
+                            "block_num": 45,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "fi 375.00",
+                    "confidence": 13.5,
+                    "box": [
+                        1119,
+                        1065,
+                        1240,
+                        1097
+                    ],
+                    "words": [
+                        {
+                            "text": "fi",
+                            "confidence": 0.0,
+                            "box": [
+                                1119,
+                                1073,
+                                1133,
+                                1097
+                            ],
+                            "block_num": 46,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "375.00",
+                            "confidence": 27.0,
+                            "box": [
+                                1145,
+                                1065,
+                                1240,
+                                1089
+                            ],
+                            "block_num": 46,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "of",
+                    "confidence": 45.0,
+                    "box": [
+                        923,
+                        1147,
+                        939,
+                        1152
+                    ],
+                    "words": [
+                        {
+                            "text": "of",
+                            "confidence": 45.0,
+                            "box": [
+                                923,
+                                1147,
+                                939,
+                                1152
+                            ],
+                            "block_num": 47,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "a",
+                    "confidence": 20.0,
+                    "box": [
+                        939,
+                        1120,
+                        969,
+                        1133
+                    ],
+                    "words": [
+                        {
+                            "text": "a",
+                            "confidence": 20.0,
+                            "box": [
+                                939,
+                                1120,
+                                969,
+                                1133
+                            ],
+                            "block_num": 48,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Oo",
+                    "confidence": 58.0,
+                    "box": [
+                        1125,
+                        1135,
+                        1154,
+                        1148
+                    ],
+                    "words": [
+                        {
+                            "text": "Oo",
+                            "confidence": 58.0,
+                            "box": [
+                                1125,
+                                1135,
+                                1154,
+                                1148
+                            ],
+                            "block_num": 49,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "pie",
+                    "confidence": 26.0,
+                    "box": [
+                        985,
+                        1145,
+                        1023,
+                        1157
+                    ],
+                    "words": [
+                        {
+                            "text": "pie",
+                            "confidence": 26.0,
+                            "box": [
+                                985,
+                                1145,
+                                1023,
+                                1157
+                            ],
+                            "block_num": 50,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "* b>",
+                    "confidence": 30.5,
+                    "box": [
+                        1034,
+                        1107,
+                        1152,
+                        1163
+                    ],
+                    "words": [
+                        {
+                            "text": "*",
+                            "confidence": 0.0,
+                            "box": [
+                                1034,
+                                1117,
+                                1044,
+                                1128
+                            ],
+                            "block_num": 51,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "b>",
+                            "confidence": 61.0,
+                            "box": [
+                                1100,
+                                1107,
+                                1152,
+                                1163
+                            ],
+                            "block_num": 51,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Lp)",
+                    "confidence": 21.0,
+                    "box": [
+                        447,
+                        1117,
+                        668,
+                        1223
+                    ],
+                    "words": [
+                        {
+                            "text": "Lp)",
+                            "confidence": 21.0,
+                            "box": [
+                                447,
+                                1117,
+                                668,
+                                1223
+                            ],
+                            "block_num": 52,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "CCDS",
+                    "confidence": 37.0,
+                    "box": [
+                        960,
+                        1208,
+                        1095,
+                        1233
+                    ],
+                    "words": [
+                        {
+                            "text": "CCDS",
+                            "confidence": 37.0,
+                            "box": [
+                                960,
+                                1208,
+                                1095,
+                                1233
+                            ],
+                            "block_num": 53,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "aevemee= ane",
+                    "confidence": 12.5,
+                    "box": [
+                        933,
+                        1300,
+                        1052,
+                        1304
+                    ],
+                    "words": [
+                        {
+                            "text": "aevemee=",
+                            "confidence": 0.0,
+                            "box": [
+                                933,
+                                1301,
+                                982,
+                                1304
+                            ],
+                            "block_num": 54,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ane",
+                            "confidence": 25.0,
+                            "box": [
+                                992,
+                                1300,
+                                1052,
+                                1303
+                            ],
+                            "block_num": 54,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "—-- —",
+                    "confidence": 49.0,
+                    "box": [
+                        971,
+                        1322,
+                        1035,
+                        1350
+                    ],
+                    "words": [
+                        {
+                            "text": "—--",
+                            "confidence": 49.0,
+                            "box": [
+                                971,
+                                1322,
+                                1007,
+                                1350
+                            ],
+                            "block_num": 55,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "—",
+                            "confidence": 49.0,
+                            "box": [
+                                1018,
+                                1340,
+                                1035,
+                                1341
+                            ],
+                            "block_num": 55,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "we ma",
+                    "confidence": 30.5,
+                    "box": [
+                        858,
+                        1364,
+                        896,
+                        1392
+                    ],
+                    "words": [
+                        {
+                            "text": "we",
+                            "confidence": 36.0,
+                            "box": [
+                                858,
+                                1364,
+                                877,
+                                1392
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "ma",
+                            "confidence": 25.0,
+                            "box": [
+                                886,
+                                1364,
+                                896,
+                                1392
+                            ],
+                            "block_num": 56,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "as",
+                    "confidence": 16.0,
+                    "box": [
+                        907,
+                        1419,
+                        1012,
+                        1421
+                    ],
+                    "words": [
+                        {
+                            "text": "as",
+                            "confidence": 16.0,
+                            "box": [
+                                907,
+                                1419,
+                                1012,
+                                1421
+                            ],
+                            "block_num": 57,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "PLEASE PAY FROM THIS INVOICE",
+                    "confidence": 95.8,
+                    "box": [
+                        103,
+                        1651,
+                        571,
+                        1673
+                    ],
+                    "words": [
+                        {
+                            "text": "PLEASE",
+                            "confidence": 96.0,
+                            "box": [
+                                103,
+                                1651,
+                                209,
+                                1672
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PAY",
+                            "confidence": 96.0,
+                            "box": [
+                                219,
+                                1652,
+                                277,
+                                1672
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "FROM",
+                            "confidence": 96.0,
+                            "box": [
+                                285,
+                                1651,
+                                368,
+                                1673
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "THIS",
+                            "confidence": 95.0,
+                            "box": [
+                                376,
+                                1652,
+                                440,
+                                1673
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "INVOICE",
+                            "confidence": 96.0,
+                            "box": [
+                                449,
+                                1652,
+                                571,
+                                1673
+                            ],
+                            "block_num": 58,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "SUBTOTAL",
+                    "confidence": 95.0,
+                    "box": [
+                        913,
+                        1652,
+                        1064,
+                        1673
+                    ],
+                    "words": [
+                        {
+                            "text": "SUBTOTAL",
+                            "confidence": 95.0,
+                            "box": [
+                                913,
+                                1652,
+                                1064,
+                                1673
+                            ],
+                            "block_num": 59,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$1,350.00",
+                    "confidence": 57.0,
+                    "box": [
+                        1116,
+                        1652,
+                        1233,
+                        1673
+                    ],
+                    "words": [
+                        {
+                            "text": "$1,350.00",
+                            "confidence": 57.0,
+                            "box": [
+                                1116,
+                                1652,
+                                1233,
+                                1673
+                            ],
+                            "block_num": 60,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "A FINANCE CHARGE OF 1.5% PER MONTH",
+                    "confidence": 95.71,
+                    "box": [
+                        103,
+                        1688,
+                        680,
+                        1712
+                    ],
+                    "words": [
+                        {
+                            "text": "A",
+                            "confidence": 96.0,
+                            "box": [
+                                103,
+                                1688,
+                                123,
+                                1708
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "FINANCE",
+                            "confidence": 96.0,
+                            "box": [
+                                129,
+                                1688,
+                                257,
+                                1709
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "CHARGE",
+                            "confidence": 96.0,
+                            "box": [
+                                265,
+                                1688,
+                                385,
+                                1711
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "OF",
+                            "confidence": 96.0,
+                            "box": [
+                                395,
+                                1689,
+                                431,
+                                1711
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "1.5%",
+                            "confidence": 96.0,
+                            "box": [
+                                443,
+                                1689,
+                                500,
+                                1712
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "PER",
+                            "confidence": 95.0,
+                            "box": [
+                                508,
+                                1689,
+                                564,
+                                1711
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "MONTH",
+                            "confidence": 95.0,
+                            "box": [
+                                572,
+                                1689,
+                                680,
+                                1711
+                            ],
+                            "block_num": 61,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TAX",
+                    "confidence": 96.0,
+                    "box": [
+                        912,
+                        1689,
+                        972,
+                        1711
+                    ],
+                    "words": [
+                        {
+                            "text": "TAX",
+                            "confidence": 96.0,
+                            "box": [
+                                912,
+                                1689,
+                                972,
+                                1711
+                            ],
+                            "block_num": 62,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$0.00",
+                    "confidence": 94.0,
+                    "box": [
+                        1168,
+                        1689,
+                        1233,
+                        1710
+                    ],
+                    "words": [
+                        {
+                            "text": "$0.00",
+                            "confidence": 94.0,
+                            "box": [
+                                1168,
+                                1689,
+                                1233,
+                                1710
+                            ],
+                            "block_num": 63,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "WILL APPLY TO UNPAID BALANCES OVER 30 DAYS",
+                    "confidence": 95.25,
+                    "box": [
+                        101,
+                        1725,
+                        813,
+                        1749
+                    ],
+                    "words": [
+                        {
+                            "text": "WILL",
+                            "confidence": 95.0,
+                            "box": [
+                                101,
+                                1725,
+                                173,
+                                1747
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "APPLY",
+                            "confidence": 96.0,
+                            "box": [
+                                183,
+                                1727,
+                                276,
+                                1748
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "TO",
+                            "confidence": 96.0,
+                            "box": [
+                                284,
+                                1727,
+                                323,
+                                1748
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "UNPAID",
+                            "confidence": 96.0,
+                            "box": [
+                                331,
+                                1727,
+                                440,
+                                1749
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "BALANCES",
+                            "confidence": 95.0,
+                            "box": [
+                                449,
+                                1727,
+                                603,
+                                1749
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "OVER",
+                            "confidence": 94.0,
+                            "box": [
+                                613,
+                                1728,
+                                692,
+                                1749
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "30",
+                            "confidence": 94.0,
+                            "box": [
+                                700,
+                                1728,
+                                728,
+                                1748
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "DAYS",
+                            "confidence": 96.0,
+                            "box": [
+                                736,
+                                1728,
+                                813,
+                                1749
+                            ],
+                            "block_num": 64,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "TOTAL",
+                    "confidence": 95.0,
+                    "box": [
+                        913,
+                        1728,
+                        1005,
+                        1749
+                    ],
+                    "words": [
+                        {
+                            "text": "TOTAL",
+                            "confidence": 95.0,
+                            "box": [
+                                913,
+                                1728,
+                                1005,
+                                1749
+                            ],
+                            "block_num": 65,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "$1,350.00",
+                    "confidence": 95.0,
+                    "box": [
+                        1115,
+                        1727,
+                        1233,
+                        1749
+                    ],
+                    "words": [
+                        {
+                            "text": "$1,350.00",
+                            "confidence": 95.0,
+                            "box": [
+                                1115,
+                                1727,
+                                1233,
+                                1749
+                            ],
+                            "block_num": 66,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                },
+                {
+                    "text": "Dixon & Partners, Inc. * 3 Morgan Avenue * Norwalk, Connecticut 06851-5006 * Office: 203-854-9516 * Fax: 203-838-6451",
+                    "confidence": 79.67,
+                    "box": [
+                        253,
+                        1817,
+                        1291,
+                        1849
+                    ],
+                    "words": [
+                        {
+                            "text": "Dixon",
+                            "confidence": 81.0,
+                            "box": [
+                                253,
+                                1821,
+                                301,
+                                1836
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "&",
+                            "confidence": 91.0,
+                            "box": [
+                                307,
+                                1823,
+                                321,
+                                1836
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Partners,",
+                            "confidence": 93.0,
+                            "box": [
+                                327,
+                                1821,
+                                395,
+                                1837
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Inc.",
+                            "confidence": 91.0,
+                            "box": [
+                                404,
+                                1824,
+                                429,
+                                1837
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 91.0,
+                            "box": [
+                                449,
+                                1825,
+                                452,
+                                1832
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "3",
+                            "confidence": 96.0,
+                            "box": [
+                                464,
+                                1824,
+                                473,
+                                1837
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Morgan",
+                            "confidence": 83.0,
+                            "box": [
+                                486,
+                                1817,
+                                543,
+                                1849
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Avenue",
+                            "confidence": 92.0,
+                            "box": [
+                                553,
+                                1825,
+                                611,
+                                1839
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 83.0,
+                            "box": [
+                                624,
+                                1827,
+                                629,
+                                1834
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Norwalk,",
+                            "confidence": 86.0,
+                            "box": [
+                                640,
+                                1825,
+                                709,
+                                1840
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Connecticut",
+                            "confidence": 75.0,
+                            "box": [
+                                717,
+                                1827,
+                                813,
+                                1840
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "06851-5006",
+                            "confidence": 88.0,
+                            "box": [
+                                823,
+                                1825,
+                                916,
+                                1841
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 56.0,
+                            "box": [
+                                926,
+                                1817,
+                                937,
+                                1849
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Office:",
+                            "confidence": 85.0,
+                            "box": [
+                                945,
+                                1827,
+                                995,
+                                1845
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "203-854-9516",
+                            "confidence": 76.0,
+                            "box": [
+                                1001,
+                                1827,
+                                1112,
+                                1841
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "*",
+                            "confidence": 43.0,
+                            "box": [
+                                1124,
+                                1828,
+                                1129,
+                                1836
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "Fax:",
+                            "confidence": 62.0,
+                            "box": [
+                                1140,
+                                1827,
+                                1171,
+                                1841
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        },
+                        {
+                            "text": "203-838-6451",
+                            "confidence": 62.0,
+                            "box": [
+                                1179,
+                                1827,
+                                1291,
+                                1841
+                            ],
+                            "block_num": 67,
+                            "par_num": 1,
+                            "line_num": 1
+                        }
+                    ]
+                }
+            ],
+            "ocr_engine": "tesseract"
+        }
+    ],
+    "errors": []
+}

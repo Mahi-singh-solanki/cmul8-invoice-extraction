@@ -1,0 +1,36 @@
+{
+    "document_id": "nsjj0087",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1154,
+                    148,
+                    1311,
+                    173
+                ],
+                "value": "046507",
+                "value_box": [
+                    1311,
+                    148,
+                    1415,
+                    173
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 97.4,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.99
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

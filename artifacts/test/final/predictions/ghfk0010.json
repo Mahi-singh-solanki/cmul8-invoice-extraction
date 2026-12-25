@@ -1,0 +1,36 @@
+{
+    "document_id": "ghfk0010",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1076,
+                    1066,
+                    1265,
+                    1097
+                ],
+                "value": "023954",
+                "value_box": [
+                    1262,
+                    1073,
+                    1384,
+                    1104
+                ],
+                "confidence": 97.91,
+                "page": 1,
+                "label_confidence": 94.65,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.86
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,385 @@
+{
+    "document_id": "thgp0041",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1177,
+                    455,
+                    1332,
+                    482
+                ],
+                "value": "7016483443",
+                "value_box": [
+                    1348,
+                    457,
+                    1494,
+                    480
+                ],
+                "confidence": 99.41,
+                "page": 2,
+                "label_confidence": 98.61,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.36
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1177,
+                    455,
+                    1332,
+                    482
+                ],
+                "value": "7016483443",
+                "value_box": [
+                    1348,
+                    457,
+                    1494,
+                    480
+                ],
+                "confidence": 99.41,
+                "page": 4,
+                "label_confidence": 98.61,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.36
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1177,
+                    1624,
+                    1471,
+                    1651
+                ],
+                "value": "09/08/85",
+                "value_box": [
+                    1177,
+                    1624,
+                    1471,
+                    1651
+                ],
+                "confidence": 90.98,
+                "page": 1,
+                "label_confidence": 90.98,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.69
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1177,
+                    1624,
+                    1471,
+                    1651
+                ],
+                "value": "09/08/85",
+                "value_box": [
+                    1177,
+                    1624,
+                    1471,
+                    1651
+                ],
+                "confidence": 90.98,
+                "page": 3,
+                "label_confidence": 90.98,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.69
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    153,
+                    765,
+                    600,
+                    794
+                ],
+                "value": "831.00",
+                "value_box": [
+                    1204,
+                    765,
+                    1307,
+                    797
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 99.01,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 81.78
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    153,
+                    765,
+                    600,
+                    794
+                ],
+                "value": "831.00",
+                "value_box": [
+                    1204,
+                    765,
+                    1307,
+                    797
+                ],
+                "confidence": 99.99,
+                "page": 3,
+                "label_confidence": 99.01,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 81.78
+            }
+        ],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1190,
+                    615,
+                    1352,
+                    652
+                ],
+                "value": "707.00",
+                "value_box": [
+                    1208,
+                    676,
+                    1305,
+                    701
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 99.8,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.29
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1190,
+                    615,
+                    1352,
+                    652
+                ],
+                "value": "707.00",
+                "value_box": [
+                    1208,
+                    676,
+                    1305,
+                    701
+                ],
+                "confidence": 99.98,
+                "page": 3,
+                "label_confidence": 99.8,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.29
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "value": "BY 1O O8 85",
+                "value_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "confidence": 97.34,
+                "page": 1,
+                "label_confidence": 97.34,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.14
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "value": "BY 1O O8 85",
+                "value_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "confidence": 97.34,
+                "page": 3,
+                "label_confidence": 97.34,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.14
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1179,
+                    1671,
+                    1330,
+                    1696
+                ],
+                "value": "86405",
+                "value_box": [
+                    1415,
+                    1673,
+                    1532,
+                    1696
+                ],
+                "confidence": 94.44,
+                "page": 1,
+                "label_confidence": 95.25,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.85
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1179,
+                    1671,
+                    1330,
+                    1696
+                ],
+                "value": "86405",
+                "value_box": [
+                    1415,
+                    1673,
+                    1532,
+                    1696
+                ],
+                "confidence": 94.44,
+                "page": 3,
+                "label_confidence": 95.25,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.85
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    148,
+                    1397,
+                    1458,
+                    1428
+                ],
+                "value": "40223",
+                "value_box": [
+                    481,
+                    1580,
+                    555,
+                    1602
+                ],
+                "confidence": 99.95,
+                "page": 1,
+                "label_confidence": 98.73,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.84
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    148,
+                    1397,
+                    1458,
+                    1428
+                ],
+                "value": "40223",
+                "value_box": [
+                    481,
+                    1580,
+                    555,
+                    1602
+                ],
+                "confidence": 99.95,
+                "page": 3,
+                "label_confidence": 98.73,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.84
+            }
+        ],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    148,
+                    823,
+                    324,
+                    857
+                ],
+                "value": "85",
+                "value_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "confidence": 97.34,
+                "page": 1,
+                "label_confidence": 96.81,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.5
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    148,
+                    823,
+                    324,
+                    857
+                ],
+                "value": "85",
+                "value_box": [
+                    150,
+                    919,
+                    591,
+                    948
+                ],
+                "confidence": 97.34,
+                "page": 3,
+                "label_confidence": 96.81,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.5
+            }
+        ]
+    }
+}

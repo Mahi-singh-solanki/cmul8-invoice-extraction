@@ -1,0 +1,60 @@
+{
+    "document_id": "yrvf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1039,
+                    387,
+                    1353,
+                    421
+                ],
+                "value": "20079",
+                "value_box": [
+                    1039,
+                    387,
+                    1353,
+                    421
+                ],
+                "confidence": 82.06,
+                "page": 1,
+                "label_confidence": 82.06,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 84.11
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1017,
+                    425,
+                    1412,
+                    454
+                ],
+                "value": "11/30/92",
+                "value_box": [
+                    1017,
+                    425,
+                    1412,
+                    454
+                ],
+                "confidence": 85.33,
+                "page": 1,
+                "label_confidence": 85.33,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.73
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

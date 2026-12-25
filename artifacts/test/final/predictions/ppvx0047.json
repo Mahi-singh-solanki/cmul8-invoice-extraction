@@ -1,0 +1,36 @@
+{
+    "document_id": "ppvx0047",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    78,
+                    756,
+                    212,
+                    790
+                ],
+                "value": "5/01/93",
+                "value_box": [
+                    130,
+                    790,
+                    267,
+                    821
+                ],
+                "confidence": 99.91,
+                "page": 1,
+                "label_confidence": 99.77,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.21
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

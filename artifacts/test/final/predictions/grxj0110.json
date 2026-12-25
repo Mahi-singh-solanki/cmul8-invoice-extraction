@@ -1,0 +1,36 @@
+{
+    "document_id": "grxj0110",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    139,
+                    1054,
+                    457,
+                    1077
+                ],
+                "value": "450.00",
+                "value_box": [
+                    1354,
+                    1049,
+                    1509,
+                    1081
+                ],
+                "confidence": 93.11,
+                "page": 1,
+                "label_confidence": 99.59,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 71.77
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "document_id": "hppv0002",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1132,
+                    46,
+                    1494,
+                    93
+                ],
+                "value": "A R COOO3317",
+                "value_box": [
+                    1132,
+                    46,
+                    1494,
+                    93
+                ],
+                "confidence": 93.14,
+                "page": 1,
+                "label_confidence": 93.14,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.2
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    348,
+                    990,
+                    787,
+                    1019
+                ],
+                "value": "1200.00",
+                "value_box": [
+                    1332,
+                    983,
+                    1450,
+                    1021
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 99.77,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 84.1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

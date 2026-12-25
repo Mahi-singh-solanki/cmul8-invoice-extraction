@@ -1,0 +1,60 @@
+{
+    "document_id": "jjly0035",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1302,
+                    150,
+                    1560,
+                    180
+                ],
+                "value": "PM 2153",
+                "value_box": [
+                    1302,
+                    150,
+                    1560,
+                    180
+                ],
+                "confidence": 79.44,
+                "page": 1,
+                "label_confidence": 79.44,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 85.61
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1392,
+                    548,
+                    1542,
+                    572
+                ],
+                "value": "17000.00",
+                "value_box": [
+                    1416,
+                    732,
+                    1606,
+                    766
+                ],
+                "confidence": 99.94,
+                "page": 1,
+                "label_confidence": 97.84,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.12
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

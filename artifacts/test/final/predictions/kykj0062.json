@@ -1,0 +1,36 @@
+{
+    "document_id": "kykj0062",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    480,
+                    1183,
+                    736,
+                    1207
+                ],
+                "value": "20",
+                "value_box": [
+                    175,
+                    1286,
+                    1271,
+                    1319
+                ],
+                "confidence": 98.6,
+                "page": 1,
+                "label_confidence": 98.55,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.28
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

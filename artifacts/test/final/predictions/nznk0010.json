@@ -1,0 +1,60 @@
+{
+    "document_id": "nznk0010",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    241,
+                    844,
+                    356,
+                    870
+                ],
+                "value": "October 24, 1985",
+                "value_box": [
+                    361,
+                    837,
+                    621,
+                    868
+                ],
+                "confidence": 96.92,
+                "page": 1,
+                "label_confidence": 91.79,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.89
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    280,
+                    1279,
+                    540,
+                    1310
+                ],
+                "value": "400.00",
+                "value_box": [
+                    975,
+                    1277,
+                    1085,
+                    1310
+                ],
+                "confidence": 99.94,
+                "page": 1,
+                "label_confidence": 99.75,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 87.29
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

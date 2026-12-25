@@ -7,12 +7,23 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-OCR_DIR = PROJECT_ROOT / "artifacts/development/ocr/paddleocr"
-PREDICTION_DIR = PROJECT_ROOT / "artifacts/development/predictions/paddleocr"
-ANNOTATION_DIR = PROJECT_ROOT / "data/raw/annotations"
-MANIFEST_PATH = PROJECT_ROOT / "data/splits/assignment_split.json"
-REPORT_DIR = PROJECT_ROOT / "reports/evaluation/paddleocr"
+SPLIT = "test"
 
+OCR_DIR = PROJECT_ROOT / "artifacts" / SPLIT / "ocr" / "paddleocr"
+
+PREDICTION_DIR = (
+    PROJECT_ROOT / "artifacts" / SPLIT / "final" / "predictions"
+)
+
+ANNOTATION_DIR = PROJECT_ROOT / "data" / "raw" / "annotations"
+
+MANIFEST_PATH = (
+    PROJECT_ROOT / "data" / "splits" / "assignment_split.json"
+)
+
+REPORT_DIR = (
+    PROJECT_ROOT / "reports" / "evaluation" / SPLIT / "final"
+)
 FIELDS = [
     "Invoice_number",
     "Invoice_date",
@@ -78,19 +89,22 @@ def calculate_iou(box_a, box_b):
     return intersection / union if union > 0 else 0.0
 
 
-def load_train_ids():
+def load_document_ids(split="test"):
     manifest = load_json(MANIFEST_PATH)
 
-    train_ids = manifest["train_document_ids"]
-    test_ids = set(manifest["test_document_ids"])
+    if split == "development":
+        ids = manifest["train_document_ids"]
+    elif split == "test":
+        ids = manifest["test_document_ids"]
+    else:
+        raise ValueError("Split must be development or test")
 
-    if len(train_ids) != 200 or len(set(train_ids)) != 200:
-        raise ValueError("Invalid development split.")
+    expected = 200 if split == "development" else 150
 
-    if set(train_ids) & test_ids:
-        raise ValueError("Train/test overlap detected.")
+    if len(ids) != expected or len(set(ids)) != expected:
+        raise ValueError(f"Invalid {split} split")
 
-    return train_ids
+    return ids
 
 
 def get_annotations(annotation_data, ocr_data):
@@ -463,7 +477,7 @@ def run_evaluation():
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
-    train_ids = load_train_ids()
+    train_ids = load_document_ids(SPLIT)
 
     all_details = []
     failed_documents = []

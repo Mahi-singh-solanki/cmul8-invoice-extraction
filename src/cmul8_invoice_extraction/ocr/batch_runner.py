@@ -11,50 +11,29 @@ from src.cmul8_invoice_extraction.ocr.baseline import (
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
-
+SPLIT="test"
 DEFAULT_MANIFEST = PROJECT_ROOT / "data" / "splits" / "assignment_split.json"
 DEFAULT_PDF_DIR = PROJECT_ROOT / "data" / "raw" / "invoices"
 DEFAULT_OUTPUT_DIR = (
-    PROJECT_ROOT / "artifacts" / "development" / "ocr"
+    PROJECT_ROOT / "artifacts" / f"{SPLIT}" / "ocr"
 )
 
 
-def load_development_ids(manifest_path: Path) -> list[str]:
-
-    if not manifest_path.exists():
-        raise FileNotFoundError(
-            f"Split manifest not found: {manifest_path}"
-        )
-
+def load_document_ids(manifest_path: Path, split: str) -> list[str]:
     with manifest_path.open("r", encoding="utf-8") as file:
         data = json.load(file)
 
-    if not isinstance(data, dict):
-        raise ValueError("Expected a JSON object in split manifest.")
+    if split == "development":
+        document_ids = data["train_document_ids"]
+        expected = 200
+    elif split == "test":
+        document_ids = data["test_document_ids"]
+        expected = 150
+    else:
+        raise ValueError("Split must be development or test")
 
-    if data.get("train_count") != 200:
-        raise ValueError("Expected train_count to be 200.")
-
-    if data.get("test_count") != 150:
-        raise ValueError("Expected test_count to be 150.")
-
-    document_ids = data.get("train_document_ids")
-
-    if not isinstance(document_ids, list):
-        raise ValueError("train_document_ids must be a list.")
-
-    if len(document_ids) != 200:
-        raise ValueError(
-            f"Expected 200 training IDs, found {len(document_ids)}."
-        )
-
-    if len(set(document_ids)) != 200:
-        raise ValueError("Duplicate training document IDs found.")
-
-    test_ids = set(data.get("test_document_ids", []))
-
-    if set(document_ids) & test_ids:
-        raise ValueError("Training and test document IDs overlap.")
+    if len(document_ids) != expected or len(set(document_ids)) != expected:
+        raise ValueError(f"Invalid {split} split")
 
     return document_ids
 
@@ -65,9 +44,10 @@ def run_batch(
     dpi: int = 200,
     overwrite: bool = False,
     engine: str = "tesseract",
+    split: str = "development",
 ) -> dict[str, Any]:
 
-    document_ids = load_development_ids(manifest_path)
+    document_ids = load_document_ids(manifest_path,split)
 
     pdf_dir = Path(pdf_dir)
     output_dir = Path(output_dir)
@@ -82,7 +62,7 @@ def run_batch(
         "documents_with_page_errors": [],
     }
 
-    print(f"Development documents: {len(document_ids)}")
+    print(f"{split.capitalize()} documents: {len(document_ids)}")
     print(f"PDF directory: {pdf_dir}")
     print(f"Output directory: {output_dir}")
     print("-" * 60)
@@ -189,6 +169,11 @@ if __name__ == "__main__":
         type=Path,
         default=DEFAULT_OUTPUT_DIR,
     )
+    parser.add_argument(
+    "--split",
+    choices=["development", "test"],
+    default="development",
+)
 
     parser.add_argument(
         "--dpi",
@@ -218,4 +203,5 @@ if __name__ == "__main__":
         dpi=args.dpi,
         overwrite=args.overwrite,
         engine=args.engine,
+        split=args.split,
     )

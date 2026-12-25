@@ -1,0 +1,36 @@
+{
+    "document_id": "qymd0216",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1057,
+                    387,
+                    1308,
+                    429
+                ],
+                "value": "1348",
+                "value_box": [
+                    1057,
+                    387,
+                    1308,
+                    429
+                ],
+                "confidence": 80.64,
+                "page": 1,
+                "label_confidence": 80.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.45
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "document_id": "smnp0031",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    1621,
+                    2075,
+                    1857,
+                    2112
+                ],
+                "value": "177.89",
+                "value_box": [
+                    2083,
+                    2075,
+                    2252,
+                    2122
+                ],
+                "confidence": 99.95,
+                "page": 1,
+                "label_confidence": 99.41,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.39
+            }
+        ],
+        "total_tax_amount": []
+    }
+}
