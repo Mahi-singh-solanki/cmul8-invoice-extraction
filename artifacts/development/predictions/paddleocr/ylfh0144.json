@@ -1,7 +1,31 @@
 {
     "document_id": "ylfh0144",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    706,
+                    499,
+                    961,
+                    532
+                ],
+                "value": "807385",
+                "value_box": [
+                    706,
+                    499,
+                    961,
+                    532
+                ],
+                "confidence": 98.63,
+                "page": 1,
+                "label_confidence": 98.63,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.04
+            }
+        ],
         "Invoice_date": [],
         "due_date": [
             {

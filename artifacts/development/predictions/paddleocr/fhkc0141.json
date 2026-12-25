@@ -77,6 +77,30 @@
         ],
         "total_amount": [],
         "amount_due": [],
-        "total_tax_amount": []
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    59,
+                    1680,
+                    517,
+                    1702
+                ],
+                "value": "103",
+                "value_box": [
+                    2,
+                    1886,
+                    133,
+                    1908
+                ],
+                "confidence": 89.52,
+                "page": 1,
+                "label_confidence": 91.31,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.79
+            }
+        ]
     }
 }

@@ -1,31 +1,7 @@
 {
     "document_id": "mpmb0100",
     "predictions": {
-        "Invoice_number": [
-            {
-                "field": "Invoice_number",
-                "detected_label": "INVOICE #",
-                "label_box": [
-                    243,
-                    1888,
-                    523,
-                    1911
-                ],
-                "value": "01-0008-004 -5652920-A1Ea00xA14E",
-                "value_box": [
-                    241,
-                    1933,
-                    662,
-                    1956
-                ],
-                "confidence": 92.72,
-                "page": 1,
-                "label_confidence": 94.3,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 96.17
-            }
-        ],
+        "Invoice_number": [],
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [

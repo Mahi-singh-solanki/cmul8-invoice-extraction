@@ -50,6 +50,29 @@
             },
             {
                 "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    285,
+                    1018,
+                    1426,
+                    1060
+                ],
+                "value": "IN THE AMOUNT OF 1 430 66 FOR",
+                "value_box": [
+                    285,
+                    1018,
+                    1426,
+                    1060
+                ],
+                "confidence": 97.58,
+                "page": 1,
+                "label_confidence": 97.58,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.31
+            },
+            {
+                "field": "Invoice_number",
                 "detected_label": "INVOICE NO",
                 "label_box": [
                     927,
@@ -70,29 +93,6 @@
                 "block_num": 0,
                 "line_num": 0,
                 "candidate_score": 98.1
-            },
-            {
-                "field": "Invoice_number",
-                "detected_label": "INVOICE #",
-                "label_box": [
-                    285,
-                    1018,
-                    1426,
-                    1060
-                ],
-                "value": "IN THE AMOUNT OF 1 430 66 FOR",
-                "value_box": [
-                    285,
-                    1018,
-                    1426,
-                    1060
-                ],
-                "confidence": 97.58,
-                "page": 1,
-                "label_confidence": 97.58,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 96.31
             }
         ],
         "Invoice_date": [],

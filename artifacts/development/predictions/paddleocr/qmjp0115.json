@@ -54,7 +54,31 @@
         "due_date": [],
         "Purchase_order": [],
         "total_amount": [],
-        "amount_due": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    95,
+                    1122,
+                    438,
+                    1152
+                ],
+                "value": "1350.00",
+                "value_box": [
+                    1386,
+                    1120,
+                    1595,
+                    1152
+                ],
+                "confidence": 95.54,
+                "page": 1,
+                "label_confidence": 95.82,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 71.01
+            }
+        ],
         "total_tax_amount": []
     }
 }

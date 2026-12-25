@@ -78,7 +78,31 @@
             }
         ],
         "total_amount": [],
-        "amount_due": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    79,
+                    1434,
+                    395,
+                    1466
+                ],
+                "value": "11680.00",
+                "value_box": [
+                    1411,
+                    1434,
+                    1612,
+                    1469
+                ],
+                "confidence": 99.9,
+                "page": 1,
+                "label_confidence": 99.48,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 70.34
+            }
+        ],
         "total_tax_amount": []
     }
 }

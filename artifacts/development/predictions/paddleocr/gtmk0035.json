@@ -54,6 +54,76 @@
         "Purchase_order": [],
         "total_amount": [],
         "amount_due": [],
-        "total_tax_amount": []
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    485,
+                    940,
+                    608,
+                    978
+                ],
+                "value": "18.15",
+                "value_box": [
+                    1439,
+                    941,
+                    1510,
+                    973
+                ],
+                "confidence": 97.02,
+                "page": 3,
+                "label_confidence": 92.43,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 74.87
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    461,
+                    960,
+                    583,
+                    985
+                ],
+                "value": "22.76",
+                "value_box": [
+                    1466,
+                    955,
+                    1540,
+                    987
+                ],
+                "confidence": 100.0,
+                "page": 2,
+                "label_confidence": 99.75,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 74.25
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    456,
+                    945,
+                    586,
+                    983
+                ],
+                "value": "22.76",
+                "value_box": [
+                    1470,
+                    950,
+                    1538,
+                    975
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 98.37,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 74.21
+            }
+        ]
     }
 }

@@ -15,6 +15,7 @@ FIELD_LABELS = {
         "INVOICE #",
         "INV NO",
         "INV NUMBER",
+        "INVOICE",
     ],
 
     "Invoice_date": [
@@ -238,6 +239,18 @@ def find_label_matches(
             if not match:
                 continue
 
+            # Generic INVOICE is a label only when an identifier follows it.
+            # Do not treat INVOICE DATE / INVOICE COPY / headings as numbers.
+            if field_name == "Invoice_number" and match["label"] == "INVOICE":
+                raw_invoice = re.search(r"\bINVOICE\b", region_text, re.IGNORECASE)
+                if not raw_invoice:
+                    continue
+                suffix = region_text[raw_invoice.end():]
+                if re.match(r"\s*(?:DATE|COPY|TOTAL|AMOUNT|NUM(?:BER)?|NO\.?)", suffix, re.IGNORECASE):
+                    continue
+                if not re.search(r"\d", suffix):
+                    continue
+
             # A bare TOTAL alias must be an isolated label. Otherwise it
             # incorrectly matches headings such as TOTAL GROSS WT/QUANTITY.
             if (
@@ -316,7 +329,7 @@ DATE_PATTERN = re.compile(
     r"\d{4}[/-]\d{1,2}[/-]\d{1,2}"
     r"|"
     r"(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)"
-    r"[A-Z]*\.?\s+\d{1,2}(?:,)?\s+\d{2,4}"
+    r"[A-Z]*\.?\s*\d{1,2}(?:,)?\s*[/,-]?\s*\d{2,4}"
     r"|"
     r"\d{1,2}\s+"
     r"(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)"
@@ -338,6 +351,14 @@ MONEY_PATTERN = re.compile(
 
 
 def extract_money_value(text: str) -> str | None:
+    # Do not extract fragments from a date such as 5/08/89.
+    compact = text.strip()
+    if re.fullmatch(r"\d{1,4}[/-]\d{1,2}[/-]\d{1,4}", compact):
+        return None
+
+    # OCR often splits thousands separators: "3, 722.27". Rejoin only
+    # whitespace adjacent to numeric separators before applying the regex.
+    text = re.sub(r"(?<=\d)\s+(?=[,.:])|(?<=[,.:])\s+(?=\d)", "", text)
     match = MONEY_PATTERN.search(text)
 
     if not match:
@@ -542,6 +563,16 @@ def get_inline_value(label_match: dict) -> str | None:
         return None
 
     if field_name == "Invoice_number":
+        if label_match["label"] == "INVOICE":
+            raw = label_match["region"]["text"]
+            raw_match = re.search(
+                r"\bINVOICE\b\s*[:#-]?\s*([A-Z0-9]+(?:[-/][A-Z0-9]+)*)",
+                raw,
+                re.IGNORECASE,
+            )
+            if raw_match and re.search(r"\d", raw_match.group(1)):
+                return raw_match.group(1).upper()
+
         identifier = extract_identifier_from_mixed_text(value)
 
         if identifier:
@@ -645,7 +676,7 @@ def spatial_candidates(
         # Some invoices place the amount far to the right of a long label.
         # Keep the normal limit for other fields; widen only monetary rows.
         max_right_gap = (
-            max(650, label_height * 14)
+            max(1200, label_height * 20)
             if monetary_field
             else max(250, label_height * 6)
         )
@@ -702,6 +733,14 @@ def normalize_ocr_date(text: str) -> str:
     Example: 01 31 82 -> 01/31/82
     """
     text = text.strip()
+
+    month_compact = re.fullmatch(
+        r"(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)[A-Z]*\s*(\d{1,2})[/,-](\d{2,4})",
+        text,
+        re.IGNORECASE,
+    )
+    if month_compact:
+        return f"{month_compact.group(1).upper()} {month_compact.group(2)}/{month_compact.group(3)}"
 
     match = re.fullmatch(
         r"(\d{1,2})\s+(\d{1,2})\s+(\d{2,4})",
@@ -779,7 +818,7 @@ def get_candidate_text(
             r"\d{1,2}\s+\d{1,2}\s+\d{2,4}"
             r"|"
             r"(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)"
-            r"[A-Z]*\.?\s+\d{1,2},?\s+\d{2,4}"
+            r"[A-Z]*\.?\s*\d{1,2}[/,-]?\s*\d{2,4}"
             r"|"
             r"\d{1,2}\s+"
             r"(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)"
@@ -886,6 +925,20 @@ def extract_value_after_label(
         label_match,
         regions,
     )
+
+    # "PAY THIS AMOUNT" is often printed beside dates, addresses and
+    # machine-readable number strings. Accept only a nearby amount row.
+    if field_name == "total_amount" and label_match["label"] in {
+        "PAY THIS AMOUNT", "PLEASE PAY THIS AMOUNT"
+    }:
+        candidates = [
+            candidate for candidate in candidates
+            if (
+                (candidate["direction"] == "below" and candidate["distance"] <= 80)
+                or (candidate["direction"] == "right" and candidate["distance"] <= 180)
+            )
+        ]
+
     if (
     field_name == "total_amount"
     and label_match["label"] == "TOTAL"
@@ -909,12 +962,14 @@ def extract_value_after_label(
     # When a monetary label has a same-row value, prefer it over unrelated
     # amounts in nearby text below the label (e.g. discount instructions).
     if field_name in ("total_amount", "amount_due", "total_tax_amount"):
-        if any(candidate["direction"] == "right" for candidate in candidates):
-            candidates = [
-                candidate
-                for candidate in candidates
-                if candidate["direction"] == "right"
-            ]
+        valid_right_candidates = [
+            candidate for candidate in candidates
+            if candidate["direction"] == "right"
+            and (candidate_value := get_candidate_text(candidate["region"], field_name))
+            and is_valid_candidate(field_name, candidate_value)
+        ]
+        if valid_right_candidates:
+            candidates = valid_right_candidates
 
     valid_candidates = []
 

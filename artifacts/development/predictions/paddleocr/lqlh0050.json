@@ -76,32 +76,32 @@
             }
         ],
         "Purchase_order": [],
-        "total_amount": [
+        "total_amount": [],
+        "amount_due": [
             {
-                "field": "total_amount",
-                "detected_label": "PAY THIS AMOUNT",
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
                 "label_box": [
-                    1641,
-                    2279,
-                    2043,
-                    2323
+                    1809,
+                    573,
+                    2033,
+                    627
                 ],
-                "value": "14.00",
+                "value": "38194",
                 "value_box": [
-                    2293,
-                    2279,
-                    2401,
-                    2326
+                    1519,
+                    1093,
+                    1945,
+                    1136
                 ],
-                "confidence": 99.95,
+                "confidence": 99.71,
                 "page": 1,
-                "label_confidence": 95.28,
+                "label_confidence": 95.22,
                 "block_num": 0,
                 "line_num": 0,
-                "candidate_score": 92.69
+                "candidate_score": 78.46
             }
         ],
-        "amount_due": [],
         "total_tax_amount": []
     }
 }

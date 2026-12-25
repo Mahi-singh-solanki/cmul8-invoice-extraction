@@ -146,7 +146,31 @@
                 "candidate_score": 93.46
             }
         ],
-        "total_amount": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    441,
+                    2037,
+                    689,
+                    2072
+                ],
+                "value": "897.82",
+                "value_box": [
+                    1494,
+                    2041,
+                    1614,
+                    2079
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 99.31,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 74.23
+            }
+        ],
         "amount_due": [],
         "total_tax_amount": [
             {
@@ -171,6 +195,29 @@
                 "block_num": 0,
                 "line_num": 0,
                 "candidate_score": 93.11
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    446,
+                    2012,
+                    613,
+                    2037
+                ],
+                "value": "50.82",
+                "value_box": [
+                    1512,
+                    2007,
+                    1614,
+                    2047
+                ],
+                "confidence": 99.96,
+                "page": 1,
+                "label_confidence": 96.59,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 73.77
             }
         ]
     }

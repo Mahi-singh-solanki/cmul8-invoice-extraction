@@ -1,7 +1,31 @@
 {
     "document_id": "qxgm0044",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    1187,
+                    481,
+                    1508,
+                    516
+                ],
+                "value": "00001744",
+                "value_box": [
+                    1187,
+                    481,
+                    1508,
+                    516
+                ],
+                "confidence": 97.34,
+                "page": 1,
+                "label_confidence": 97.34,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.14
+            }
+        ],
         "Invoice_date": [
             {
                 "field": "Invoice_date",

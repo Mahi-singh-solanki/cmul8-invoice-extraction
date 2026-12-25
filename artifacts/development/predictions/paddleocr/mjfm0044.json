@@ -1,7 +1,31 @@
 {
     "document_id": "mjfm0044",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    1031,
+                    435,
+                    1220,
+                    471
+                ],
+                "value": "9011",
+                "value_box": [
+                    1031,
+                    435,
+                    1220,
+                    471
+                ],
+                "confidence": 96.7,
+                "page": 1,
+                "label_confidence": 96.7,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.69
+            }
+        ],
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],

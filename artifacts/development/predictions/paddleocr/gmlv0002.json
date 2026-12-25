@@ -1,7 +1,31 @@
 {
     "document_id": "gmlv0002",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    1216,
+                    1729,
+                    1463,
+                    1758
+                ],
+                "value": "1198",
+                "value_box": [
+                    1216,
+                    1729,
+                    1463,
+                    1758
+                ],
+                "confidence": 98.09,
+                "page": 1,
+                "label_confidence": 98.09,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.66
+            }
+        ],
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],

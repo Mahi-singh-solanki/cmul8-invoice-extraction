@@ -54,7 +54,31 @@
             }
         ],
         "total_amount": [],
-        "amount_due": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE UPON RECEIPT",
+                "label_box": [
+                    148,
+                    1482,
+                    756,
+                    1512
+                ],
+                "value": "11,250",
+                "value_box": [
+                    1441,
+                    1482,
+                    1572,
+                    1519
+                ],
+                "confidence": 90.98,
+                "page": 1,
+                "label_confidence": 97.86,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 77.31
+            }
+        ],
         "total_tax_amount": []
     }
 }

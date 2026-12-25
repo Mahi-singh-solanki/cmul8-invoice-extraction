@@ -29,7 +29,31 @@
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],
-        "total_amount": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL INVOICE",
+                "label_box": [
+                    912,
+                    2614,
+                    1227,
+                    2661
+                ],
+                "value": "39522.93",
+                "value_box": [
+                    2098,
+                    2621,
+                    2336,
+                    2658
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 99.9,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 74.57
+            }
+        ],
         "amount_due": [],
         "total_tax_amount": []
     }

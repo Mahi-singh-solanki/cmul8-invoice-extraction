@@ -103,6 +103,30 @@
                 "candidate_score": 96.46
             }
         ],
-        "total_tax_amount": []
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    230,
+                    1671,
+                    440,
+                    1711
+                ],
+                "value": "9.66",
+                "value_box": [
+                    1560,
+                    1674,
+                    1648,
+                    1711
+                ],
+                "confidence": 92.69,
+                "page": 1,
+                "label_confidence": 89.59,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 65.14
+            }
+        ]
     }
 }

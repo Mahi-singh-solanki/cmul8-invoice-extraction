@@ -5,8 +5,56 @@
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],
-        "total_amount": [],
-        "amount_due": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL AMOUNT",
+                "label_box": [
+                    172,
+                    1256,
+                    432,
+                    1291
+                ],
+                "value": "297500",
+                "value_box": [
+                    1278,
+                    1251,
+                    1453,
+                    1289
+                ],
+                "confidence": 81.04,
+                "page": 1,
+                "label_confidence": 87.84,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 68.49
+            }
+        ],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    172,
+                    1256,
+                    432,
+                    1291
+                ],
+                "value": "297500",
+                "value_box": [
+                    1278,
+                    1251,
+                    1453,
+                    1289
+                ],
+                "confidence": 81.04,
+                "page": 1,
+                "label_confidence": 87.84,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 68.49
+            }
+        ],
         "total_tax_amount": []
     }
 }

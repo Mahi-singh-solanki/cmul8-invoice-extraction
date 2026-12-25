@@ -1,7 +1,31 @@
 {
     "document_id": "mzkd0148",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    1185,
+                    495,
+                    1449,
+                    527
+                ],
+                "value": "34797",
+                "value_box": [
+                    1185,
+                    495,
+                    1449,
+                    527
+                ],
+                "confidence": 99.88,
+                "page": 1,
+                "label_confidence": 99.88,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.92
+            }
+        ],
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],

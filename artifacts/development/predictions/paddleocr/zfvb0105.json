@@ -29,56 +29,8 @@
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],
-        "total_amount": [
-            {
-                "field": "total_amount",
-                "detected_label": "PAY THIS AMOUNT",
-                "label_box": [
-                    820,
-                    769,
-                    1037,
-                    791
-                ],
-                "value": "7225.51",
-                "value_box": [
-                    1482,
-                    765,
-                    1595,
-                    796
-                ],
-                "confidence": 99.35,
-                "page": 1,
-                "label_confidence": 95.28,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 86.83
-            }
-        ],
-        "amount_due": [
-            {
-                "field": "amount_due",
-                "detected_label": "NET DUE",
-                "label_box": [
-                    1086,
-                    456,
-                    1253,
-                    486
-                ],
-                "value": "08",
-                "value_box": [
-                    1251,
-                    443,
-                    1348,
-                    468
-                ],
-                "confidence": 99.95,
-                "page": 1,
-                "label_confidence": 99.7,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 89.59
-            }
-        ],
+        "total_amount": [],
+        "amount_due": [],
         "total_tax_amount": []
     }
 }

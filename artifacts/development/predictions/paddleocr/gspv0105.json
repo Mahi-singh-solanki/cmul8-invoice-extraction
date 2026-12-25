@@ -98,54 +98,32 @@
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],
-        "total_amount": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAT",
+                "label_box": [
+                    304,
+                    689,
+                    398,
+                    725
+                ],
+                "value": "3631.920",
+                "value_box": [
+                    1302,
+                    698,
+                    1462,
+                    723
+                ],
+                "confidence": 79.52,
+                "page": 3,
+                "label_confidence": 86.98,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 65.82
+            }
+        ],
         "amount_due": [
-            {
-                "field": "amount_due",
-                "detected_label": "NET DUE",
-                "label_box": [
-                    1086,
-                    452,
-                    1237,
-                    474
-                ],
-                "value": "12",
-                "value_box": [
-                    1295,
-                    438,
-                    1428,
-                    463
-                ],
-                "confidence": 91.08,
-                "page": 2,
-                "label_confidence": 98.38,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 85.63
-            },
-            {
-                "field": "amount_due",
-                "detected_label": "NET DUE",
-                "label_box": [
-                    1086,
-                    452,
-                    1235,
-                    474
-                ],
-                "value": "12",
-                "value_box": [
-                    1293,
-                    440,
-                    1426,
-                    463
-                ],
-                "confidence": 88.36,
-                "page": 1,
-                "label_confidence": 97.42,
-                "block_num": 0,
-                "line_num": 0,
-                "candidate_score": 84.82
-            },
             {
                 "field": "amount_due",
                 "detected_label": "NET DUE",

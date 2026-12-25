@@ -1,7 +1,31 @@
 {
     "document_id": "htvh0025",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    220,
+                    398,
+                    459,
+                    436
+                ],
+                "value": "5848",
+                "value_box": [
+                    220,
+                    398,
+                    459,
+                    436
+                ],
+                "confidence": 97.68,
+                "page": 1,
+                "label_confidence": 97.68,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.38
+            }
+        ],
         "Invoice_date": [],
         "due_date": [
             {

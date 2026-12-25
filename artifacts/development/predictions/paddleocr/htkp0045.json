@@ -1,7 +1,31 @@
 {
     "document_id": "htkp0045",
     "predictions": {
-        "Invoice_number": [],
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    967,
+                    1024,
+                    1234,
+                    1056
+                ],
+                "value": "36106",
+                "value_box": [
+                    967,
+                    1024,
+                    1234,
+                    1056
+                ],
+                "confidence": 99.66,
+                "page": 1,
+                "label_confidence": 99.66,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.76
+            }
+        ],
         "Invoice_date": [],
         "due_date": [],
         "Purchase_order": [],

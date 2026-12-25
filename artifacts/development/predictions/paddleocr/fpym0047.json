@@ -4,6 +4,29 @@
         "Invoice_number": [
             {
                 "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    164,
+                    1623,
+                    937,
+                    1667
+                ],
+                "value": "831994",
+                "value_box": [
+                    164,
+                    1623,
+                    937,
+                    1667
+                ],
+                "confidence": 98.97,
+                "page": 1,
+                "label_confidence": 98.97,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.28
+            },
+            {
+                "field": "Invoice_number",
                 "detected_label": "INVOICE NO",
                 "label_box": [
                     1943,

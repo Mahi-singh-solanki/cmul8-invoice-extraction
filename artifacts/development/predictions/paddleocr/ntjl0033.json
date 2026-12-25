@@ -30,7 +30,31 @@
         "due_date": [],
         "Purchase_order": [],
         "total_amount": [],
-        "amount_due": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    245,
+                    1225,
+                    425,
+                    1256
+                ],
+                "value": "4200.00",
+                "value_box": [
+                    1240,
+                    1225,
+                    1408,
+                    1256
+                ],
+                "confidence": 99.46,
+                "page": 1,
+                "label_confidence": 99.84,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 76.07
+            }
+        ],
         "total_tax_amount": []
     }
 }

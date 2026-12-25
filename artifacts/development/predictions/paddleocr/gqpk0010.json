@@ -4,6 +4,29 @@
         "Invoice_number": [
             {
                 "field": "Invoice_number",
+                "detected_label": "INVOICE",
+                "label_box": [
+                    131,
+                    1209,
+                    1297,
+                    1239
+                ],
+                "value": "716033",
+                "value_box": [
+                    131,
+                    1209,
+                    1297,
+                    1239
+                ],
+                "confidence": 93.39,
+                "page": 1,
+                "label_confidence": 93.39,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.37
+            },
+            {
+                "field": "Invoice_number",
                 "detected_label": "INVOICE NO",
                 "label_box": [
                     1303,
@@ -88,19 +111,19 @@
                     439,
                     1122
                 ],
-                "value": "716033",
+                "value": "2000.00",
                 "value_box": [
-                    131,
-                    1209,
                     1297,
-                    1239
+                    1090,
+                    1478,
+                    1122
                 ],
-                "confidence": 93.39,
+                "confidence": 95.68,
                 "page": 1,
                 "label_confidence": 99.39,
                 "block_num": 0,
                 "line_num": 0,
-                "candidate_score": 95.48
+                "candidate_score": 73.68
             }
         ],
         "total_tax_amount": []
