@@ -1,0 +1,35 @@
+{
+    "document_id": "fhhh0144",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    729,
+                    500,
+                    829,
+                    517
+                ],
+                "value": "#808448",
+                "value_box": [
+                    845,
+                    497,
+                    948,
+                    517
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

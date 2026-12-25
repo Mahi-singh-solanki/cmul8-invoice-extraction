@@ -1,0 +1,35 @@
+{
+    "document_id": "grlf0045",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1072,
+                    2335,
+                    1207,
+                    2368
+                ],
+                "value": "10% due",
+                "value_box": [
+                    1163,
+                    2382,
+                    1351,
+                    2414
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 68,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

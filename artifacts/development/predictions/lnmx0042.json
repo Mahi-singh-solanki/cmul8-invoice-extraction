@@ -1,0 +1,35 @@
+{
+    "document_id": "lnmx0042",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    2348,
+                    449,
+                    2536,
+                    483
+                ],
+                "value": "82-0372-I",
+                "value_box": [
+                    2562,
+                    454,
+                    2767,
+                    485
+                ],
+                "confidence": 15.0,
+                "page": 1,
+                "label_confidence": 86.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

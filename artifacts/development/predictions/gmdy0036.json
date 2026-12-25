@@ -1,0 +1,35 @@
+{
+    "document_id": "gmdy0036",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    747,
+                    172,
+                    780,
+                    190
+                ],
+                "value": "Box 2084",
+                "value_box": [
+                    787,
+                    170,
+                    891,
+                    190
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

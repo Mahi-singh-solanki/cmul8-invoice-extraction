@@ -1,0 +1,58 @@
+{
+    "document_id": "grdb0022",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    833,
+                    1991,
+                    929,
+                    2010
+                ],
+                "value": "1",
+                "value_box": [
+                    1159,
+                    2031,
+                    1162,
+                    2042
+                ],
+                "confidence": 74.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 80,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1175,
+                    201,
+                    1222,
+                    222
+                ],
+                "value": "Box 8538-285",
+                "value_box": [
+                    1236,
+                    201,
+                    1407,
+                    222
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

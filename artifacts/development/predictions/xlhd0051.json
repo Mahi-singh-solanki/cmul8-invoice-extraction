@@ -1,0 +1,35 @@
+{
+    "document_id": "xlhd0051",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1568,
+                    1716,
+                    1725,
+                    1740
+                ],
+                "value": "Customer Order NoPO#84057/1308—5+66-",
+                "value_box": [
+                    1565,
+                    1790,
+                    2378,
+                    1848
+                ],
+                "confidence": 63.67,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 35,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

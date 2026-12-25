@@ -1,0 +1,60 @@
+{
+    "document_id": "mykk0143",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1090,
+                    1154,
+                    1205,
+                    1178
+                ],
+                "value": "98550",
+                "value_box": [
+                    1302,
+                    1136,
+                    1399,
+                    1169
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.67
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1090,
+                    1091,
+                    1214,
+                    1118
+                ],
+                "value": "12-15-87",
+                "value_box": [
+                    1304,
+                    1077,
+                    1454,
+                    1102
+                ],
+                "confidence": 99.57,
+                "page": 1,
+                "label_confidence": 97.0,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.05
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

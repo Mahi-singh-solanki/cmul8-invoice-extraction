@@ -1,0 +1,385 @@
+{
+    "document_id": "hnjb0108",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1062,
+                    336,
+                    1284,
+                    366
+                ],
+                "value": "1789011",
+                "value_box": [
+                    1363,
+                    336,
+                    1495,
+                    369
+                ],
+                "confidence": 99.83,
+                "page": 1,
+                "label_confidence": 99.67,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.64
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1052,
+                    329,
+                    1300,
+                    359
+                ],
+                "value": "1799011",
+                "value_box": [
+                    1358,
+                    327,
+                    1490,
+                    359
+                ],
+                "confidence": 97.52,
+                "page": 3,
+                "label_confidence": 88.37,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.56
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1055,
+                    338,
+                    1282,
+                    370
+                ],
+                "value": "1789011",
+                "value_box": [
+                    1361,
+                    341,
+                    1488,
+                    366
+                ],
+                "confidence": 99.06,
+                "page": 2,
+                "label_confidence": 99.16,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.41
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1057,
+                    431,
+                    1282,
+                    461
+                ],
+                "value": "1789011",
+                "value_box": [
+                    1363,
+                    426,
+                    1490,
+                    452
+                ],
+                "confidence": 95.6,
+                "page": 4,
+                "label_confidence": 99.75,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.47
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1055,
+                    364,
+                    1254,
+                    387
+                ],
+                "value": "02/23/89",
+                "value_box": [
+                    1361,
+                    364,
+                    1507,
+                    389
+                ],
+                "confidence": 98.06,
+                "page": 3,
+                "label_confidence": 93.33,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.3
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1050,
+                    368,
+                    1238,
+                    403
+                ],
+                "value": "02/23/89",
+                "value_box": [
+                    1358,
+                    373,
+                    1509,
+                    398
+                ],
+                "confidence": 96.15,
+                "page": 2,
+                "label_confidence": 95.35,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.34
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1064,
+                    369,
+                    1238,
+                    394
+                ],
+                "value": "02/23/89",
+                "value_box": [
+                    1363,
+                    373,
+                    1514,
+                    399
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 99.32,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.13
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1055,
+                    461,
+                    1240,
+                    491
+                ],
+                "value": "02/23/89",
+                "value_box": [
+                    1361,
+                    459,
+                    1514,
+                    491
+                ],
+                "confidence": 85.93,
+                "page": 4,
+                "label_confidence": 96.09,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.25
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    413,
+                    161,
+                    795,
+                    191
+                ],
+                "value": "30052",
+                "value_box": [
+                    413,
+                    161,
+                    795,
+                    191
+                ],
+                "confidence": 97.38,
+                "page": 5,
+                "label_confidence": 97.38,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.17
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL BILLING",
+                "label_box": [
+                    83,
+                    879,
+                    297,
+                    909
+                ],
+                "value": "5237.72",
+                "value_box": [
+                    665,
+                    881,
+                    800,
+                    914
+                ],
+                "confidence": 99.74,
+                "page": 5,
+                "label_confidence": 96.33,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 87.86
+            }
+        ],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    357,
+                    588,
+                    737,
+                    618
+                ],
+                "value": "30052",
+                "value_box": [
+                    420,
+                    684,
+                    517,
+                    719
+                ],
+                "confidence": 99.66,
+                "page": 1,
+                "label_confidence": 98.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.97
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    336,
+                    582,
+                    730,
+                    624
+                ],
+                "value": "30052",
+                "value_box": [
+                    410,
+                    681,
+                    513,
+                    719
+                ],
+                "confidence": 97.78,
+                "page": 2,
+                "label_confidence": 85.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.67
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    976,
+                    1468,
+                    1240,
+                    1498
+                ],
+                "value": "5237.72",
+                "value_box": [
+                    1379,
+                    1465,
+                    1553,
+                    1505
+                ],
+                "confidence": 97.94,
+                "page": 1,
+                "label_confidence": 76.65,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.33
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    976,
+                    1470,
+                    1240,
+                    1500
+                ],
+                "value": "5237.72",
+                "value_box": [
+                    1379,
+                    1470,
+                    1551,
+                    1503
+                ],
+                "confidence": 92.99,
+                "page": 2,
+                "label_confidence": 76.54,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.84
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    971,
+                    1459,
+                    1238,
+                    1489
+                ],
+                "value": "5237.72",
+                "value_box": [
+                    1372,
+                    1463,
+                    1544,
+                    1489
+                ],
+                "confidence": 88.76,
+                "page": 3,
+                "label_confidence": 67.1,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.72
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    974,
+                    1562,
+                    1238,
+                    1592
+                ],
+                "value": "5237.78",
+                "value_box": [
+                    1375,
+                    1558,
+                    1548,
+                    1590
+                ],
+                "confidence": 86.74,
+                "page": 4,
+                "label_confidence": 68.37,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.69
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

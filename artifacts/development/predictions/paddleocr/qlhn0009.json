@@ -1,0 +1,60 @@
+{
+    "document_id": "qlhn0009",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1051,
+                    185,
+                    1269,
+                    229
+                ],
+                "value": "12/20/94",
+                "value_box": [
+                    1335,
+                    191,
+                    1458,
+                    229
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 98.01,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.07
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    637,
+                    1899,
+                    848,
+                    1929
+                ],
+                "value": "27000.00",
+                "value_box": [
+                    1159,
+                    1896,
+                    1328,
+                    1934
+                ],
+                "confidence": 98.4,
+                "page": 1,
+                "label_confidence": 99.88,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.45
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,148 @@
+{
+    "document_id": "lpkh0169",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1315,
+                    365,
+                    1466,
+                    408
+                ],
+                "value": "120672",
+                "value_box": [
+                    1324,
+                    410,
+                    1433,
+                    433
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 83.5,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1139,
+                    369,
+                    1306,
+                    395
+                ],
+                "value": "03/10/00",
+                "value_box": [
+                    1146,
+                    408,
+                    1296,
+                    434
+                ],
+                "confidence": 84.0,
+                "page": 1,
+                "label_confidence": 78.0,
+                "block_num": 16,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    175,
+                    1875,
+                    256,
+                    1902
+                ],
+                "value": "lay, 13, 2.000",
+                "value_box": [
+                    258,
+                    1839,
+                    718,
+                    1931
+                ],
+                "confidence": 32.67,
+                "page": 1,
+                "label_confidence": 34.0,
+                "block_num": 76,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1154,
+                    213,
+                    1206,
+                    234
+                ],
+                "value": "BOX 820511",
+                "value_box": [
+                    1219,
+                    213,
+                    1380,
+                    235
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 8,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    59,
+                    392,
+                    94,
+                    413
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    117,
+                    389,
+                    287,
+                    412
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 18,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    1030,
+                    653,
+                    1077,
+                    679
+                ],
+                "value": "54-0898188",
+                "value_box": [
+                    1038,
+                    705,
+                    1228,
+                    728
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 70.0,
+                "block_num": 35,
+                "line_num": 1
+            }
+        ]
+    }
+}

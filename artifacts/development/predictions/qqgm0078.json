@@ -1,0 +1,191 @@
+{
+    "document_id": "qqgm0078",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1206,
+                    649,
+                    1292,
+                    661
+                ],
+                "value": "OS1.25314",
+                "value_box": [
+                    1247,
+                    678,
+                    1401,
+                    697
+                ],
+                "confidence": 20.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 35,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    825,
+                    653,
+                    924,
+                    665
+                ],
+                "value": "08.07.95",
+                "value_box": [
+                    863,
+                    682,
+                    1000,
+                    701
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 34,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    819,
+                    652,
+                    920,
+                    664
+                ],
+                "value": "08.07.95",
+                "value_box": [
+                    857,
+                    681,
+                    995,
+                    700
+                ],
+                "confidence": 25.0,
+                "page": 2,
+                "label_confidence": 95.0,
+                "block_num": 51,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    499,
+                    657,
+                    535,
+                    669
+                ],
+                "value": "08.07.95",
+                "value_box": [
+                    479,
+                    686,
+                    616,
+                    705
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 33,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    592,
+                    656,
+                    628,
+                    668
+                ],
+                "value": "08.07.95",
+                "value_box": [
+                    479,
+                    686,
+                    616,
+                    705
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 33,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    494,
+                    655,
+                    530,
+                    668
+                ],
+                "value": "08.07.",
+                "value_box": [
+                    473,
+                    684,
+                    571,
+                    703
+                ],
+                "confidence": 81.0,
+                "page": 2,
+                "label_confidence": 96.0,
+                "block_num": 50,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1174,
+                    1885,
+                    1209,
+                    1899
+                ],
+                "value": "Box 580175",
+                "value_box": [
+                    1217,
+                    1883,
+                    1321,
+                    1899
+                ],
+                "confidence": 93.5,
+                "page": 1,
+                "label_confidence": 91.0,
+                "block_num": 114,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1170,
+                    1883,
+                    1205,
+                    1899
+                ],
+                "value": "Box §80175",
+                "value_box": [
+                    1212,
+                    1882,
+                    1315,
+                    1898
+                ],
+                "confidence": 90.5,
+                "page": 2,
+                "label_confidence": 93.0,
+                "block_num": 136,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

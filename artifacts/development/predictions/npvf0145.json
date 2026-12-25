@@ -1,0 +1,58 @@
+{
+    "document_id": "npvf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1038,
+                    511,
+                    1221,
+                    532
+                ],
+                "value": "17249",
+                "value_box": [
+                    1241,
+                    508,
+                    1340,
+                    532
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 91.5,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1010,
+                    545,
+                    1221,
+                    567
+                ],
+                "value": "4/23/92",
+                "value_box": [
+                    1235,
+                    543,
+                    1378,
+                    567
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,102 @@
+{
+    "document_id": "fhkc0141",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    892,
+                    247,
+                    1147,
+                    264
+                ],
+                "value": "M 11 7 J 4",
+                "value_box": [
+                    1159,
+                    231,
+                    1329,
+                    267
+                ],
+                "confidence": 87.2,
+                "page": 1,
+                "label_confidence": 95.67,
+                "block_num": 21,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER",
+                "label_box": [
+                    1029,
+                    132,
+                    1276,
+                    153
+                ],
+                "value": "M11794",
+                "value_box": [
+                    1296,
+                    132,
+                    1399,
+                    152
+                ],
+                "confidence": 92.0,
+                "page": 2,
+                "label_confidence": 94.5,
+                "block_num": 3,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    419,
+                    56,
+                    448,
+                    68
+                ],
+                "value": "STAMFORD CONNECTICUT 06904-2380",
+                "value_box": [
+                    418,
+                    72,
+                    720,
+                    98
+                ],
+                "confidence": 85.67,
+                "page": 1,
+                "label_confidence": 85.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    107,
+                    1685,
+                    202,
+                    1699
+                ],
+                "value": "NOT TO 8E CHARGED OUR",
+                "value_box": [
+                    213,
+                    1685,
+                    513,
+                    1699
+                ],
+                "confidence": 84.2,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 76,
+                "line_num": 1
+            }
+        ]
+    }
+}

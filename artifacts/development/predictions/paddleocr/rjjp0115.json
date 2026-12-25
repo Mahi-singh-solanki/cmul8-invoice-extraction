@@ -1,0 +1,60 @@
+{
+    "document_id": "rjjp0115",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1159,
+                    260,
+                    1405,
+                    290
+                ],
+                "value": "703514",
+                "value_box": [
+                    1442,
+                    262,
+                    1562,
+                    287
+                ],
+                "confidence": 99.91,
+                "page": 1,
+                "label_confidence": 98.8,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.89
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    684,
+                    855,
+                    1082,
+                    885
+                ],
+                "value": "0679",
+                "value_box": [
+                    772,
+                    953,
+                    860,
+                    985
+                ],
+                "confidence": 99.55,
+                "page": 1,
+                "label_confidence": 96.23,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.88
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

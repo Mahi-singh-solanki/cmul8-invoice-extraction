@@ -1,0 +1,60 @@
+{
+    "document_id": "jlbh0038",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    938,
+                    395,
+                    1242,
+                    429
+                ],
+                "value": "24994",
+                "value_box": [
+                    938,
+                    395,
+                    1242,
+                    429
+                ],
+                "confidence": 79.36,
+                "page": 1,
+                "label_confidence": 79.36,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 85.55
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    917,
+                    433,
+                    1299,
+                    462
+                ],
+                "value": "11/29/93",
+                "value_box": [
+                    917,
+                    433,
+                    1299,
+                    462
+                ],
+                "confidence": 98.19,
+                "page": 1,
+                "label_confidence": 98.19,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.73
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

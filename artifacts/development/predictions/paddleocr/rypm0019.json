@@ -1,0 +1,36 @@
+{
+    "document_id": "rypm0019",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    641,
+                    1613,
+                    881,
+                    1641
+                ],
+                "value": "6 755 11",
+                "value_box": [
+                    641,
+                    1613,
+                    881,
+                    1641
+                ],
+                "confidence": 99.29,
+                "page": 1,
+                "label_confidence": 99.29,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.5
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

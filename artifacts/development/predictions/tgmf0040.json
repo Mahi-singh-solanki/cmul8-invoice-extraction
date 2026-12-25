@@ -1,0 +1,58 @@
+{
+    "document_id": "tgmf0040",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1656,
+                    448,
+                    1789,
+                    500
+                ],
+                "value": "No-o1g144",
+                "value_box": [
+                    1803,
+                    475,
+                    2037,
+                    555
+                ],
+                "confidence": 14.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1619,
+                    632,
+                    1858,
+                    719
+                ],
+                "value": "01/31/82",
+                "value_box": [
+                    1871,
+                    667,
+                    2095,
+                    700
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

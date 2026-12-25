@@ -1,0 +1,103 @@
+{
+    "document_id": "kthk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    882,
+                    141,
+                    990,
+                    153
+                ],
+                "value": "ATT/Q121",
+                "value_box": [
+                    886,
+                    166,
+                    981,
+                    183
+                ],
+                "confidence": 29.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE TAX POINT",
+                "label_box": [
+                    881,
+                    197,
+                    1039,
+                    213
+                ],
+                "value": "25/02/2000",
+                "value_box": [
+                    888,
+                    220,
+                    1007,
+                    238
+                ],
+                "confidence": 80.0,
+                "page": 1,
+                "label_confidence": 71.0,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1217,
+                    958,
+                    1250,
+                    971
+                ],
+                "value": "7280 .000",
+                "value_box": [
+                    1243,
+                    990,
+                    1335,
+                    1007
+                ],
+                "confidence": 49.0,
+                "page": 1,
+                "label_confidence": 86.0,
+                "block_num": 74,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    575,
+                    1266,
+                    636,
+                    1283
+                ],
+                "value": "COMMODITY CODE: 24022080",
+                "value_box": [
+                    575,
+                    1296,
+                    856,
+                    1313
+                ],
+                "confidence": 85.33,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 96,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

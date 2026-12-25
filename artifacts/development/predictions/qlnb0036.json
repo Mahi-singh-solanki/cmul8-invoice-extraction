@@ -1,0 +1,126 @@
+{
+    "document_id": "qlnb0036",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1094,
+                    108,
+                    1278,
+                    146
+                ],
+                "value": "1851",
+                "value_box": [
+                    1293,
+                    119,
+                    1356,
+                    140
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1102,
+                    316,
+                    1477,
+                    389
+                ],
+                "value": "10017",
+                "value_box": [
+                    770,
+                    467,
+                    855,
+                    488
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1098,
+                    183,
+                    1151,
+                    200
+                ],
+                "value": "PAYMENT 1S DUE UPON RECEIPT",
+                "value_box": [
+                    1098,
+                    246,
+                    1398,
+                    263
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    190,
+                    259,
+                    226,
+                    273
+                ],
+                "value": "BOX 7575 ¢ PHILADELPHIA, PA. 19101-7575",
+                "value_box": [
+                    235,
+                    258,
+                    644,
+                    274
+                ],
+                "confidence": 77.83,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    1098,
+                    43,
+                    1136,
+                    57
+                ],
+                "value": "IDENTIFICATION NO. 23-2186951",
+                "value_box": [
+                    1146,
+                    42,
+                    1469,
+                    57
+                ],
+                "confidence": 75.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ]
+    }
+}

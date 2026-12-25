@@ -1,0 +1,147 @@
+{
+    "document_id": "fpym0047",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1948,
+                    119,
+                    2187,
+                    148
+                ],
+                "value": "951695",
+                "value_box": [
+                    1984,
+                    159,
+                    2122,
+                    186
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 93.5,
+                "block_num": 9,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1338,
+                    68,
+                    1600,
+                    119
+                ],
+                "value": "1~800-843-—6354",
+                "value_box": [
+                    1205,
+                    155,
+                    1503,
+                    179
+                ],
+                "confidence": 41.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 8,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1637,
+                    1217,
+                    1812,
+                    1243
+                ],
+                "value": "279 95.",
+                "value_box": [
+                    1623,
+                    1310,
+                    1784,
+                    1379
+                ],
+                "confidence": 52.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 44,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    583,
+                    1635,
+                    744,
+                    1663
+                ],
+                "value": "#831994",
+                "value_box": [
+                    770,
+                    1633,
+                    931,
+                    1677
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 64,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    155,
+                    344,
+                    215,
+                    370
+                ],
+                "value": "BOX 7247-0449",
+                "value_box": [
+                    225,
+                    344,
+                    493,
+                    371
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 78.0,
+                "block_num": 18,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    301,
+                    1586,
+                    367,
+                    1615
+                ],
+                "value": "ID NUMBER — 62-1471842",
+                "value_box": [
+                    382,
+                    1570,
+                    814,
+                    1617
+                ],
+                "confidence": 44.25,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 59,
+                "line_num": 1
+            }
+        ]
+    }
+}

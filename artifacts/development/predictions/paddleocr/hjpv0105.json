@@ -1,0 +1,36 @@
+{
+    "document_id": "hjpv0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    533,
+                    1059,
+                    797,
+                    1089
+                ],
+                "value": "25347.00",
+                "value_box": [
+                    1099,
+                    1059,
+                    1263,
+                    1091
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 95.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.18
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

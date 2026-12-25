@@ -1,0 +1,79 @@
+{
+    "document_id": "fflb0108",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO NUMBER",
+                "label_box": [
+                    364,
+                    545,
+                    678,
+                    578
+                ],
+                "value": "(12-8-62)",
+                "value_box": [
+                    472,
+                    596,
+                    629,
+                    617
+                ],
+                "confidence": 48.0,
+                "page": 1,
+                "label_confidence": 88.0,
+                "block_num": 30,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    320,
+                    286,
+                    384,
+                    305
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    414,
+                    286,
+                    578,
+                    307
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 67.0,
+                "block_num": 16,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    332,
+                    382,
+                    396,
+                    402
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    426,
+                    381,
+                    591,
+                    402
+                ],
+                "confidence": 92.5,
+                "page": 2,
+                "label_confidence": 85.0,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

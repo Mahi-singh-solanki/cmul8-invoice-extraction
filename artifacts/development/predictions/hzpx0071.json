@@ -1,0 +1,125 @@
+{
+    "document_id": "hzpx0071",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    620,
+                    1982,
+                    794,
+                    2001
+                ],
+                "value": "$7.85 DISCOUNT MAY BE TAKEN",
+                "value_box": [
+                    811,
+                    1982,
+                    1207,
+                    2003
+                ],
+                "confidence": 95.2,
+                "page": 1,
+                "label_confidence": 76.5,
+                "block_num": 134,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "ORDER NO",
+                "label_box": [
+                    1125,
+                    543,
+                    1232,
+                    556
+                ],
+                "value": "3/07/86",
+                "value_box": [
+                    1382,
+                    622,
+                    1482,
+                    646
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 23,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    617,
+                    265,
+                    661,
+                    284
+                ],
+                "value": "BOX 95350",
+                "value_box": [
+                    678,
+                    265,
+                    817,
+                    284
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 91.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1277,
+                    2011,
+                    1311,
+                    2029
+                ],
+                "value": "BOX 95350",
+                "value_box": [
+                    1327,
+                    2010,
+                    1442,
+                    2028
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 72.0,
+                "block_num": 135,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "NET TOTAL",
+                "label_box": [
+                    748,
+                    1916,
+                    903,
+                    1935
+                ],
+                "value": "DATE $7.85 DISCOUNT MAY BE TAKEN",
+                "value_box": [
+                    737,
+                    1982,
+                    1207,
+                    2003
+                ],
+                "confidence": 95.17,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 132,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

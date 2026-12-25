@@ -1,0 +1,102 @@
+{
+    "document_id": "mzkd0148",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1187,
+                    501,
+                    1314,
+                    525
+                ],
+                "value": "#34797",
+                "value_box": [
+                    1340,
+                    501,
+                    1447,
+                    525
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 41,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE OF INVOICE",
+                "label_box": [
+                    1527,
+                    485,
+                    1671,
+                    497
+                ],
+                "value": "November 30, 198",
+                "value_box": [
+                    1529,
+                    500,
+                    1832,
+                    527
+                ],
+                "confidence": 95.33,
+                "page": 1,
+                "label_confidence": 91.67,
+                "block_num": 39,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    913,
+                    1114,
+                    985,
+                    1136
+                ],
+                "value": "- singles - 22,535",
+                "value_box": [
+                    1007,
+                    1113,
+                    1348,
+                    1142
+                ],
+                "confidence": 85.75,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 87,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    913,
+                    1147,
+                    985,
+                    1170
+                ],
+                "value": "- bulk - 947",
+                "value_box": [
+                    1007,
+                    1146,
+                    1231,
+                    1170
+                ],
+                "confidence": 84.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 90,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

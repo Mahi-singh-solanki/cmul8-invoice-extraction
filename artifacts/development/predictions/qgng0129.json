@@ -1,0 +1,212 @@
+{
+    "document_id": "qgng0129",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    691,
+                    359,
+                    959,
+                    384
+                ],
+                "value": "1981",
+                "value_box": [
+                    475,
+                    457,
+                    537,
+                    482
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 73.8,
+                "block_num": 3,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    679,
+                    1959,
+                    930,
+                    1983
+                ],
+                "value": "Temple Hills, Maryland 20031 © 301-899-3536",
+                "value_box": [
+                    692,
+                    2053,
+                    1231,
+                    2112
+                ],
+                "confidence": 87.83,
+                "page": 1,
+                "label_confidence": 51.0,
+                "block_num": 45,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    683,
+                    1961,
+                    934,
+                    1986
+                ],
+                "value": "Temple Hills, Maryland 20031 @ 301-899-3536",
+                "value_box": [
+                    696,
+                    2059,
+                    1233,
+                    2086
+                ],
+                "confidence": 85.17,
+                "page": 2,
+                "label_confidence": 79.0,
+                "block_num": 37,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    511,
+                    1382,
+                    688,
+                    1408
+                ],
+                "value": "1L",
+                "value_box": [
+                    713,
+                    1383,
+                    742,
+                    1408
+                ],
+                "confidence": 91.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 27,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    512,
+                    1449,
+                    688,
+                    1474
+                ],
+                "value": "2L",
+                "value_box": [
+                    712,
+                    1449,
+                    742,
+                    1474
+                ],
+                "confidence": 82.0,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 31,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    514,
+                    1382,
+                    700,
+                    1420
+                ],
+                "value": "1L",
+                "value_box": [
+                    716,
+                    1386,
+                    746,
+                    1411
+                ],
+                "confidence": 77.0,
+                "page": 2,
+                "label_confidence": 78.0,
+                "block_num": 24,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    515,
+                    1447,
+                    706,
+                    1486
+                ],
+                "value": "2L",
+                "value_box": [
+                    716,
+                    1452,
+                    746,
+                    1477
+                ],
+                "confidence": 88.0,
+                "page": 2,
+                "label_confidence": 83.5,
+                "block_num": 26,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    508,
+                    855,
+                    810,
+                    880
+                ],
+                "value": "2-22-2501",
+                "value_box": [
+                    508,
+                    920,
+                    656,
+                    945
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 82.0,
+                "block_num": 11,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    511,
+                    858,
+                    808,
+                    884
+                ],
+                "value": "244B",
+                "value_box": [
+                    830,
+                    857,
+                    895,
+                    883
+                ],
+                "confidence": 78.0,
+                "page": 2,
+                "label_confidence": 94.67,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

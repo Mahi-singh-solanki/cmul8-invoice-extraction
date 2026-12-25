@@ -1,0 +1,35 @@
+{
+    "document_id": "jygm0045",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1959,
+                    341,
+                    2153,
+                    371
+                ],
+                "value": "80717",
+                "value_box": [
+                    1844,
+                    435,
+                    1980,
+                    465
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

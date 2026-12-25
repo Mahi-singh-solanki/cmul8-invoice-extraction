@@ -1,0 +1,80 @@
+{
+    "document_id": "jhnk0189",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    825,
+                    243,
+                    909,
+                    260
+                ],
+                "value": "21/09/2000",
+                "value_box": [
+                    839,
+                    265,
+                    949,
+                    282
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 53.67,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1156,
+                    959,
+                    1185,
+                    970
+                ],
+                "value": "7280.000",
+                "value_box": [
+                    1180,
+                    988,
+                    1267,
+                    1003
+                ],
+                "confidence": 71.0,
+                "page": 1,
+                "label_confidence": 82.0,
+                "block_num": 79,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    568,
+                    1213,
+                    622,
+                    1227
+                ],
+                "value": "COMMODITY CODE: 24022",
+                "value_box": [
+                    568,
+                    1239,
+                    792,
+                    1255
+                ],
+                "confidence": 94.67,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 105,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

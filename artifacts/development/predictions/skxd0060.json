@@ -1,0 +1,35 @@
+{
+    "document_id": "skxd0060",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    988,
+                    446,
+                    1081,
+                    470
+                ],
+                "value": "Job N2",
+                "value_box": [
+                    1027,
+                    485,
+                    1124,
+                    508
+                ],
+                "confidence": 51.5,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

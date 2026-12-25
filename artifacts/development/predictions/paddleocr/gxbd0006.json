@@ -1,0 +1,36 @@
+{
+    "document_id": "gxbd0006",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    559,
+                    752,
+                    930,
+                    786
+                ],
+                "value": "2 020 00",
+                "value_box": [
+                    559,
+                    752,
+                    930,
+                    786
+                ],
+                "confidence": 98.52,
+                "page": 1,
+                "label_confidence": 98.52,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.96
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

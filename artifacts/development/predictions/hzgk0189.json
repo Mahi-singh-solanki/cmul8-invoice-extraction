@@ -1,0 +1,126 @@
+{
+    "document_id": "hzgk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    885,
+                    164,
+                    933,
+                    176
+                ],
+                "value": "ATT/0080",
+                "value_box": [
+                    889,
+                    189,
+                    987,
+                    207
+                ],
+                "confidence": 87.0,
+                "page": 1,
+                "label_confidence": 55.0,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    886,
+                    221,
+                    969,
+                    234
+                ],
+                "value": "23/12/1999",
+                "value_box": [
+                    892,
+                    244,
+                    1011,
+                    262
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 84.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1220,
+                    983,
+                    1254,
+                    995
+                ],
+                "value": "7675500",
+                "value_box": [
+                    1246,
+                    1014,
+                    1340,
+                    1031
+                ],
+                "confidence": 40.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 76,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    579,
+                    1290,
+                    640,
+                    1307
+                ],
+                "value": "COMMODITY CODE; 24022090",
+                "value_box": [
+                    580,
+                    1320,
+                    862,
+                    1338
+                ],
+                "confidence": 86.67,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 100,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    974,
+                    221,
+                    999,
+                    236
+                ],
+                "value": "23/12/1999",
+                "value_box": [
+                    892,
+                    244,
+                    1011,
+                    262
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ]
+    }
+}

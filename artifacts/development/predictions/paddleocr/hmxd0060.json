@@ -1,0 +1,36 @@
+{
+    "document_id": "hmxd0060",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    674,
+                    1555,
+                    871,
+                    1588
+                ],
+                "value": "99825.50",
+                "value_box": [
+                    1241,
+                    1555,
+                    1444,
+                    1588
+                ],
+                "confidence": 99.86,
+                "page": 1,
+                "label_confidence": 81.52,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.17
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

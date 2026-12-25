@@ -1,0 +1,106 @@
+{
+    "document_id": "zzfh0144",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    728,
+                    278,
+                    1150,
+                    311
+                ],
+                "value": "NOVEMBER 29 1983",
+                "value_box": [
+                    728,
+                    278,
+                    1150,
+                    311
+                ],
+                "confidence": 97.95,
+                "page": 1,
+                "label_confidence": 97.95,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.56
+            },
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    709,
+                    271,
+                    1070,
+                    304
+                ],
+                "value": "MARCH 9 1984",
+                "value_box": [
+                    709,
+                    271,
+                    1070,
+                    304
+                ],
+                "confidence": 97.84,
+                "page": 2,
+                "label_confidence": 97.84,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.49
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PAY THIS AMOUNT",
+                "label_box": [
+                    943,
+                    1750,
+                    1278,
+                    1781
+                ],
+                "value": "2586.55",
+                "value_box": [
+                    1291,
+                    1741,
+                    1437,
+                    1777
+                ],
+                "confidence": 97.46,
+                "page": 1,
+                "label_confidence": 95.65,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.28
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    930,
+                    1711,
+                    1265,
+                    1741
+                ],
+                "value": "170.30",
+                "value_box": [
+                    1300,
+                    1704,
+                    1407,
+                    1735
+                ],
+                "confidence": 99.97,
+                "page": 2,
+                "label_confidence": 98.82,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.97
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "document_id": "pjvc0030",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO",
+                "label_box": [
+                    1338,
+                    1067,
+                    1612,
+                    1097
+                ],
+                "value": "#315/1302/5200",
+                "value_box": [
+                    1623,
+                    1058,
+                    2014,
+                    1097
+                ],
+                "confidence": 26.0,
+                "page": 1,
+                "label_confidence": 60.5,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

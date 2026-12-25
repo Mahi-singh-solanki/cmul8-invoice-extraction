@@ -1,0 +1,60 @@
+{
+    "document_id": "frkk0024",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1150,
+                    427,
+                    1397,
+                    462
+                ],
+                "value": "03949",
+                "value_box": [
+                    1150,
+                    427,
+                    1397,
+                    462
+                ],
+                "confidence": 98.32,
+                "page": 1,
+                "label_confidence": 98.32,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.82
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    652,
+                    1813,
+                    844,
+                    1844
+                ],
+                "value": "7990.00",
+                "value_box": [
+                    1236,
+                    1804,
+                    1379,
+                    1841
+                ],
+                "confidence": 99.96,
+                "page": 1,
+                "label_confidence": 80.22,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 86.62
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

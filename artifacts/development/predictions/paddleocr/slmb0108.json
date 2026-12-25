@@ -1,0 +1,84 @@
+{
+    "document_id": "slmb0108",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1001,
+                    714,
+                    1446,
+                    737
+                ],
+                "value": "CHICAGO, ILLINOIS 60675",
+                "value_box": [
+                    1064,
+                    786,
+                    1382,
+                    820
+                ],
+                "confidence": 97.73,
+                "page": 1,
+                "label_confidence": 99.71,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.89
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    1048,
+                    933,
+                    1287,
+                    961
+                ],
+                "value": "348A.",
+                "value_box": [
+                    1092,
+                    991,
+                    1180,
+                    1023
+                ],
+                "confidence": 90.18,
+                "page": 1,
+                "label_confidence": 96.05,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.18
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    885,
+                    1495,
+                    1219,
+                    1528
+                ],
+                "value": "42 242 00",
+                "value_box": [
+                    885,
+                    1495,
+                    1219,
+                    1528
+                ],
+                "confidence": 99.58,
+                "page": 1,
+                "label_confidence": 99.58,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.71
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

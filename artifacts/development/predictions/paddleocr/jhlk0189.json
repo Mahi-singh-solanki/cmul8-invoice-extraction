@@ -1,0 +1,60 @@
+{
+    "document_id": "jhlk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    868,
+                    149,
+                    970,
+                    166
+                ],
+                "value": "VC 3847/A-G",
+                "value_box": [
+                    866,
+                    171,
+                    1007,
+                    198
+                ],
+                "confidence": 99.28,
+                "page": 1,
+                "label_confidence": 94.08,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.39
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "GOODS TOTAL",
+                "label_box": [
+                    608,
+                    1357,
+                    786,
+                    1381
+                ],
+                "value": "240000.00",
+                "value_box": [
+                    1377,
+                    1354,
+                    1488,
+                    1381
+                ],
+                "confidence": 99.85,
+                "page": 1,
+                "label_confidence": 87.51,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.72
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

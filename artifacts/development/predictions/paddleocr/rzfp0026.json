@@ -1,0 +1,60 @@
+{
+    "document_id": "rzfp0026",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    254,
+                    680,
+                    500,
+                    711
+                ],
+                "value": "004-99-01",
+                "value_box": [
+                    727,
+                    684,
+                    859,
+                    716
+                ],
+                "confidence": 99.41,
+                "page": 1,
+                "label_confidence": 99.99,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.62
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    254,
+                    916,
+                    453,
+                    948
+                ],
+                "value": "13000.00",
+                "value_box": [
+                    727,
+                    918,
+                    870,
+                    950
+                ],
+                "confidence": 99.95,
+                "page": 1,
+                "label_confidence": 95.21,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.74
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

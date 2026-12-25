@@ -1,0 +1,57 @@
+{
+    "document_id": "mjfm0044",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1039,
+                    83,
+                    1224,
+                    128
+                ],
+                "value": "1144 Eighteenth St, N W.. Rear",
+                "value_box": [
+                    1039,
+                    179,
+                    1328,
+                    199
+                ],
+                "confidence": 85.0,
+                "page": 1,
+                "label_confidence": 86.0,
+                "block_num": 1,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1038,
+                    445,
+                    1104,
+                    461
+                ],
+                "value": "# 9011",
+                "value_box": [
+                    1121,
+                    444,
+                    1218,
+                    467
+                ],
+                "confidence": 75.0,
+                "page": 1,
+                "label_confidence": 90.0,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

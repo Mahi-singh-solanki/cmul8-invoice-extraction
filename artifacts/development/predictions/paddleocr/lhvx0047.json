@@ -1,0 +1,60 @@
+{
+    "document_id": "lhvx0047",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    87,
+                    727,
+                    223,
+                    763
+                ],
+                "value": "7/01/91",
+                "value_box": [
+                    130,
+                    772,
+                    263,
+                    803
+                ],
+                "confidence": 91.88,
+                "page": 1,
+                "label_confidence": 99.96,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.29
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    606,
+                    1426,
+                    853,
+                    1455
+                ],
+                "value": "1925.00",
+                "value_box": [
+                    1410,
+                    1423,
+                    1590,
+                    1457
+                ],
+                "confidence": 97.34,
+                "page": 1,
+                "label_confidence": 99.49,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.96
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

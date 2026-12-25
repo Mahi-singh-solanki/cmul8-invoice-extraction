@@ -1,0 +1,35 @@
+{
+    "document_id": "tjxp0031",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1751,
+                    119,
+                    1819,
+                    145
+                ],
+                "value": "BOX 750",
+                "value_box": [
+                    1845,
+                    119,
+                    1986,
+                    145
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 15.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

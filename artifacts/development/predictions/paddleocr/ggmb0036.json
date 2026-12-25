@@ -1,0 +1,84 @@
+{
+    "document_id": "ggmb0036",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    256,
+                    532,
+                    648,
+                    563
+                ],
+                "value": "CLE897",
+                "value_box": [
+                    256,
+                    532,
+                    648,
+                    563
+                ],
+                "confidence": 71.47,
+                "page": 1,
+                "label_confidence": 71.47,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 80.03
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    804,
+                    530,
+                    1036,
+                    563
+                ],
+                "value": "09/15/95",
+                "value_box": [
+                    1088,
+                    535,
+                    1232,
+                    559
+                ],
+                "confidence": 99.84,
+                "page": 1,
+                "label_confidence": 94.42,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.44
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL CHARGES",
+                "label_box": [
+                    879,
+                    1249,
+                    1146,
+                    1283
+                ],
+                "value": "750.00",
+                "value_box": [
+                    1170,
+                    1252,
+                    1320,
+                    1278
+                ],
+                "confidence": 95.17,
+                "page": 1,
+                "label_confidence": 78.81,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.85
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

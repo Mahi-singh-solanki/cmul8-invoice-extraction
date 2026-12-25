@@ -1,0 +1,35 @@
+{
+    "document_id": "pjbl0010",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    319,
+                    503,
+                    383,
+                    523
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    409,
+                    503,
+                    567,
+                    525
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 84.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,147 @@
+{
+    "document_id": "jhlk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    868,
+                    151,
+                    974,
+                    163
+                ],
+                "value": "VC 3847/A-G",
+                "value_box": [
+                    873,
+                    177,
+                    1002,
+                    194
+                ],
+                "confidence": 84.5,
+                "page": 1,
+                "label_confidence": 75.0,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE TAX POINT",
+                "label_box": [
+                    869,
+                    208,
+                    1023,
+                    223
+                ],
+                "value": "20/07/2000",
+                "value_box": [
+                    875,
+                    231,
+                    991,
+                    249
+                ],
+                "confidence": 67.0,
+                "page": 1,
+                "label_confidence": 64.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1199,
+                    841,
+                    1232,
+                    854
+                ],
+                "value": "47456 .000",
+                "value_box": [
+                    1213,
+                    877,
+                    1318,
+                    894
+                ],
+                "confidence": 87.0,
+                "page": 1,
+                "label_confidence": 80.0,
+                "block_num": 62,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1387,
+                    841,
+                    1420,
+                    854
+                ],
+                "value": "Cube (m3)",
+                "value_box": [
+                    1425,
+                    842,
+                    1495,
+                    857
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 46.0,
+                "block_num": 63,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1199,
+                    957,
+                    1232,
+                    969
+                ],
+                "value": "29120,000",
+                "value_box": [
+                    1214,
+                    988,
+                    1318,
+                    1005
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 72,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    573,
+                    1245,
+                    632,
+                    1262
+                ],
+                "value": "COMMODITY CODE: 24022090",
+                "value_box": [
+                    574,
+                    1273,
+                    849,
+                    1291
+                ],
+                "confidence": 74.33,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 96,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

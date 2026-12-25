@@ -1,0 +1,57 @@
+{
+    "document_id": "msnp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    361,
+                    384,
+                    409,
+                    409
+                ],
+                "value": "Box 21688",
+                "value_box": [
+                    444,
+                    383,
+                    594,
+                    409
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 43.0,
+                "block_num": 13,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    331,
+                    1803,
+                    380,
+                    1827
+                ],
+                "value": "Box 25065,",
+                "value_box": [
+                    416,
+                    1802,
+                    565,
+                    1827
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 58.0,
+                "block_num": 112,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

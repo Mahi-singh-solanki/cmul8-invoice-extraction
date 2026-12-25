@@ -1,0 +1,36 @@
+{
+    "document_id": "mlfm0033",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    932,
+                    508,
+                    1225,
+                    555
+                ],
+                "value": "3896",
+                "value_box": [
+                    932,
+                    508,
+                    1225,
+                    555
+                ],
+                "confidence": 93.24,
+                "page": 1,
+                "label_confidence": 93.24,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.27
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

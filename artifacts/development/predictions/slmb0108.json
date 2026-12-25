@@ -1,0 +1,81 @@
+{
+    "document_id": "slmb0108",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1256,
+                    718,
+                    1444,
+                    735
+                ],
+                "value": "92003",
+                "value_box": [
+                    1252,
+                    767,
+                    1315,
+                    788
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    86,
+                    938,
+                    131,
+                    952
+                ],
+                "value": "4/20/90",
+                "value_box": [
+                    132,
+                    1000,
+                    238,
+                    1022
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1128,
+                    767,
+                    1174,
+                    787
+                ],
+                "value": "BOX 92003",
+                "value_box": [
+                    1194,
+                    767,
+                    1315,
+                    788
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 41.0,
+                "block_num": 13,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

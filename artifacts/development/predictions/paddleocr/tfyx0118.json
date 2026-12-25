@@ -1,0 +1,36 @@
+{
+    "document_id": "tfyx0118",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL BILLING",
+                "label_box": [
+                    890,
+                    1520,
+                    1173,
+                    1553
+                ],
+                "value": "15769.00",
+                "value_box": [
+                    1273,
+                    1523,
+                    1442,
+                    1562
+                ],
+                "confidence": 98.01,
+                "page": 1,
+                "label_confidence": 98.87,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.67
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

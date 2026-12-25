@@ -1,0 +1,60 @@
+{
+    "document_id": "ylfh0144",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    720,
+                    289,
+                    1152,
+                    324
+                ],
+                "value": "NOVEMBER 29 1983",
+                "value_box": [
+                    720,
+                    289,
+                    1152,
+                    324
+                ],
+                "confidence": 98.05,
+                "page": 1,
+                "label_confidence": 98.05,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.63
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    928,
+                    1732,
+                    1259,
+                    1765
+                ],
+                "value": "6000.00",
+                "value_box": [
+                    1285,
+                    1737,
+                    1420,
+                    1761
+                ],
+                "confidence": 94.33,
+                "page": 1,
+                "label_confidence": 98.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.54
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

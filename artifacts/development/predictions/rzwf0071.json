@@ -1,0 +1,58 @@
+{
+    "document_id": "rzwf0071",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    339,
+                    274,
+                    379,
+                    291
+                ],
+                "value": "BOX 8188 CHURCH STREET STATION",
+                "value_box": [
+                    389,
+                    274,
+                    786,
+                    291
+                ],
+                "confidence": 94.4,
+                "page": 1,
+                "label_confidence": 80.0,
+                "block_num": 2,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1007,
+                    624,
+                    1095,
+                    638
+                ],
+                "value": "8-22-65",
+                "value_box": [
+                    1171,
+                    638,
+                    1283,
+                    653
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "document_id": "skhf0034",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    211,
+                    365,
+                    261,
+                    390
+                ],
+                "value": "BOX 20064 @ LANSING,",
+                "value_box": [
+                    289,
+                    350,
+                    642,
+                    397
+                ],
+                "confidence": 87.5,
+                "page": 1,
+                "label_confidence": 43.0,
+                "block_num": 3,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

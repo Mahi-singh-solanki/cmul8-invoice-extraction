@@ -1,0 +1,58 @@
+{
+    "document_id": "ylfh0144",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    739,
+                    504,
+                    840,
+                    524
+                ],
+                "value": "#807385",
+                "value_box": [
+                    856,
+                    506,
+                    957,
+                    527
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1315,
+                    775,
+                    1387,
+                    792
+                ],
+                "value": "$6,000.00",
+                "value_box": [
+                    1286,
+                    832,
+                    1416,
+                    855
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 29,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "document_id": "rypm0019",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    112,
+                    1974,
+                    149,
+                    1992
+                ],
+                "value": "Box 40666",
+                "value_box": [
+                    168,
+                    1975,
+                    346,
+                    1992
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 52,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    641,
+                    1617,
+                    776,
+                    1636
+                ],
+                "value": "6,755.11",
+                "value_box": [
+                    789,
+                    1617,
+                    878,
+                    1639
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 49,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

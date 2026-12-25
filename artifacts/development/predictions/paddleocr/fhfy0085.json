@@ -1,0 +1,131 @@
+{
+    "document_id": "fhfy0085",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    814,
+                    594,
+                    1064,
+                    624
+                ],
+                "value": "9900001-IN",
+                "value_box": [
+                    1112,
+                    586,
+                    1286,
+                    627
+                ],
+                "confidence": 99.82,
+                "page": 1,
+                "label_confidence": 99.89,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.55
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    814,
+                    629,
+                    1018,
+                    662
+                ],
+                "value": "01/08/99",
+                "value_box": [
+                    1110,
+                    619,
+                    1251,
+                    658
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 99.96,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 94.88
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO",
+                "label_box": [
+                    225,
+                    879,
+                    460,
+                    924
+                ],
+                "value": "411",
+                "value_box": [
+                    228,
+                    1022,
+                    283,
+                    1057
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 99.67,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.13
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO",
+                "label_box": [
+                    814,
+                    704,
+                    1032,
+                    737
+                ],
+                "value": "11-PMNY",
+                "value_box": [
+                    1110,
+                    713,
+                    1235,
+                    751
+                ],
+                "confidence": 99.62,
+                "page": 1,
+                "label_confidence": 99.71,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.66
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE TOTAL",
+                "label_box": [
+                    805,
+                    1857,
+                    1023,
+                    1887
+                ],
+                "value": "75000.00",
+                "value_box": [
+                    1087,
+                    1843,
+                    1241,
+                    1876
+                ],
+                "confidence": 99.94,
+                "page": 1,
+                "label_confidence": 99.36,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.78
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

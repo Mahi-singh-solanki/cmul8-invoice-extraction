@@ -1,0 +1,58 @@
+{
+    "document_id": "mmvy0082",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    179,
+                    511,
+                    221,
+                    531
+                ],
+                "value": "Box 353",
+                "value_box": [
+                    239,
+                    510,
+                    332,
+                    531
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 72.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    281,
+                    995,
+                    453,
+                    1017
+                ],
+                "value": "PLEASE REMIT $61,000.00",
+                "value_box": [
+                    452,
+                    1084,
+                    845,
+                    1111
+                ],
+                "confidence": 75.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 32,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

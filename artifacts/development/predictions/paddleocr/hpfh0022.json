@@ -1,0 +1,36 @@
+{
+    "document_id": "hpfh0022",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    685,
+                    1461,
+                    859,
+                    1492
+                ],
+                "value": "8000.00",
+                "value_box": [
+                    1330,
+                    1456,
+                    1474,
+                    1494
+                ],
+                "confidence": 99.04,
+                "page": 1,
+                "label_confidence": 96.16,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 85.97
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

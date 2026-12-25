@@ -1,0 +1,147 @@
+{
+    "document_id": "gspv0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1166,
+                    585,
+                    1216,
+                    599
+                ],
+                "value": "1/29/92",
+                "value_box": [
+                    1136,
+                    623,
+                    1245,
+                    639
+                ],
+                "confidence": 26.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 35,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    392,
+                    137,
+                    434,
+                    153
+                ],
+                "value": "BOX 4674 GRAND CENTRAL STATION",
+                "value_box": [
+                    444,
+                    136,
+                    834,
+                    153
+                ],
+                "confidence": 93.8,
+                "page": 1,
+                "label_confidence": 87.0,
+                "block_num": 3,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    394,
+                    137,
+                    436,
+                    153
+                ],
+                "value": "BOX 4674 GRAND CENTRAL STATION",
+                "value_box": [
+                    445,
+                    136,
+                    836,
+                    153
+                ],
+                "confidence": 95.4,
+                "page": 2,
+                "label_confidence": 86.0,
+                "block_num": 3,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    401,
+                    142,
+                    443,
+                    157
+                ],
+                "value": "BOX 4674 GRAND CENTRAL STATION",
+                "value_box": [
+                    452,
+                    141,
+                    843,
+                    157
+                ],
+                "confidence": 93.8,
+                "page": 3,
+                "label_confidence": 91.0,
+                "block_num": 3,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1154,
+                    457,
+                    1231,
+                    469
+                ],
+                "value": "SUNDAY SELECT 6",
+                "value_box": [
+                    1168,
+                    494,
+                    1406,
+                    510
+                ],
+                "confidence": 76.67,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 24,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1155,
+                    456,
+                    1233,
+                    468
+                ],
+                "value": "SUNDAY SELECT 6",
+                "value_box": [
+                    1170,
+                    492,
+                    1408,
+                    510
+                ],
+                "confidence": 85.0,
+                "page": 2,
+                "label_confidence": 92.0,
+                "block_num": 23,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

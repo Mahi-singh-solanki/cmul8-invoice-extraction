@@ -1,0 +1,58 @@
+{
+    "document_id": "zfvb0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    394,
+                    145,
+                    429,
+                    160
+                ],
+                "value": "BOX 4674 GRAND CENTRAL STATION",
+                "value_box": [
+                    446,
+                    144,
+                    838,
+                    161
+                ],
+                "confidence": 95.4,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 3,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1157,
+                    466,
+                    1235,
+                    478
+                ],
+                "value": "SELECT 6 F 4/C",
+                "value_box": [
+                    1185,
+                    523,
+                    1397,
+                    543
+                ],
+                "confidence": 88.5,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

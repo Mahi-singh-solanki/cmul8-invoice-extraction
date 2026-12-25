@@ -1,0 +1,29 @@
+{
+  "ocr_engine": "paddle",
+  "dpi": 200,
+  "documents_processed": 3,
+  "documents_failed": 0,
+  "results": [
+    {
+      "document_id": "kllh0042",
+      "status": "success",
+      "pages": 1,
+      "regions": 103,
+      "output_file": "artifacts\\development\\ocr\\paddleocr_test\\kllh0042.json"
+    },
+    {
+      "document_id": "pnnp0115",
+      "status": "success",
+      "pages": 2,
+      "regions": 64,
+      "output_file": "artifacts\\development\\ocr\\paddleocr_test\\pnnp0115.json"
+    },
+    {
+      "document_id": "tgmf0040",
+      "status": "success",
+      "pages": 1,
+      "regions": 47,
+      "output_file": "artifacts\\development\\ocr\\paddleocr_test\\tgmf0040.json"
+    }
+  ]
+}

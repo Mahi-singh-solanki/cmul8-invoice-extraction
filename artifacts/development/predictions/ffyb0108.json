@@ -1,0 +1,125 @@
+{
+    "document_id": "ffyb0108",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1333,
+                    331,
+                    1424,
+                    344
+                ],
+                "value": "(9052648",
+                "value_box": [
+                    1331,
+                    354,
+                    1459,
+                    375
+                ],
+                "confidence": 10.0,
+                "page": 1,
+                "label_confidence": 82.0,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1156,
+                    332,
+                    1261,
+                    345
+                ],
+                "value": "06/01/89 (9052648",
+                "value_box": [
+                    1161,
+                    354,
+                    1459,
+                    375
+                ],
+                "confidence": 42.5,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    484,
+                    192,
+                    542,
+                    209
+                ],
+                "value": "BOX 7545 ¢ MADISON, WISCONSIN",
+                "value_box": [
+                    550,
+                    191,
+                    912,
+                    211
+                ],
+                "confidence": 84.4,
+                "page": 1,
+                "label_confidence": 64.5,
+                "block_num": 4,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    462,
+                    480,
+                    530,
+                    501
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    556,
+                    479,
+                    722,
+                    500
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 67.0,
+                "block_num": 18,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1147,
+                    550,
+                    1174,
+                    565
+                ],
+                "value": "Chicago, IL 60673",
+                "value_box": [
+                    1146,
+                    572,
+                    1300,
+                    590
+                ],
+                "confidence": 86.0,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

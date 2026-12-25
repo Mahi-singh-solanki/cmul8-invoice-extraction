@@ -1,0 +1,58 @@
+{
+    "document_id": "nlbw0181",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    19,
+                    608,
+                    160,
+                    626
+                ],
+                "value": "9908195",
+                "value_box": [
+                    69,
+                    643,
+                    153,
+                    663
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1142,
+                    379,
+                    1176,
+                    397
+                ],
+                "value": "Box 4oors5-W* Pittsburgh, PA 15268-0155",
+                "value_box": [
+                    1183,
+                    374,
+                    1571,
+                    406
+                ],
+                "confidence": 65.6,
+                "page": 1,
+                "label_confidence": 73.0,
+                "block_num": 9,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "document_id": "gxgm0045",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1518,
+                    452,
+                    2037,
+                    534
+                ],
+                "value": "06/21/91",
+                "value_box": [
+                    1518,
+                    452,
+                    2037,
+                    534
+                ],
+                "confidence": 97.31,
+                "page": 1,
+                "label_confidence": 97.31,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.12
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMT DUE",
+                "label_box": [
+                    1577,
+                    1468,
+                    1786,
+                    1515
+                ],
+                "value": "12775.00",
+                "value_box": [
+                    2093,
+                    1461,
+                    2330,
+                    1519
+                ],
+                "confidence": 98.88,
+                "page": 1,
+                "label_confidence": 96.76,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.71
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "document_id": "ntjl0033",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    939,
+                    510,
+                    1086,
+                    541
+                ],
+                "value": "3851",
+                "value_box": [
+                    1114,
+                    510,
+                    1239,
+                    553
+                ],
+                "confidence": 99.28,
+                "page": 1,
+                "label_confidence": 99.97,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.97
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

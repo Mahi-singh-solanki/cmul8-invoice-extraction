@@ -1,0 +1,35 @@
+{
+    "document_id": "zhvg0007",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    983,
+                    584,
+                    1031,
+                    605
+                ],
+                "value": "Box 14636",
+                "value_box": [
+                    1042,
+                    583,
+                    1180,
+                    606
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

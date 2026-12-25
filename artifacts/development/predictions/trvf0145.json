@@ -1,0 +1,58 @@
+{
+    "document_id": "trvf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1021,
+                    385,
+                    1205,
+                    407
+                ],
+                "value": "19578",
+                "value_box": [
+                    1223,
+                    382,
+                    1325,
+                    406
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 91.0,
+                "block_num": 9,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    994,
+                    419,
+                    1205,
+                    441
+                ],
+                "value": "10/21/92",
+                "value_box": [
+                    1223,
+                    416,
+                    1384,
+                    440
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

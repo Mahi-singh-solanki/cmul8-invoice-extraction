@@ -1,0 +1,58 @@
+{
+    "document_id": "hqvf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1077,
+                    437,
+                    1241,
+                    458
+                ],
+                "value": "INVOICE DATE: 3/17/92",
+                "value_box": [
+                    1049,
+                    469,
+                    1417,
+                    493
+                ],
+                "confidence": 95.33,
+                "page": 1,
+                "label_confidence": 86.5,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1049,
+                    472,
+                    1250,
+                    493
+                ],
+                "value": "3/17/92",
+                "value_box": [
+                    1275,
+                    469,
+                    1417,
+                    493
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

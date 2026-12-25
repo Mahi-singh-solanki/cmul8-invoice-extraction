@@ -1,0 +1,103 @@
+{
+    "document_id": "ppfj0064",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1120,
+                    198,
+                    1253,
+                    224
+                ],
+                "value": "B229572",
+                "value_box": [
+                    1094,
+                    266,
+                    1194,
+                    286
+                ],
+                "confidence": 89.0,
+                "page": 1,
+                "label_confidence": 93.5,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    217,
+                    1886,
+                    366,
+                    1911
+                ],
+                "value": "B229572",
+                "value_box": [
+                    235,
+                    1940,
+                    359,
+                    1963
+                ],
+                "confidence": 91.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 85,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1386,
+                    200,
+                    1533,
+                    226
+                ],
+                "value": "04/19/99",
+                "value_box": [
+                    1334,
+                    270,
+                    1431,
+                    290
+                ],
+                "confidence": 60.0,
+                "page": 1,
+                "label_confidence": 84.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE REMIT THIS AMOUNT",
+                "label_box": [
+                    1260,
+                    1870,
+                    1594,
+                    1917
+                ],
+                "value": "185.11",
+                "value_box": [
+                    1369,
+                    1935,
+                    1459,
+                    1959
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 88,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "document_id": "tngn0205",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1066,
+                    911,
+                    1141,
+                    930
+                ],
+                "value": "142. 00",
+                "value_box": [
+                    1052,
+                    938,
+                    1144,
+                    957
+                ],
+                "confidence": 88.0,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 36,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

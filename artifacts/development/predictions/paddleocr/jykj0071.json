@@ -1,0 +1,36 @@
+{
+    "document_id": "jykj0071",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1398,
+                    377,
+                    1533,
+                    409
+                ],
+                "value": "22",
+                "value_box": [
+                    1446,
+                    433,
+                    1483,
+                    463
+                ],
+                "confidence": 98.07,
+                "page": 1,
+                "label_confidence": 88.23,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.72
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

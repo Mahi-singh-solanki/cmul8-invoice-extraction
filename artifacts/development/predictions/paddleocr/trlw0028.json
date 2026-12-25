@@ -1,0 +1,60 @@
+{
+    "document_id": "trlw0028",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INV DATE",
+                "label_box": [
+                    1196,
+                    519,
+                    1375,
+                    555
+                ],
+                "value": "09/06/93",
+                "value_box": [
+                    1381,
+                    524,
+                    1536,
+                    548
+                ],
+                "confidence": 98.1,
+                "page": 1,
+                "label_confidence": 97.67,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.25
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1033,
+                    1525,
+                    1251,
+                    1553
+                ],
+                "value": "200.00",
+                "value_box": [
+                    1390,
+                    1522,
+                    1538,
+                    1547
+                ],
+                "confidence": 99.24,
+                "page": 1,
+                "label_confidence": 97.47,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.32
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

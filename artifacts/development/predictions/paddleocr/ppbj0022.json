@@ -1,0 +1,36 @@
+{
+    "document_id": "ppbj0022",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1209,
+                    274,
+                    1355,
+                    313
+                ],
+                "value": "$90.00",
+                "value_box": [
+                    1364,
+                    317,
+                    1483,
+                    354
+                ],
+                "confidence": 99.95,
+                "page": 1,
+                "label_confidence": 85.19,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 79.87
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

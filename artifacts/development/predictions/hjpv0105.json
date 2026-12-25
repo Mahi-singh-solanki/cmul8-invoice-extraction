@@ -1,0 +1,35 @@
+{
+    "document_id": "hjpv0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    173,
+                    487,
+                    210,
+                    510
+                ],
+                "value": "BOX 2839 GCS",
+                "value_box": [
+                    233,
+                    487,
+                    473,
+                    512
+                ],
+                "confidence": 95.33,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

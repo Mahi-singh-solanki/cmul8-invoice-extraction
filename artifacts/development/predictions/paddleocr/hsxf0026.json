@@ -1,0 +1,36 @@
+{
+    "document_id": "hsxf0026",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "YOUR ORDER NUMBER",
+                "label_box": [
+                    96,
+                    835,
+                    377,
+                    869
+                ],
+                "value": "4C",
+                "value_box": [
+                    220,
+                    901,
+                    261,
+                    930
+                ],
+                "confidence": 99.49,
+                "page": 1,
+                "label_confidence": 96.72,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.91
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

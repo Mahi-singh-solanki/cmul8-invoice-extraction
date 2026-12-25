@@ -1,0 +1,35 @@
+{
+    "document_id": "kllh0042",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1159,
+                    257,
+                    1210,
+                    276
+                ],
+                "value": "BOK 662,SEATTLE,",
+                "value_box": [
+                    1214,
+                    229,
+                    1435,
+                    286
+                ],
+                "confidence": 45.0,
+                "page": 1,
+                "label_confidence": 55.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

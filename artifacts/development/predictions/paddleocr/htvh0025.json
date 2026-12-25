@@ -1,0 +1,60 @@
+{
+    "document_id": "htvh0025",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DATE DUE",
+                "label_box": [
+                    137,
+                    574,
+                    438,
+                    603
+                ],
+                "value": "12/16/98",
+                "value_box": [
+                    137,
+                    574,
+                    438,
+                    603
+                ],
+                "confidence": 85.25,
+                "page": 1,
+                "label_confidence": 85.25,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.67
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE AMOUNT",
+                "label_box": [
+                    137,
+                    447,
+                    524,
+                    477
+                ],
+                "value": "5 00O 00",
+                "value_box": [
+                    137,
+                    447,
+                    524,
+                    477
+                ],
+                "confidence": 93.39,
+                "page": 1,
+                "label_confidence": 93.39,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.37
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

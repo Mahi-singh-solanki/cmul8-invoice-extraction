@@ -1,0 +1,58 @@
+{
+    "document_id": "yjhd0006",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1191,
+                    328,
+                    1303,
+                    346
+                ],
+                "value": "51782",
+                "value_box": [
+                    1331,
+                    328,
+                    1401,
+                    347
+                ],
+                "confidence": 48.0,
+                "page": 1,
+                "label_confidence": 85.0,
+                "block_num": 13,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1228,
+                    399,
+                    1289,
+                    416
+                ],
+                "value": "2/10/2003",
+                "value_box": [
+                    1330,
+                    398,
+                    1445,
+                    418
+                ],
+                "confidence": 58.0,
+                "page": 1,
+                "label_confidence": 75.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

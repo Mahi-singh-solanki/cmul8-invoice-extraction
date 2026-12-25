@@ -1,0 +1,125 @@
+{
+    "document_id": "fqxk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    875,
+                    147,
+                    984,
+                    159
+                ],
+                "value": "ATT/0170",
+                "value_box": [
+                    880,
+                    174,
+                    976,
+                    192
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 63.0,
+                "block_num": 9,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE TAX POINT",
+                "label_box": [
+                    875,
+                    205,
+                    1033,
+                    221
+                ],
+                "value": "10/04/2000",
+                "value_box": [
+                    882,
+                    228,
+                    1001,
+                    247
+                ],
+                "confidence": 82.0,
+                "page": 1,
+                "label_confidence": 73.25,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1402,
+                    853,
+                    1435,
+                    865
+                ],
+                "value": "Cube (m3)",
+                "value_box": [
+                    1440,
+                    853,
+                    1511,
+                    868
+                ],
+                "confidence": 89.5,
+                "page": 1,
+                "label_confidence": 45.0,
+                "block_num": 66,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1212,
+                    970,
+                    1246,
+                    983
+                ],
+                "value": "7280.000",
+                "value_box": [
+                    1239,
+                    1002,
+                    1331,
+                    1019
+                ],
+                "confidence": 49.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 76,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    571,
+                    1265,
+                    631,
+                    1282
+                ],
+                "value": "COMMODITY CODE: 24022090",
+                "value_box": [
+                    572,
+                    1294,
+                    853,
+                    1312
+                ],
+                "confidence": 95.67,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 100,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

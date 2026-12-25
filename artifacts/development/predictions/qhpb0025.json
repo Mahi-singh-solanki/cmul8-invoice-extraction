@@ -1,0 +1,80 @@
+{
+    "document_id": "qhpb0025",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    981,
+                    71,
+                    1153,
+                    107
+                ],
+                "value": "19750",
+                "value_box": [
+                    1225,
+                    180,
+                    1309,
+                    201
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 2,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1381,
+                    472,
+                    1505,
+                    488
+                ],
+                "value": "07/28/97",
+                "value_box": [
+                    1372,
+                    526,
+                    1515,
+                    552
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 30,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    819,
+                    472,
+                    866,
+                    487
+                ],
+                "value": "07/28/97 PAYMT SCHEDULE",
+                "value_box": [
+                    830,
+                    524,
+                    1255,
+                    550
+                ],
+                "confidence": 93.67,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,560 @@
+{
+    "summary": {
+        "documents_evaluated": 10,
+        "total_fields": 36,
+        "matched_fields": 36,
+        "unmatched_fields": 0,
+        "exact_matches": 23,
+        "exact_match_rate": 0.6388888888888888,
+        "mean_text_similarity": 0.9317444444444445,
+        "mean_iou": 0.4368694444444444
+    },
+    "documents": [
+        {
+            "document_id": "ffcy0002",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 2,
+                "exact_match_rate": 0.5,
+                "mean_iou": 0.297325,
+                "mean_text_similarity": 0.9
+            },
+            "results": [
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "17795",
+                    "ocr_text": "17795",
+                    "confidence": 95.0,
+                    "iou": 0.3539,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8062,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "12/16/88",
+                    "ocr_text": "DATE “ier 16/88",
+                    "confidence": 47.33,
+                    "iou": 0.2286,
+                    "text_similarity": 0.8,
+                    "exact_match": false,
+                    "match_score": 0.6286,
+                    "status": "matched"
+                },
+                {
+                    "field": "Purchase_order",
+                    "ground_truth": "M10874-M-193",
+                    "ocr_text": "—~----YOUR-ORDER NUMBER _ML0874-H-193",
+                    "confidence": 18.67,
+                    "iou": 0.2775,
+                    "text_similarity": 0.8,
+                    "exact_match": false,
+                    "match_score": 0.6432,
+                    "status": "matched"
+                },
+                {
+                    "field": "amount_due",
+                    "ground_truth": "$15,726.56",
+                    "ocr_text": "$15,726.56",
+                    "confidence": 82.0,
+                    "iou": 0.3293,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.7988,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "lkxd0060",
+            "page": 1,
+            "summary": {
+                "total_fields": 3,
+                "matched_fields": 3,
+                "unmatched_fields": 0,
+                "exact_matches": 2,
+                "exact_match_rate": 0.6666666666666666,
+                "mean_iou": 0.5074333333333333,
+                "mean_text_similarity": 1.0
+            },
+            "results": [
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "4/10/2000",
+                    "ocr_text": "L 4/10/2000",
+                    "confidence": 89.5,
+                    "iou": 0.604,
+                    "text_similarity": 1.0,
+                    "exact_match": false,
+                    "match_score": 0.8812,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "2750",
+                    "ocr_text": "2750",
+                    "confidence": 95.0,
+                    "iou": 0.3024,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.7907,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "$2,000.00",
+                    "ocr_text": "$2,000.00",
+                    "confidence": 84.0,
+                    "iou": 0.6159,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8848,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "kllh0042",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 1,
+                "exact_match_rate": 0.25,
+                "mean_iou": 0.0,
+                "mean_text_similarity": 0.68215
+            },
+            "results": [
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "1/11/91",
+                    "ocr_text": "2/03/91",
+                    "confidence": 74.0,
+                    "iou": 0.0,
+                    "text_similarity": 0.5,
+                    "exact_match": false,
+                    "match_score": 0.35,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "F1651355",
+                    "ocr_text": "373081435",
+                    "confidence": 95.0,
+                    "iou": 0.0,
+                    "text_similarity": 0.4286,
+                    "exact_match": false,
+                    "match_score": 0.3,
+                    "status": "matched"
+                },
+                {
+                    "field": "due_date",
+                    "ground_truth": "1/26/91",
+                    "ocr_text": "1712791",
+                    "confidence": 22.0,
+                    "iou": 0.0,
+                    "text_similarity": 0.8,
+                    "exact_match": false,
+                    "match_score": 0.56,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "$8.88",
+                    "ocr_text": "$8.88",
+                    "confidence": 77.0,
+                    "iou": 0.0,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.7,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "smmk0117",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 4,
+                "exact_match_rate": 1.0,
+                "mean_iou": 0.508325,
+                "mean_text_similarity": 1.0
+            },
+            "results": [
+                {
+                    "field": "Purchase_order",
+                    "ground_truth": "P072138",
+                    "ocr_text": "P072138",
+                    "confidence": 70.0,
+                    "iou": 0.7339,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9202,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "03-14-91",
+                    "ocr_text": "03-14-91",
+                    "confidence": 95.0,
+                    "iou": 0.6103,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8831,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "330589",
+                    "ocr_text": "330589",
+                    "confidence": 96.0,
+                    "iou": 0.6891,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9067,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "$949.50",
+                    "ocr_text": "$949.50",
+                    "confidence": 94.0,
+                    "iou": 0.0,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.7,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "jjly0035",
+            "page": 1,
+            "summary": {
+                "total_fields": 3,
+                "matched_fields": 3,
+                "unmatched_fields": 0,
+                "exact_matches": 2,
+                "exact_match_rate": 0.6666666666666666,
+                "mean_iou": 0.5135333333333333,
+                "mean_text_similarity": 1.0
+            },
+            "results": [
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "PM-2153",
+                    "ocr_text": "INVOICE #: PM~2153",
+                    "confidence": 79.33,
+                    "iou": 0.3603,
+                    "text_similarity": 1.0,
+                    "exact_match": false,
+                    "match_score": 0.8081,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "4/1/91",
+                    "ocr_text": "4/1/91",
+                    "confidence": 95.0,
+                    "iou": 0.6603,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8981,
+                    "status": "matched"
+                },
+                {
+                    "field": "amount_due",
+                    "ground_truth": "$17,000.00",
+                    "ocr_text": "$17,000.00",
+                    "confidence": 95.0,
+                    "iou": 0.52,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.856,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "pnnp0115",
+            "page": 1,
+            "summary": {
+                "total_fields": 3,
+                "matched_fields": 3,
+                "unmatched_fields": 0,
+                "exact_matches": 3,
+                "exact_match_rate": 1.0,
+                "mean_iou": 0.5102666666666666,
+                "mean_text_similarity": 1.0
+            },
+            "results": [
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "07/01/85",
+                    "ocr_text": "07/01/85",
+                    "confidence": 96.0,
+                    "iou": 0.817,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9451,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "1123",
+                    "ocr_text": "1123",
+                    "confidence": 96.0,
+                    "iou": 0.7138,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9141,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "$2244.90",
+                    "ocr_text": "2244.90",
+                    "confidence": 87.0,
+                    "iou": 0.0,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.7,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "fzng0129",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 3,
+                "exact_match_rate": 0.75,
+                "mean_iou": 0.54925,
+                "mean_text_similarity": 1.0
+            },
+            "results": [
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "September 24, 1982",
+                    "ocr_text": "September 24, 1982",
+                    "confidence": 95.67,
+                    "iou": 0.7007,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9102,
+                    "status": "matched"
+                },
+                {
+                    "field": "Purchase_order",
+                    "ground_truth": "#166C",
+                    "ocr_text": ". 0. #166C",
+                    "confidence": 84.0,
+                    "iou": 0.4706,
+                    "text_similarity": 1.0,
+                    "exact_match": false,
+                    "match_score": 0.8412,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "1414-9",
+                    "ocr_text": "1414-9",
+                    "confidence": 96.0,
+                    "iou": 0.6035,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.881,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "$1,610.00",
+                    "ocr_text": "$1,610.00",
+                    "confidence": 94.0,
+                    "iou": 0.4222,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8266,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "tgmf0040",
+            "page": 1,
+            "summary": {
+                "total_fields": 3,
+                "matched_fields": 3,
+                "unmatched_fields": 0,
+                "exact_matches": 1,
+                "exact_match_rate": 0.3333333333333333,
+                "mean_iou": 0.2866666666666667,
+                "mean_text_similarity": 0.8666666666666667
+            },
+            "results": [
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "019114",
+                    "ocr_text": "INVOICE No-o1g144",
+                    "confidence": 54.0,
+                    "iou": 0.1219,
+                    "text_similarity": 0.6,
+                    "exact_match": false,
+                    "match_score": 0.4566,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "01/31/82",
+                    "ocr_text": "INVOICE DATE: 01/31/82",
+                    "confidence": 94.33,
+                    "iou": 0.1269,
+                    "text_similarity": 1.0,
+                    "exact_match": false,
+                    "match_score": 0.7381,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "70.00",
+                    "ocr_text": "70. 00",
+                    "confidence": 83.0,
+                    "iou": 0.6112,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8834,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "hjfp0094",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 2,
+                "exact_match_rate": 0.5,
+                "mean_iou": 0.40879999999999994,
+                "mean_text_similarity": 0.939275
+            },
+            "results": [
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "PR01-005651",
+                    "ocr_text": "INVOICE PRO1-005651",
+                    "confidence": 90.5,
+                    "iou": 0.3243,
+                    "text_similarity": 0.9,
+                    "exact_match": false,
+                    "match_score": 0.7273,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "JAN04/00",
+                    "ocr_text": "INVOICE DATE JANo4/00",
+                    "confidence": 81.67,
+                    "iou": 0.3339,
+                    "text_similarity": 0.8571,
+                    "exact_match": false,
+                    "match_score": 0.7002,
+                    "status": "matched"
+                },
+                {
+                    "field": "due_date",
+                    "ground_truth": "JAN24/00",
+                    "ocr_text": "JAN24/00",
+                    "confidence": 89.0,
+                    "iou": 0.563,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8689,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "31,000.00",
+                    "ocr_text": "31,000.00",
+                    "confidence": 93.0,
+                    "iou": 0.414,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.8242,
+                    "status": "matched"
+                }
+            ]
+        },
+        {
+            "document_id": "rpbd0105",
+            "page": 1,
+            "summary": {
+                "total_fields": 4,
+                "matched_fields": 4,
+                "unmatched_fields": 0,
+                "exact_matches": 3,
+                "exact_match_rate": 0.75,
+                "mean_iou": 0.8047,
+                "mean_text_similarity": 0.964275
+            },
+            "results": [
+                {
+                    "field": "Invoice_number",
+                    "ground_truth": "00784",
+                    "ocr_text": "00784",
+                    "confidence": 49.0,
+                    "iou": 0.7561,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9268,
+                    "status": "matched"
+                },
+                {
+                    "field": "Invoice_date",
+                    "ground_truth": "12-03-91",
+                    "ocr_text": "12-03~91",
+                    "confidence": 19.0,
+                    "iou": 0.8919,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9676,
+                    "status": "matched"
+                },
+                {
+                    "field": "due_date",
+                    "ground_truth": "12-15-91",
+                    "ocr_text": "12-15-91",
+                    "confidence": 88.0,
+                    "iou": 0.8478,
+                    "text_similarity": 1.0,
+                    "exact_match": true,
+                    "match_score": 0.9543,
+                    "status": "matched"
+                },
+                {
+                    "field": "total_amount",
+                    "ground_truth": "23,078.35",
+                    "ocr_text": "23,978.35",
+                    "confidence": 69.0,
+                    "iou": 0.723,
+                    "text_similarity": 0.8571,
+                    "exact_match": false,
+                    "match_score": 0.8169,
+                    "status": "matched"
+                }
+            ]
+        }
+    ]
+}

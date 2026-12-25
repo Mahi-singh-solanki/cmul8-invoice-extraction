@@ -1,0 +1,35 @@
+{
+    "document_id": "hpnj0035",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    221,
+                    702,
+                    307,
+                    723
+                ],
+                "value": "2/2/84",
+                "value_box": [
+                    333,
+                    699,
+                    442,
+                    727
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 20,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

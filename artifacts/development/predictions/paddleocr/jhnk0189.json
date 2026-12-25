@@ -1,0 +1,36 @@
+{
+    "document_id": "jhnk0189",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "GOODS TOTAL",
+                "label_box": [
+                    597,
+                    1317,
+                    770,
+                    1342
+                ],
+                "value": "80000.00",
+                "value_box": [
+                    1338,
+                    1315,
+                    1434,
+                    1339
+                ],
+                "confidence": 99.83,
+                "page": 1,
+                "label_confidence": 92.58,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 81.72
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

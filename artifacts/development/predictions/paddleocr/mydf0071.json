@@ -1,0 +1,36 @@
+{
+    "document_id": "mydf0071",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PAY THIS AMOUNT",
+                "label_box": [
+                    1268,
+                    1522,
+                    1570,
+                    1566
+                ],
+                "value": "42206.75",
+                "value_box": [
+                    1733,
+                    1537,
+                    1906,
+                    1570
+                ],
+                "confidence": 99.36,
+                "page": 1,
+                "label_confidence": 99.99,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 92.63
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

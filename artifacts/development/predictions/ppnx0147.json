@@ -1,0 +1,35 @@
+{
+    "document_id": "ppnx0147",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1324,
+                    849,
+                    1407,
+                    870
+                ],
+                "value": "53.50",
+                "value_box": [
+                    1381,
+                    938,
+                    1458,
+                    959
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 31,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "document_id": "jpkf0130",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1088,
+                    486,
+                    1282,
+                    505
+                ],
+                "value": "07-53-0031",
+                "value_box": [
+                    1106,
+                    524,
+                    1274,
+                    548
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 91.5,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1296,
+                    486,
+                    1452,
+                    504
+                ],
+                "value": "07-31-82 08-15-82 O1",
+                "value_box": [
+                    1311,
+                    517,
+                    1664,
+                    554
+                ],
+                "confidence": 60.67,
+                "page": 1,
+                "label_confidence": 35.5,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    1472,
+                    485,
+                    1587,
+                    503
+                ],
+                "value": "08-15-82 O1",
+                "value_box": [
+                    1464,
+                    517,
+                    1664,
+                    554
+                ],
+                "confidence": 53.5,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    129,
+                    175,
+                    172,
+                    192
+                ],
+                "value": "BOX 91451",
+                "value_box": [
+                    183,
+                    175,
+                    297,
+                    191
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 90.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

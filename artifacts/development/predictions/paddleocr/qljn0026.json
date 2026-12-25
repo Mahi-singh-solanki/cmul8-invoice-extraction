@@ -1,0 +1,36 @@
+{
+    "document_id": "qljn0026",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1606,
+                    462,
+                    1900,
+                    513
+                ],
+                "value": "J244809J",
+                "value_box": [
+                    1963,
+                    458,
+                    2134,
+                    513
+                ],
+                "confidence": 98.98,
+                "page": 1,
+                "label_confidence": 99.89,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.86
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

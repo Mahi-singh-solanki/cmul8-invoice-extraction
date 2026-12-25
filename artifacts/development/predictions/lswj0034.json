@@ -1,0 +1,58 @@
+{
+    "document_id": "lswj0034",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    2192,
+                    921,
+                    2389,
+                    944
+                ],
+                "value": "04744636",
+                "value_box": [
+                    2190,
+                    995,
+                    2416,
+                    1028
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 86.5,
+                "block_num": 25,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    196,
+                    925,
+                    543,
+                    947
+                ],
+                "value": "1614015",
+                "value_box": [
+                    162,
+                    996,
+                    354,
+                    1028
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 95.33,
+                "block_num": 24,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

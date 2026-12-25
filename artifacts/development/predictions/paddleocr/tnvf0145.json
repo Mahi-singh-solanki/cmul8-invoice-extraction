@@ -1,0 +1,84 @@
+{
+    "document_id": "tnvf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    938,
+                    474,
+                    1256,
+                    515
+                ],
+                "value": "19211",
+                "value_box": [
+                    938,
+                    474,
+                    1256,
+                    515
+                ],
+                "confidence": 85.96,
+                "page": 1,
+                "label_confidence": 85.96,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.17
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    914,
+                    510,
+                    1293,
+                    551
+                ],
+                "value": "9/23/92",
+                "value_box": [
+                    914,
+                    510,
+                    1293,
+                    551
+                ],
+                "confidence": 84.74,
+                "page": 1,
+                "label_confidence": 84.74,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.32
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    980,
+                    1981,
+                    1172,
+                    2011
+                ],
+                "value": "1420.02",
+                "value_box": [
+                    1401,
+                    1972,
+                    1545,
+                    2011
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 72.87,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.32
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

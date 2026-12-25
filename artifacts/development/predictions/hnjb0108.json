@@ -1,0 +1,81 @@
+{
+    "document_id": "hnjb0108",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1461,
+                    175,
+                    1549,
+                    199
+                ],
+                "value": "2",
+                "value_box": [
+                    1418,
+                    219,
+                    1484,
+                    283
+                ],
+                "confidence": 72.0,
+                "page": 3,
+                "label_confidence": 95.0,
+                "block_num": 6,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    367,
+                    408,
+                    432,
+                    428
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    460,
+                    407,
+                    626,
+                    429
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 90.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    365,
+                    595,
+                    495,
+                    617
+                ],
+                "value": "K300se",
+                "value_box": [
+                    385,
+                    678,
+                    560,
+                    740
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 33,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

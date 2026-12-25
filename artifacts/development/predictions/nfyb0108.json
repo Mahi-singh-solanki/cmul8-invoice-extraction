@@ -1,0 +1,35 @@
+{
+    "document_id": "nfyb0108",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1144,
+                    565,
+                    1176,
+                    578
+                ],
+                "value": "Box 25!",
+                "value_box": [
+                    1190,
+                    565,
+                    1253,
+                    578
+                ],
+                "confidence": 66.5,
+                "page": 1,
+                "label_confidence": 88.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

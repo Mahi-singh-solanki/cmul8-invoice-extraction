@@ -1,0 +1,35 @@
+{
+    "document_id": "nkfy0004",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1157,
+                    734,
+                    1248,
+                    756
+                ],
+                "value": "#PMr1196",
+                "value_box": [
+                    1257,
+                    733,
+                    1390,
+                    756
+                ],
+                "confidence": 79.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

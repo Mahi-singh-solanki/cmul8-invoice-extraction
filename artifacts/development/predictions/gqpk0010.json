@@ -1,0 +1,58 @@
+{
+    "document_id": "gqpk0010",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    409,
+                    1218,
+                    531,
+                    1237
+                ],
+                "value": "716033, dated 10/16/87.",
+                "value_box": [
+                    554,
+                    1214,
+                    963,
+                    1242
+                ],
+                "confidence": 87.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 31,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NUMBER",
+                "label_box": [
+                    120,
+                    741,
+                    370,
+                    757
+                ],
+                "value": "329H",
+                "value_box": [
+                    136,
+                    767,
+                    204,
+                    789
+                ],
+                "confidence": 89.0,
+                "page": 1,
+                "label_confidence": 95.33,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

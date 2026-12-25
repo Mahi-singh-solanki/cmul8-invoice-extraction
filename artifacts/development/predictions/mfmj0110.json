@@ -1,0 +1,57 @@
+{
+    "document_id": "mfmj0110",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    125,
+                    333,
+                    163,
+                    353
+                ],
+                "value": "BOX 25065",
+                "value_box": [
+                    185,
+                    333,
+                    361,
+                    353
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 13,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    225,
+                    595,
+                    296,
+                    615
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    326,
+                    596,
+                    502,
+                    615
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "document_id": "fpym0047",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1943,
+                    111,
+                    2185,
+                    158
+                ],
+                "value": "11/03/97",
+                "value_box": [
+                    1960,
+                    246,
+                    2151,
+                    283
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 78.0,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.42
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1929,
+                    195,
+                    2216,
+                    246
+                ],
+                "value": "11/03/97",
+                "value_box": [
+                    1960,
+                    246,
+                    2151,
+                    283
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 84.1,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.99
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL CHARGES",
+                "label_box": [
+                    1517,
+                    1751,
+                    1868,
+                    1795
+                ],
+                "value": "316.77",
+                "value_box": [
+                    2137,
+                    1761,
+                    2287,
+                    1808
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 83.54,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 87.61
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    1534,
+                    1627,
+                    1752,
+                    1664
+                ],
+                "value": "17.22",
+                "value_box": [
+                    2161,
+                    1623,
+                    2287,
+                    1670
+                ],
+                "confidence": 99.99,
+                "page": 1,
+                "label_confidence": 81.54,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 88.07
+            }
+        ]
+    }
+}

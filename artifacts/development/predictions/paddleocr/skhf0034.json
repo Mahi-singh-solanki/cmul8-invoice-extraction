@@ -1,0 +1,36 @@
+{
+    "document_id": "skhf0034",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1444,
+                    524,
+                    1685,
+                    579
+                ],
+                "value": "89-135",
+                "value_box": [
+                    1715,
+                    518,
+                    1895,
+                    565
+                ],
+                "confidence": 99.9,
+                "page": 1,
+                "label_confidence": 98.97,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.54
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

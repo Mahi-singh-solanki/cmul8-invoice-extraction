@@ -1,0 +1,35 @@
+{
+    "document_id": "ggmb0036",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    263,
+                    535,
+                    517,
+                    583
+                ],
+                "value": "CLES97",
+                "value_box": [
+                    542,
+                    539,
+                    647,
+                    559
+                ],
+                "confidence": 55.0,
+                "page": 1,
+                "label_confidence": 80.0,
+                "block_num": 36,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "document_id": "hzpn0004",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    968,
+                    739,
+                    1195,
+                    763
+                ],
+                "value": "CBH 96-01",
+                "value_box": [
+                    1219,
+                    740,
+                    1370,
+                    764
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    968,
+                    705,
+                    1148,
+                    729
+                ],
+                "value": "May 9, 1996",
+                "value_box": [
+                    1171,
+                    705,
+                    1343,
+                    737
+                ],
+                "confidence": 95.33,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 18,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

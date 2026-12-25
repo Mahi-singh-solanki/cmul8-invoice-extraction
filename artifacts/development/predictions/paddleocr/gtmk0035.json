@@ -1,0 +1,59 @@
+{
+    "document_id": "gtmk0035",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    644,
+                    752,
+                    781,
+                    787
+                ],
+                "value": "1/11/98",
+                "value_box": [
+                    670,
+                    816,
+                    760,
+                    841
+                ],
+                "confidence": 99.99,
+                "page": 2,
+                "label_confidence": 99.89,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.15
+            },
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    645,
+                    745,
+                    783,
+                    782
+                ],
+                "value": "1/11/98",
+                "value_box": [
+                    668,
+                    807,
+                    762,
+                    839
+                ],
+                "confidence": 95.04,
+                "page": 1,
+                "label_confidence": 99.81,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.78
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

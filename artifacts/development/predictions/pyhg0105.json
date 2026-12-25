@@ -1,0 +1,35 @@
+{
+    "document_id": "pyhg0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    962,
+                    340,
+                    1011,
+                    368
+                ],
+                "value": "BOX 29155",
+                "value_box": [
+                    1020,
+                    340,
+                    1152,
+                    359
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 1,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

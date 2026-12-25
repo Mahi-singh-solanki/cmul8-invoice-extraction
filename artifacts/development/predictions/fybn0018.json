@@ -1,0 +1,478 @@
+{
+    "document_id": "fybn0018",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1227,
+                    311,
+                    1335,
+                    328
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1351,
+                    309,
+                    1490,
+                    327
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1225,
+                    308,
+                    1333,
+                    325
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1349,
+                    306,
+                    1489,
+                    323
+                ],
+                "confidence": 90.0,
+                "page": 2,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1224,
+                    307,
+                    1332,
+                    322
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1348,
+                    306,
+                    1489,
+                    322
+                ],
+                "confidence": 92.0,
+                "page": 3,
+                "label_confidence": 93.0,
+                "block_num": 7,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1227,
+                    312,
+                    1336,
+                    329
+                ],
+                "value": "N~32-0386",
+                "value_box": [
+                    1351,
+                    311,
+                    1491,
+                    330
+                ],
+                "confidence": 59.0,
+                "page": 4,
+                "label_confidence": 92.0,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1224,
+                    311,
+                    1331,
+                    329
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1348,
+                    311,
+                    1488,
+                    329
+                ],
+                "confidence": 89.0,
+                "page": 5,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1227,
+                    311,
+                    1335,
+                    329
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1351,
+                    310,
+                    1490,
+                    329
+                ],
+                "confidence": 90.0,
+                "page": 6,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1226,
+                    309,
+                    1334,
+                    325
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1350,
+                    307,
+                    1491,
+                    325
+                ],
+                "confidence": 90.0,
+                "page": 7,
+                "label_confidence": 92.0,
+                "block_num": 7,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1226,
+                    309,
+                    1334,
+                    327
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1350,
+                    308,
+                    1491,
+                    327
+                ],
+                "confidence": 88.0,
+                "page": 8,
+                "label_confidence": 93.0,
+                "block_num": 7,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1225,
+                    309,
+                    1333,
+                    326
+                ],
+                "value": "N-32-0386",
+                "value_box": [
+                    1349,
+                    309,
+                    1489,
+                    326
+                ],
+                "confidence": 88.0,
+                "page": 9,
+                "label_confidence": 93.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    566,
+                    1363,
+                    596,
+                    1379
+                ],
+                "value": "BOX 198261",
+                "value_box": [
+                    614,
+                    1362,
+                    769,
+                    1379
+                ],
+                "confidence": 96.0,
+                "page": 9,
+                "label_confidence": 96.0,
+                "block_num": 104,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    371,
+                    713,
+                    461,
+                    730
+                ],
+                "value": "INTEGRATN 0",
+                "value_box": [
+                    561,
+                    741,
+                    745,
+                    758
+                ],
+                "confidence": 92.5,
+                "page": 4,
+                "label_confidence": 89.0,
+                "block_num": 33,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    995,
+                    1276,
+                    1196,
+                    1293
+                ],
+                "value": "198261",
+                "value_box": [
+                    678,
+                    1362,
+                    769,
+                    1379
+                ],
+                "confidence": 96.0,
+                "page": 9,
+                "label_confidence": 92.67,
+                "block_num": 101,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1318,
+                    654,
+                    1489,
+                    671
+                ],
+                "value": "3,910.00",
+                "value_box": [
+                    1365,
+                    739,
+                    1487,
+                    760
+                ],
+                "confidence": 91.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1316,
+                    650,
+                    1488,
+                    667
+                ],
+                "value": "2,164.10",
+                "value_box": [
+                    1365,
+                    706,
+                    1486,
+                    726
+                ],
+                "confidence": 95.0,
+                "page": 2,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1315,
+                    650,
+                    1486,
+                    668
+                ],
+                "value": "2,553.40",
+                "value_box": [
+                    1362,
+                    706,
+                    1484,
+                    726
+                ],
+                "confidence": 95.0,
+                "page": 3,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1316,
+                    656,
+                    1488,
+                    673
+                ],
+                "value": "14,295.30",
+                "value_box": [
+                    1349,
+                    712,
+                    1486,
+                    733
+                ],
+                "confidence": 95.0,
+                "page": 4,
+                "label_confidence": 95.5,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1314,
+                    654,
+                    1486,
+                    671
+                ],
+                "value": "1,541.05",
+                "value_box": [
+                    1362,
+                    710,
+                    1483,
+                    729
+                ],
+                "confidence": 95.0,
+                "page": 5,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1317,
+                    653,
+                    1488,
+                    670
+                ],
+                "value": "865.30",
+                "value_box": [
+                    1396,
+                    711,
+                    1485,
+                    727
+                ],
+                "confidence": 95.0,
+                "page": 6,
+                "label_confidence": 95.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1316,
+                    649,
+                    1488,
+                    667
+                ],
+                "value": "3,400.00",
+                "value_box": [
+                    1364,
+                    705,
+                    1485,
+                    725
+                ],
+                "confidence": 95.0,
+                "page": 7,
+                "label_confidence": 95.5,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1316,
+                    652,
+                    1489,
+                    668
+                ],
+                "value": "1,445.00",
+                "value_box": [
+                    1365,
+                    707,
+                    1486,
+                    728
+                ],
+                "confidence": 95.0,
+                "page": 8,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    1315,
+                    650,
+                    1486,
+                    668
+                ],
+                "value": "00",
+                "value_box": [
+                    1206,
+                    709,
+                    1232,
+                    725
+                ],
+                "confidence": 79.0,
+                "page": 9,
+                "label_confidence": 94.0,
+                "block_num": 32,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

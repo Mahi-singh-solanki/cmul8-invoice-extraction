@@ -1,0 +1,36 @@
+{
+    "document_id": "pjxf0107",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL PRICE NOW DUE FOR PAYMENT",
+                "label_box": [
+                    241,
+                    1380,
+                    763,
+                    1414
+                ],
+                "value": "3421.00",
+                "value_box": [
+                    1402,
+                    1375,
+                    1565,
+                    1419
+                ],
+                "confidence": 96.24,
+                "page": 1,
+                "label_confidence": 97.39,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 80.23
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

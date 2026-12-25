@@ -1,0 +1,103 @@
+{
+    "document_id": "snjp0107",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    754,
+                    486,
+                    880,
+                    509
+                ],
+                "value": "TERMS: NET 30 DAYS",
+                "value_box": [
+                    843,
+                    515,
+                    1180,
+                    540
+                ],
+                "confidence": 91.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    318,
+                    521,
+                    404,
+                    544
+                ],
+                "value": "12/30/86",
+                "value_box": [
+                    433,
+                    519,
+                    578,
+                    543
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 19,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    300,
+                    1079,
+                    387,
+                    1103
+                ],
+                "value": "January, 87",
+                "value_box": [
+                    414,
+                    1079,
+                    617,
+                    1107
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 36,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL BALANCE DUE",
+                "label_box": [
+                    810,
+                    1483,
+                    1141,
+                    1507
+                ],
+                "value": "7/81",
+                "value_box": [
+                    630,
+                    1520,
+                    750,
+                    1600
+                ],
+                "confidence": 49.0,
+                "page": 1,
+                "label_confidence": 95.33,
+                "block_num": 68,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

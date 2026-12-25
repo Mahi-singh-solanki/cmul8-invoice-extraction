@@ -1,0 +1,35 @@
+{
+    "document_id": "fjvp0060",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO",
+                "label_box": [
+                    708,
+                    1078,
+                    878,
+                    1094
+                ],
+                "value": "096",
+                "value_box": [
+                    711,
+                    1116,
+                    764,
+                    1137
+                ],
+                "confidence": 81.0,
+                "page": 1,
+                "label_confidence": 62.33,
+                "block_num": 21,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

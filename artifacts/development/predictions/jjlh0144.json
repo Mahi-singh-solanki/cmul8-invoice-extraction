@@ -1,0 +1,81 @@
+{
+    "document_id": "jjlh0144",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1059,
+                    143,
+                    1236,
+                    163
+                ],
+                "value": "101786-B",
+                "value_box": [
+                    1257,
+                    137,
+                    1373,
+                    156
+                ],
+                "confidence": 30.0,
+                "page": 1,
+                "label_confidence": 87.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    844,
+                    348,
+                    897,
+                    365
+                ],
+                "value": "BOX 10380",
+                "value_box": [
+                    919,
+                    348,
+                    1048,
+                    365
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 70.0,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PAY THIS AMOUNT",
+                "label_box": [
+                    1037,
+                    1672,
+                    1205,
+                    1693
+                ],
+                "value": "WITHIN 60 DAYS",
+                "value_box": [
+                    1059,
+                    1735,
+                    1292,
+                    1757
+                ],
+                "confidence": 95.67,
+                "page": 1,
+                "label_confidence": 90.67,
+                "block_num": 48,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

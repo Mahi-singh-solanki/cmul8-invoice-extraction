@@ -1,0 +1,81 @@
+{
+    "document_id": "mpfm0044",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1270,
+                    155,
+                    1350,
+                    188
+                ],
+                "value": "094914",
+                "value_box": [
+                    1144,
+                    254,
+                    1256,
+                    287
+                ],
+                "confidence": 75.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    653,
+                    1264,
+                    684,
+                    1286
+                ],
+                "value": "CH 191 acer. 526",
+                "value_box": [
+                    648,
+                    1306,
+                    861,
+                    1356
+                ],
+                "confidence": 69.25,
+                "page": 1,
+                "label_confidence": 25.0,
+                "block_num": 51,
+                "line_num": 1
+            }
+        ],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    119,
+                    749,
+                    279,
+                    788
+                ],
+                "value": "«= 10/14/89",
+                "value_box": [
+                    290,
+                    746,
+                    494,
+                    786
+                ],
+                "confidence": 62.0,
+                "page": 1,
+                "label_confidence": 63.5,
+                "block_num": 29,
+                "line_num": 1
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

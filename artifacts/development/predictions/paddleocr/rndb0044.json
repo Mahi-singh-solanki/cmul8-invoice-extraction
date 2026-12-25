@@ -1,0 +1,60 @@
+{
+    "document_id": "rndb0044",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INV DATE",
+                "label_box": [
+                    1212,
+                    403,
+                    1566,
+                    431
+                ],
+                "value": "11/01/94",
+                "value_box": [
+                    1212,
+                    403,
+                    1566,
+                    431
+                ],
+                "confidence": 97.53,
+                "page": 1,
+                "label_confidence": 97.53,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.27
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "BALANCE DUE",
+                "label_box": [
+                    603,
+                    1150,
+                    815,
+                    1186
+                ],
+                "value": "781.19",
+                "value_box": [
+                    1428,
+                    1155,
+                    1566,
+                    1186
+                ],
+                "confidence": 99.29,
+                "page": 1,
+                "label_confidence": 95.37,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 81.91
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

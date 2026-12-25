@@ -1,0 +1,103 @@
+{
+    "document_id": "tzgv0061",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    67,
+                    897,
+                    264,
+                    916
+                ],
+                "value": "SEAQ?7172",
+                "value_box": [
+                    64,
+                    928,
+                    212,
+                    948
+                ],
+                "confidence": 73.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 36,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INV DATE",
+                "label_box": [
+                    501,
+                    898,
+                    666,
+                    916
+                ],
+                "value": "01/16/1998",
+                "value_box": [
+                    499,
+                    925,
+                    683,
+                    952
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 87.0,
+                "block_num": 37,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1029,
+                    296,
+                    1077,
+                    311
+                ],
+                "value": "63/19/1998",
+                "value_box": [
+                    940,
+                    330,
+                    1123,
+                    358
+                ],
+                "confidence": 84.0,
+                "page": 1,
+                "label_confidence": 72.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    201,
+                    520,
+                    269,
+                    540
+                ],
+                "value": "Seattle, WA 98111-0034",
+                "value_box": [
+                    200,
+                    550,
+                    611,
+                    576
+                ],
+                "confidence": 82.0,
+                "page": 1,
+                "label_confidence": 62.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

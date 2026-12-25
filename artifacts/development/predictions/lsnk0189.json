@@ -1,0 +1,147 @@
+{
+    "document_id": "lsnk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    835,
+                    179,
+                    934,
+                    191
+                ],
+                "value": "ATT /0413",
+                "value_box": [
+                    841,
+                    205,
+                    928,
+                    221
+                ],
+                "confidence": 29.0,
+                "page": 1,
+                "label_confidence": 89.5,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    836,
+                    234,
+                    913,
+                    246
+                ],
+                "value": "13/10/2000",
+                "value_box": [
+                    843,
+                    256,
+                    953,
+                    273
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 66.0,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1152,
+                    835,
+                    1189,
+                    852
+                ],
+                "value": "11864. 900",
+                "value_box": [
+                    1172,
+                    875,
+                    1269,
+                    890
+                ],
+                "confidence": 6.0,
+                "page": 1,
+                "label_confidence": 61.0,
+                "block_num": 72,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1333,
+                    840,
+                    1365,
+                    852
+                ],
+                "value": "Cube (m3)",
+                "value_box": [
+                    1369,
+                    841,
+                    1435,
+                    854
+                ],
+                "confidence": 61.5,
+                "page": 1,
+                "label_confidence": 76.0,
+                "block_num": 73,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1161,
+                    951,
+                    1191,
+                    962
+                ],
+                "value": "7280. 000",
+                "value_box": [
+                    1185,
+                    980,
+                    1271,
+                    996
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 81,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    571,
+                    1206,
+                    626,
+                    1220
+                ],
+                "value": "CONMODITY CODE: 240221 0",
+                "value_box": [
+                    573,
+                    1231,
+                    831,
+                    1248
+                ],
+                "confidence": 87.5,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 105,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

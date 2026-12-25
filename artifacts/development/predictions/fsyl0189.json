@@ -1,0 +1,191 @@
+{
+    "document_id": "fsyl0189",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    838,
+                    217,
+                    922,
+                    229
+                ],
+                "value": "12/22/2002",
+                "value_box": [
+                    836,
+                    239,
+                    958,
+                    260
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 60.0,
+                "block_num": 17,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    822,
+                    162,
+                    903,
+                    174
+                ],
+                "value": "12/12/2002",
+                "value_box": [
+                    821,
+                    184,
+                    941,
+                    206
+                ],
+                "confidence": 96.0,
+                "page": 2,
+                "label_confidence": 68.5,
+                "block_num": 16,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    155,
+                    391,
+                    191,
+                    407
+                ],
+                "value": "BOX 56275",
+                "value_box": [
+                    205,
+                    390,
+                    313,
+                    408
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 50.0,
+                "block_num": 50,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    835,
+                    390,
+                    871,
+                    406
+                ],
+                "value": "BOX 56275",
+                "value_box": [
+                    885,
+                    388,
+                    996,
+                    406
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 65.0,
+                "block_num": 51,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    819,
+                    334,
+                    855,
+                    350
+                ],
+                "value": "BOX 56275",
+                "value_box": [
+                    869,
+                    332,
+                    978,
+                    350
+                ],
+                "confidence": 95.0,
+                "page": 2,
+                "label_confidence": 52.0,
+                "block_num": 40,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1324,
+                    818,
+                    1356,
+                    830
+                ],
+                "value": "673750.100",
+                "value_box": [
+                    1359,
+                    850,
+                    1479,
+                    868
+                ],
+                "confidence": 89.0,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 78,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1319,
+                    981,
+                    1351,
+                    993
+                ],
+                "value": "Cube (m3)",
+                "value_box": [
+                    1356,
+                    980,
+                    1428,
+                    995
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 81.0,
+                "block_num": 84,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    686,
+                    1694,
+                    748,
+                    1711
+                ],
+                "value": "VAT-OUT SALES ZERO RATE @ 0",
+                "value_box": [
+                    652,
+                    1751,
+                    981,
+                    1769
+                ],
+                "confidence": 91.67,
+                "page": 2,
+                "label_confidence": 93.0,
+                "block_num": 145,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

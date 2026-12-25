@@ -1,0 +1,84 @@
+{
+    "document_id": "fqxk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    866,
+                    134,
+                    988,
+                    167
+                ],
+                "value": "ATT/0170",
+                "value_box": [
+                    874,
+                    169,
+                    980,
+                    195
+                ],
+                "confidence": 99.66,
+                "page": 1,
+                "label_confidence": 93.6,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.84
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    869,
+                    200,
+                    1034,
+                    225
+                ],
+                "value": "10/04/2000",
+                "value_box": [
+                    874,
+                    225,
+                    1005,
+                    252
+                ],
+                "confidence": 99.89,
+                "page": 1,
+                "label_confidence": 94.19,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.25
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "GOODS TOTAL",
+                "label_box": [
+                    596,
+                    1378,
+                    809,
+                    1402
+                ],
+                "value": "60000.00",
+                "value_box": [
+                    1403,
+                    1378,
+                    1507,
+                    1405
+                ],
+                "confidence": 99.62,
+                "page": 1,
+                "label_confidence": 87.27,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.56
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

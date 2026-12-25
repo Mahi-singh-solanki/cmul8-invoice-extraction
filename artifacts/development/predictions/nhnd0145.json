@@ -1,0 +1,35 @@
+{
+    "document_id": "nhnd0145",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1072,
+                    231,
+                    1121,
+                    251
+                ],
+                "value": "Box 300)",
+                "value_box": [
+                    1131,
+                    231,
+                    1221,
+                    251
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 91.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

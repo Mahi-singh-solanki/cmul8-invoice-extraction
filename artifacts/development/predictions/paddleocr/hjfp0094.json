@@ -1,0 +1,36 @@
+{
+    "document_id": "hjfp0094",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    582,
+                    833,
+                    1000,
+                    863
+                ],
+                "value": "31 000 00",
+                "value_box": [
+                    582,
+                    833,
+                    1000,
+                    863
+                ],
+                "confidence": 96.26,
+                "page": 1,
+                "label_confidence": 96.26,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.38
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

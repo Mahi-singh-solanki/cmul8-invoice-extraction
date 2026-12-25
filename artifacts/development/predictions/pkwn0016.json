@@ -1,0 +1,58 @@
+{
+    "document_id": "pkwn0016",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1248,
+                    173,
+                    1454,
+                    198
+                ],
+                "value": "125",
+                "value_box": [
+                    1411,
+                    218,
+                    1454,
+                    237
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 92.5,
+                "block_num": 3,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    1284,
+                    741,
+                    1404,
+                    764
+                ],
+                "value": "1/1/99",
+                "value_box": [
+                    1282,
+                    780,
+                    1372,
+                    800
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 40,
+                "line_num": 1
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

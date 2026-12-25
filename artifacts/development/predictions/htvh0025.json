@@ -1,0 +1,58 @@
+{
+    "document_id": "htvh0025",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    228,
+                    407,
+                    331,
+                    428
+                ],
+                "value": "AMOUNT: $5,000.00",
+                "value_box": [
+                    250,
+                    451,
+                    522,
+                    476
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 20,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE AMOUNT",
+                "label_box": [
+                    139,
+                    451,
+                    366,
+                    473
+                ],
+                "value": "$5,000.00",
+                "value_box": [
+                    398,
+                    451,
+                    522,
+                    476
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 23,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

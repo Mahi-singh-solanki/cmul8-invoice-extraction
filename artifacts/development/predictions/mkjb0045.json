@@ -1,0 +1,58 @@
+{
+    "document_id": "mkjb0045",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1578,
+                    300,
+                    1780,
+                    326
+                ],
+                "value": "5-460-93666 ACCOUNT",
+                "value_box": [
+                    1803,
+                    297,
+                    2165,
+                    322
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 42.0,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1592,
+                    1922,
+                    1629,
+                    1946
+                ],
+                "value": "BOK 727",
+                "value_box": [
+                    1648,
+                    1922,
+                    1781,
+                    1947
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 70,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

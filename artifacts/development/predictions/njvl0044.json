@@ -1,0 +1,102 @@
+{
+    "document_id": "njvl0044",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1298,
+                    1393,
+                    1466,
+                    1445
+                ],
+                "value": "1987, ,",
+                "value_box": [
+                    1254,
+                    1521,
+                    1347,
+                    1569
+                ],
+                "confidence": 48.0,
+                "page": 4,
+                "label_confidence": 87.5,
+                "block_num": 22,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    371,
+                    990,
+                    427,
+                    1026
+                ],
+                "value": "B+ 4-F?",
+                "value_box": [
+                    472,
+                    971,
+                    699,
+                    1020
+                ],
+                "confidence": 26.0,
+                "page": 6,
+                "label_confidence": 96.0,
+                "block_num": 25,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "SALES TAX",
+                "label_box": [
+                    945,
+                    2016,
+                    1031,
+                    2032
+                ],
+                "value": "of 6% is imposed on cll",
+                "value_box": [
+                    1035,
+                    2017,
+                    1260,
+                    2037
+                ],
+                "confidence": 91.0,
+                "page": 4,
+                "label_confidence": 92.5,
+                "block_num": 51,
+                "line_num": 1
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAXES",
+                "label_box": [
+                    565,
+                    1198,
+                    618,
+                    1215
+                ],
+                "value": "collects over $35 billion in ex-",
+                "value_box": [
+                    525,
+                    1223,
+                    837,
+                    1247
+                ],
+                "confidence": 93.0,
+                "page": 3,
+                "label_confidence": 96.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ]
+    }
+}

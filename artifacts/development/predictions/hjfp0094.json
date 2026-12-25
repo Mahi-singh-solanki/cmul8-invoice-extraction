@@ -1,0 +1,170 @@
+{
+    "document_id": "hjfp0094",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1142,
+                    364,
+                    1229,
+                    378
+                ],
+                "value": "PRO1-005651",
+                "value_box": [
+                    1244,
+                    362,
+                    1380,
+                    377
+                ],
+                "confidence": 88.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1244,
+                    599,
+                    1330,
+                    614
+                ],
+                "value": "31,000.00",
+                "value_box": [
+                    1269,
+                    649,
+                    1380,
+                    665
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 27,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1141,
+                    361,
+                    1228,
+                    375
+                ],
+                "value": "PRO1-905651",
+                "value_box": [
+                    1243,
+                    360,
+                    1379,
+                    375
+                ],
+                "confidence": 61.0,
+                "page": 2,
+                "label_confidence": 90.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    169,
+                    371,
+                    321,
+                    384
+                ],
+                "value": "JANo4/00",
+                "value_box": [
+                    335,
+                    367,
+                    435,
+                    386
+                ],
+                "confidence": 56.0,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 4,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    168,
+                    367,
+                    321,
+                    381
+                ],
+                "value": "JAN04/00",
+                "value_box": [
+                    335,
+                    364,
+                    435,
+                    382
+                ],
+                "confidence": 86.0,
+                "page": 2,
+                "label_confidence": 93.5,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    986,
+                    1337,
+                    1031,
+                    1350
+                ],
+                "value": "BOX 198261",
+                "value_box": [
+                    1050,
+                    1336,
+                    1175,
+                    1350
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 90.0,
+                "block_num": 45,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    590,
+                    842,
+                    871,
+                    861
+                ],
+                "value": "31,000.00",
+                "value_box": [
+                    885,
+                    841,
+                    996,
+                    858
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 38,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

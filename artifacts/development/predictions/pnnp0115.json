@@ -1,0 +1,124 @@
+{
+    "document_id": "pnnp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1009,
+                    329,
+                    1046,
+                    347
+                ],
+                "value": "BOX 9755",
+                "value_box": [
+                    1064,
+                    329,
+                    1176,
+                    347
+                ],
+                "confidence": 86.5,
+                "page": 1,
+                "label_confidence": 87.0,
+                "block_num": 13,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    786,
+                    398,
+                    818,
+                    412
+                ],
+                "value": "BOX 9755",
+                "value_box": [
+                    827,
+                    398,
+                    911,
+                    412
+                ],
+                "confidence": 91.5,
+                "page": 2,
+                "label_confidence": 93.0,
+                "block_num": 10,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    267,
+                    794,
+                    295,
+                    836
+                ],
+                "value": "# 025C)",
+                "value_box": [
+                    309,
+                    798,
+                    397,
+                    827
+                ],
+                "confidence": 65.0,
+                "page": 2,
+                "label_confidence": 76.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    640,
+                    1009,
+                    729,
+                    1047
+                ],
+                "value": "NET 30",
+                "value_box": [
+                    744,
+                    1009,
+                    842,
+                    1047
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 32,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    511,
+                    903,
+                    576,
+                    933
+                ],
+                "value": "NET 30",
+                "value_box": [
+                    588,
+                    903,
+                    662,
+                    933
+                ],
+                "confidence": 95.5,
+                "page": 2,
+                "label_confidence": 93.0,
+                "block_num": 30,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

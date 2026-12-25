@@ -1,0 +1,57 @@
+{
+    "document_id": "nfvl0010",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    154,
+                    470,
+                    190,
+                    487
+                ],
+                "value": "BOX 25065",
+                "value_box": [
+                    210,
+                    470,
+                    369,
+                    487
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 12,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    245,
+                    711,
+                    310,
+                    729
+                ],
+                "value": "GREENSBORO, WC 27420",
+                "value_box": [
+                    244,
+                    741,
+                    605,
+                    766
+                ],
+                "confidence": 91.33,
+                "page": 1,
+                "label_confidence": 69.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

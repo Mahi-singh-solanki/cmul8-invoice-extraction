@@ -1,0 +1,169 @@
+{
+    "document_id": "lhxp0073",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1106,
+                    831,
+                    1154,
+                    858
+                ],
+                "value": "1/09/88",
+                "value_box": [
+                    1082,
+                    876,
+                    1182,
+                    903
+                ],
+                "confidence": 51.0,
+                "page": 3,
+                "label_confidence": 96.0,
+                "block_num": 37,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    499,
+                    390,
+                    536,
+                    405
+                ],
+                "value": "BOX 8188 CHURCH STREET STATION",
+                "value_box": [
+                    544,
+                    389,
+                    898,
+                    405
+                ],
+                "confidence": 95.2,
+                "page": 1,
+                "label_confidence": 58.0,
+                "block_num": 7,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    498,
+                    377,
+                    535,
+                    391
+                ],
+                "value": "BOX 8188 CHURCH STREET STATION",
+                "value_box": [
+                    543,
+                    376,
+                    898,
+                    391
+                ],
+                "confidence": 95.0,
+                "page": 2,
+                "label_confidence": 91.0,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    496,
+                    406,
+                    533,
+                    422
+                ],
+                "value": "BOX 8188 CHURCH STREET STATION",
+                "value_box": [
+                    541,
+                    404,
+                    896,
+                    422
+                ],
+                "confidence": 94.8,
+                "page": 3,
+                "label_confidence": 87.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1098,
+                    701,
+                    1177,
+                    715
+                ],
+                "value": "SUNDAY SELECT 12",
+                "value_box": [
+                    1109,
+                    750,
+                    1345,
+                    764
+                ],
+                "confidence": 94.33,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 25,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1096,
+                    690,
+                    1175,
+                    702
+                ],
+                "value": "SUNDAY SELECT 12",
+                "value_box": [
+                    1108,
+                    738,
+                    1342,
+                    751
+                ],
+                "confidence": 91.67,
+                "page": 2,
+                "label_confidence": 87.0,
+                "block_num": 23,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    1096,
+                    717,
+                    1175,
+                    731
+                ],
+                "value": "SUNOAY SELECT t2",
+                "value_box": [
+                    1108,
+                    760,
+                    1342,
+                    777
+                ],
+                "confidence": 86.0,
+                "page": 3,
+                "label_confidence": 91.5,
+                "block_num": 30,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

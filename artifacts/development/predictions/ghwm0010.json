@@ -1,0 +1,103 @@
+{
+    "document_id": "ghwm0010",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1146,
+                    170,
+                    1282,
+                    191
+                ],
+                "value": "0001021271",
+                "value_box": [
+                    1304,
+                    170,
+                    1456,
+                    188
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1208,
+                    212,
+                    1281,
+                    229
+                ],
+                "value": "93/13/2000",
+                "value_box": [
+                    1304,
+                    210,
+                    1455,
+                    229
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 7,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    179,
+                    767,
+                    241,
+                    784
+                ],
+                "value": "nee eee HHH 2",
+                "value_box": [
+                    176,
+                    814,
+                    466,
+                    817
+                ],
+                "confidence": 5.25,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 40,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    485,
+                    601,
+                    532,
+                    618
+                ],
+                "value": "ID: 94-2398598",
+                "value_box": [
+                    549,
+                    601,
+                    766,
+                    619
+                ],
+                "confidence": 81.5,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 26,
+                "line_num": 1
+            }
+        ]
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "document_id": "nzwj0042",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1355,
+                    688,
+                    1387,
+                    715
+                ],
+                "value": "BOX 85460",
+                "value_box": [
+                    1409,
+                    687,
+                    1578,
+                    715
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 88.0,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    889,
+                    1815,
+                    986,
+                    1848
+                ],
+                "value": "FOR SCHEDULE NO. 004",
+                "value_box": [
+                    1004,
+                    1814,
+                    1376,
+                    1873
+                ],
+                "confidence": 79.25,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 72,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

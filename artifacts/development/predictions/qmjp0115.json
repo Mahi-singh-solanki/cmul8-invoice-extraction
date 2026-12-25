@@ -1,0 +1,35 @@
+{
+    "document_id": "qmjp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1192,
+                    562,
+                    1225,
+                    574
+                ],
+                "value": "Box 25065",
+                "value_box": [
+                    1241,
+                    561,
+                    1347,
+                    574
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

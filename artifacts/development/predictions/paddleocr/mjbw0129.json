@@ -1,0 +1,36 @@
+{
+    "document_id": "mjbw0129",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1488,
+                    215,
+                    1618,
+                    238
+                ],
+                "value": "225766",
+                "value_box": [
+                    1643,
+                    204,
+                    1754,
+                    229
+                ],
+                "confidence": 99.8,
+                "page": 1,
+                "label_confidence": 99.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.38
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "document_id": "tkff0071",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    984,
+                    358,
+                    1078,
+                    381
+                ],
+                "value": "666 5TB AYENUE",
+                "value_box": [
+                    1163,
+                    423,
+                    1352,
+                    454
+                ],
+                "confidence": 78.92,
+                "page": 1,
+                "label_confidence": 94.27,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 70.78
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1310,
+                    519,
+                    1391,
+                    536
+                ],
+                "value": "01/15/85",
+                "value_box": [
+                    1303,
+                    536,
+                    1416,
+                    559
+                ],
+                "confidence": 99.72,
+                "page": 1,
+                "label_confidence": 87.23,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.2
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1214,
+                    910,
+                    1490,
+                    938
+                ],
+                "value": "10",
+                "value_box": [
+                    1211,
+                    947,
+                    1492,
+                    982
+                ],
+                "confidence": 97.9,
+                "page": 1,
+                "label_confidence": 95.24,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.11
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1227,
+                    594,
+                    1350,
+                    622
+                ],
+                "value": "49348.00",
+                "value_box": [
+                    1382,
+                    599,
+                    1487,
+                    624
+                ],
+                "confidence": 86.68,
+                "page": 1,
+                "label_confidence": 93.6,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.47
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

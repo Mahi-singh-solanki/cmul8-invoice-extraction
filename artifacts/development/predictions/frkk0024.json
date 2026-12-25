@@ -1,0 +1,81 @@
+{
+    "document_id": "frkk0024",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1155,
+                    435,
+                    1311,
+                    456
+                ],
+                "value": "03949",
+                "value_box": [
+                    1325,
+                    435,
+                    1392,
+                    455
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1155,
+                    491,
+                    1228,
+                    511
+                ],
+                "value": "August 31, 1999",
+                "value_box": [
+                    1244,
+                    492,
+                    1427,
+                    517
+                ],
+                "confidence": 95.67,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    653,
+                    1818,
+                    841,
+                    1839
+                ],
+                "value": "Chicago, Ik GO610 (312) 943-2900 FAX",
+                "value_box": [
+                    648,
+                    1907,
+                    1008,
+                    1930
+                ],
+                "confidence": 71.0,
+                "page": 1,
+                "label_confidence": 81.5,
+                "block_num": 25,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

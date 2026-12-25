@@ -1,0 +1,35 @@
+{
+    "document_id": "zlfd0006",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    519,
+                    584,
+                    619,
+                    604
+                ],
+                "value": "2 Take 10 Web Site",
+                "value_box": [
+                    617,
+                    619,
+                    880,
+                    643
+                ],
+                "confidence": 94.2,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

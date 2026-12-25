@@ -1,0 +1,149 @@
+{
+    "document_id": "qzwy0047",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1255,
+                    2237,
+                    1469,
+                    2264
+                ],
+                "value": "317302",
+                "value_box": [
+                    1287,
+                    2308,
+                    1411,
+                    2334
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 84.0,
+                "block_num": 70,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1498,
+                    2132,
+                    1586,
+                    2151
+                ],
+                "value": "ACT OF 1938, AS AMENDED,",
+                "value_box": [
+                    1552,
+                    2154,
+                    1896,
+                    2206
+                ],
+                "confidence": 84.2,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 60,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INV DATE",
+                "label_box": [
+                    1528,
+                    2237,
+                    1697,
+                    2263
+                ],
+                "value": "10/16/88",
+                "value_box": [
+                    1543,
+                    2306,
+                    1703,
+                    2334
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 71,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1693,
+                    2750,
+                    1736,
+                    2776
+                ],
+                "value": "BOX 38390",
+                "value_box": [
+                    1755,
+                    2750,
+                    1951,
+                    2777
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 86,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL AMOUNT DUE",
+                "label_box": [
+                    1220,
+                    410,
+                    1590,
+                    436
+                ],
+                "value": "TERMS: NET 30 DAYS",
+                "value_box": [
+                    1220,
+                    442,
+                    1587,
+                    472
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    361,
+                    2160,
+                    409,
+                    2180
+                ],
+                "value": "10: 06-0495050",
+                "value_box": [
+                    426,
+                    2160,
+                    621,
+                    2180
+                ],
+                "confidence": 80.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 62,
+                "line_num": 1
+            }
+        ]
+    }
+}

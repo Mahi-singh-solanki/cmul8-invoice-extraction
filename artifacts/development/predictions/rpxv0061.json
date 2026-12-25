@@ -1,0 +1,58 @@
+{
+    "document_id": "rpxv0061",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INV",
+                "label_box": [
+                    546,
+                    297,
+                    599,
+                    317
+                ],
+                "value": "16499 Copies",
+                "value_box": [
+                    622,
+                    294,
+                    846,
+                    322
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 9,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    179,
+                    1550,
+                    215,
+                    1569
+                ],
+                "value": "BOX 1148",
+                "value_box": [
+                    237,
+                    1549,
+                    386,
+                    1570
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 45,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

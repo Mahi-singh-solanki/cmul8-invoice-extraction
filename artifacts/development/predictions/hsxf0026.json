@@ -1,0 +1,58 @@
+{
+    "document_id": "hsxf0026",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    833,
+                    1392,
+                    958,
+                    1416
+                ],
+                "value": "P.C A 21203",
+                "value_box": [
+                    831,
+                    1426,
+                    1291,
+                    1455
+                ],
+                "confidence": 29.33,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 78,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1256,
+                    239,
+                    1300,
+                    252
+                ],
+                "value": "3-22-93",
+                "value_box": [
+                    1190,
+                    290,
+                    1308,
+                    311
+                ],
+                "confidence": 65.0,
+                "page": 1,
+                "label_confidence": 85.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

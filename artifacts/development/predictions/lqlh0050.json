@@ -1,0 +1,58 @@
+{
+    "document_id": "lqlh0050",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1532,
+                    1685,
+                    1658,
+                    1709
+                ],
+                "value": "= 5-075-57293 ACCOUNT",
+                "value_box": [
+                    1679,
+                    1684,
+                    2108,
+                    1754
+                ],
+                "confidence": 77.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 31,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1530,
+                    1056,
+                    1566,
+                    1079
+                ],
+                "value": "BOX 727",
+                "value_box": [
+                    1584,
+                    1056,
+                    1717,
+                    1080
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 20,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

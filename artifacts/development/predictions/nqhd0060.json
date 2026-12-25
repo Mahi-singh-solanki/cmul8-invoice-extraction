@@ -1,0 +1,171 @@
+{
+    "document_id": "nqhd0060",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1307,
+                    356,
+                    1439,
+                    376
+                ],
+                "value": "9888",
+                "value_box": [
+                    1349,
+                    399,
+                    1406,
+                    421
+                ],
+                "confidence": 70.0,
+                "page": 1,
+                "label_confidence": 85.5,
+                "block_num": 12,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1350,
+                    441,
+                    1403,
+                    462
+                ],
+                "value": "02-26-2001",
+                "value_box": [
+                    1307,
+                    483,
+                    1443,
+                    505
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 16,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    341,
+                    852,
+                    385,
+                    868
+                ],
+                "value": "#8009 8 1/4\" NYC Sales Tax",
+                "value_box": [
+                    363,
+                    886,
+                    650,
+                    907
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 34,
+                "line_num": 1
+            }
+        ],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    916,
+                    438,
+                    1021,
+                    458
+                ],
+                "value": "03-28-2001",
+                "value_box": [
+                    1031,
+                    438,
+                    1142,
+                    458
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "AGENCY PO",
+                "label_box": [
+                    868,
+                    476,
+                    1021,
+                    499
+                ],
+                "value": "0026-01",
+                "value_box": [
+                    1031,
+                    477,
+                    1108,
+                    495
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 75.5,
+                "block_num": 17,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    1224,
+                    1987,
+                    1269,
+                    2007
+                ],
+                "value": "1",
+                "value_box": [
+                    1280,
+                    1987,
+                    1288,
+                    2006
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 73,
+                "line_num": 1
+            },
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    1224,
+                    2036,
+                    1269,
+                    2056
+                ],
+                "value": "2",
+                "value_box": [
+                    1278,
+                    2035,
+                    1291,
+                    2056
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 75,
+                "line_num": 1
+            }
+        ]
+    }
+}

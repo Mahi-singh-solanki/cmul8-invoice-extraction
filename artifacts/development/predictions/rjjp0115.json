@@ -1,0 +1,79 @@
+{
+    "document_id": "rjjp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    678,
+                    857,
+                    1052,
+                    896
+                ],
+                "value": "3430 ?",
+                "value_box": [
+                    1084,
+                    862,
+                    1199,
+                    901
+                ],
+                "confidence": 42.0,
+                "page": 1,
+                "label_confidence": 83.33,
+                "block_num": 41,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    152,
+                    360,
+                    188,
+                    378
+                ],
+                "value": "BOX 25065",
+                "value_box": [
+                    213,
+                    360,
+                    387,
+                    379
+                ],
+                "confidence": 93.5,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 14,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    253,
+                    626,
+                    324,
+                    645
+                ],
+                "value": "GREENSBOR®@, NC 27420",
+                "value_box": [
+                    253,
+                    658,
+                    652,
+                    685
+                ],
+                "confidence": 63.67,
+                "page": 1,
+                "label_confidence": 66.0,
+                "block_num": 31,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

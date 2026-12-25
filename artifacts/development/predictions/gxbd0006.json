@@ -1,0 +1,214 @@
+{
+    "document_id": "gxbd0006",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1073,
+                    332,
+                    1154,
+                    345
+                ],
+                "value": "PRi2-018901",
+                "value_box": [
+                    1167,
+                    332,
+                    1293,
+                    345
+                ],
+                "confidence": 73.0,
+                "page": 1,
+                "label_confidence": 91.0,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1165,
+                    546,
+                    1245,
+                    560
+                ],
+                "value": "2,829.00",
+                "value_box": [
+                    1200,
+                    591,
+                    1290,
+                    610
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 26,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1080,
+                    330,
+                    1158,
+                    343
+                ],
+                "value": "PR12-018901",
+                "value_box": [
+                    1173,
+                    330,
+                    1299,
+                    343
+                ],
+                "confidence": 62.0,
+                "page": 2,
+                "label_confidence": 91.0,
+                "block_num": 6,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1077,
+                    332,
+                    1156,
+                    345
+                ],
+                "value": "PR12-018901",
+                "value_box": [
+                    1171,
+                    331,
+                    1295,
+                    345
+                ],
+                "confidence": 91.0,
+                "page": 3,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    183,
+                    334,
+                    320,
+                    346
+                ],
+                "value": "DEC14/01",
+                "value_box": [
+                    334,
+                    333,
+                    425,
+                    347
+                ],
+                "confidence": 90.0,
+                "page": 1,
+                "label_confidence": 92.5,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    191,
+                    333,
+                    328,
+                    345
+                ],
+                "value": "DEC14/01",
+                "value_box": [
+                    340,
+                    331,
+                    432,
+                    346
+                ],
+                "confidence": 75.0,
+                "page": 2,
+                "label_confidence": 94.5,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    187,
+                    341,
+                    324,
+                    354
+                ],
+                "value": "DEC14/01",
+                "value_box": [
+                    338,
+                    338,
+                    428,
+                    354
+                ],
+                "confidence": 86.0,
+                "page": 3,
+                "label_confidence": 92.5,
+                "block_num": 6,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    923,
+                    1216,
+                    964,
+                    1228
+                ],
+                "value": "BOX 198261",
+                "value_box": [
+                    980,
+                    1216,
+                    1095,
+                    1228
+                ],
+                "confidence": 87.5,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 51,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    564,
+                    764,
+                    822,
+                    777
+                ],
+                "value": "2,920.00",
+                "value_box": [
+                    835,
+                    764,
+                    925,
+                    777
+                ],
+                "confidence": 79.0,
+                "page": 1,
+                "label_confidence": 95.5,
+                "block_num": 37,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

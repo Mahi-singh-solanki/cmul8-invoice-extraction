@@ -1,0 +1,36 @@
+{
+    "document_id": "tzgv0061",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO",
+                "label_box": [
+                    64,
+                    638,
+                    464,
+                    669
+                ],
+                "value": "011242T125008034",
+                "value_box": [
+                    308,
+                    716,
+                    793,
+                    751
+                ],
+                "confidence": 90.72,
+                "page": 1,
+                "label_confidence": 95.69,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.15
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

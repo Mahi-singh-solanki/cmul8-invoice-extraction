@@ -1,0 +1,36 @@
+{
+    "document_id": "qkmp0115",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    424,
+                    1252,
+                    601,
+                    1296
+                ],
+                "value": "012A",
+                "value_box": [
+                    424,
+                    1252,
+                    601,
+                    1296
+                ],
+                "confidence": 95.43,
+                "page": 1,
+                "label_confidence": 95.43,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.8
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

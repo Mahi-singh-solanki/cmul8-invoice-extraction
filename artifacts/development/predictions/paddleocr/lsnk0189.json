@@ -1,0 +1,60 @@
+{
+    "document_id": "lsnk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    823,
+                    173,
+                    934,
+                    198
+                ],
+                "value": "ATT/0413",
+                "value_box": [
+                    833,
+                    200,
+                    932,
+                    225
+                ],
+                "confidence": 99.45,
+                "page": 1,
+                "label_confidence": 89.46,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.53
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOLA",
+                "label_box": [
+                    1204,
+                    1499,
+                    1243,
+                    1516
+                ],
+                "value": "80000.00",
+                "value_box": [
+                    1337,
+                    1509,
+                    1436,
+                    1536
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 67.52,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 85.47
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

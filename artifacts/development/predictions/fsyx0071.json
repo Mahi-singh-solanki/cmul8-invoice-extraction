@@ -1,0 +1,81 @@
+{
+    "document_id": "fsyx0071",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1136,
+                    1695,
+                    1260,
+                    1715
+                ],
+                "value": "132752",
+                "value_box": [
+                    1179,
+                    1752,
+                    1282,
+                    1774
+                ],
+                "confidence": 52.0,
+                "page": 1,
+                "label_confidence": 84.0,
+                "block_num": 76,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1397,
+                    1691,
+                    1531,
+                    1709
+                ],
+                "value": "4/09/38",
+                "value_box": [
+                    1452,
+                    1751,
+                    1577,
+                    1771
+                ],
+                "confidence": 45.0,
+                "page": 1,
+                "label_confidence": 94.5,
+                "block_num": 77,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    737,
+                    326,
+                    776,
+                    343
+                ],
+                "value": "BOX 3590",
+                "value_box": [
+                    783,
+                    326,
+                    887,
+                    343
+                ],
+                "confidence": 94.5,
+                "page": 1,
+                "label_confidence": 86.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

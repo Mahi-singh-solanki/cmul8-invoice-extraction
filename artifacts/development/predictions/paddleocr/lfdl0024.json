@@ -1,0 +1,60 @@
+{
+    "document_id": "lfdl0024",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1143,
+                    405,
+                    1388,
+                    436
+                ],
+                "value": "04074",
+                "value_box": [
+                    1143,
+                    405,
+                    1388,
+                    436
+                ],
+                "confidence": 99.83,
+                "page": 1,
+                "label_confidence": 99.83,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.88
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    670,
+                    1815,
+                    861,
+                    1844
+                ],
+                "value": "7990.00",
+                "value_box": [
+                    1223,
+                    1808,
+                    1368,
+                    1846
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 96.82,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 89.44
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

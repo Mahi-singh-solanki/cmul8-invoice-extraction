@@ -1,0 +1,57 @@
+{
+    "document_id": "rtnb0108",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    139,
+                    348,
+                    175,
+                    367
+                ],
+                "value": "BOX 25065",
+                "value_box": [
+                    197,
+                    347,
+                    366,
+                    366
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 16,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    237,
+                    602,
+                    292,
+                    621
+                ],
+                "value": "BOX 21688",
+                "value_box": [
+                    333,
+                    601,
+                    502,
+                    621
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 29,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

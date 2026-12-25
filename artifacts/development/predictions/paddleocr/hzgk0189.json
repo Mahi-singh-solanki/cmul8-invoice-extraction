@@ -1,0 +1,36 @@
+{
+    "document_id": "hzgk0189",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "GOODS TOTAL",
+                "label_box": [
+                    607,
+                    1462,
+                    816,
+                    1494
+                ],
+                "value": "85000.00",
+                "value_box": [
+                    1411,
+                    1464,
+                    1513,
+                    1491
+                ],
+                "confidence": 99.85,
+                "page": 1,
+                "label_confidence": 98.81,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 82.6
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

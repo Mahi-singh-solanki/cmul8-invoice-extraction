@@ -1,0 +1,60 @@
+{
+    "document_id": "hzdg0147",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1174,
+                    50,
+                    1502,
+                    101
+                ],
+                "value": "23782",
+                "value_box": [
+                    1174,
+                    50,
+                    1502,
+                    101
+                ],
+                "confidence": 93.48,
+                "page": 1,
+                "label_confidence": 93.48,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.44
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAT",
+                "label_box": [
+                    1307,
+                    562,
+                    1363,
+                    588
+                ],
+                "value": "6040.60",
+                "value_box": [
+                    1261,
+                    809,
+                    1407,
+                    840
+                ],
+                "confidence": 92.35,
+                "page": 1,
+                "label_confidence": 97.54,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.26
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

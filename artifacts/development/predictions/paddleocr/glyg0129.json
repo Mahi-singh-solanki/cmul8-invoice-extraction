@@ -1,0 +1,60 @@
+{
+    "document_id": "glyg0129",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    260,
+                    888,
+                    429,
+                    914
+                ],
+                "value": "1550-1",
+                "value_box": [
+                    452,
+                    884,
+                    559,
+                    916
+                ],
+                "confidence": 99.19,
+                "page": 1,
+                "label_confidence": 93.08,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.09
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    450,
+                    813,
+                    851,
+                    849
+                ],
+                "value": "354C",
+                "value_box": [
+                    450,
+                    813,
+                    851,
+                    849
+                ],
+                "confidence": 98.73,
+                "page": 1,
+                "label_confidence": 98.73,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.11
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

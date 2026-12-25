@@ -1,0 +1,58 @@
+{
+    "document_id": "hpfh0022",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    215,
+                    258,
+                    270,
+                    280
+                ],
+                "value": "Box 7873",
+                "value_box": [
+                    284,
+                    258,
+                    409,
+                    281
+                ],
+                "confidence": 88.5,
+                "page": 1,
+                "label_confidence": 74.0,
+                "block_num": 4,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    536,
+                    1897,
+                    581,
+                    1921
+                ],
+                "value": "ID #95-437 4898",
+                "value_box": [
+                    589,
+                    1897,
+                    805,
+                    1922
+                ],
+                "confidence": 48.33,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 48,
+                "line_num": 1
+            }
+        ]
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "document_id": "nkfy0004",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "AMOUNT DUE",
+                "label_box": [
+                    652,
+                    1098,
+                    1005,
+                    1137
+                ],
+                "value": "3 000 00",
+                "value_box": [
+                    652,
+                    1098,
+                    1005,
+                    1137
+                ],
+                "confidence": 97.48,
+                "page": 1,
+                "label_confidence": 97.48,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.24
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

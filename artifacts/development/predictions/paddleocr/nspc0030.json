@@ -1,0 +1,60 @@
+{
+    "document_id": "nspc0030",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1762,
+                    210,
+                    1930,
+                    233
+                ],
+                "value": "9765-3009",
+                "value_box": [
+                    1947,
+                    179,
+                    2218,
+                    230
+                ],
+                "confidence": 99.86,
+                "page": 1,
+                "label_confidence": 95.45,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.97
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PO #",
+                "label_box": [
+                    1748,
+                    301,
+                    1968,
+                    325
+                ],
+                "value": "83141/1101-5200",
+                "value_box": [
+                    1974,
+                    277,
+                    2420,
+                    328
+                ],
+                "confidence": 99.92,
+                "page": 1,
+                "label_confidence": 89.24,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.8
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

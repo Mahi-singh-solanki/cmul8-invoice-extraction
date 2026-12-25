@@ -1,0 +1,36 @@
+{
+    "document_id": "gnfk0009",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1002,
+                    149,
+                    1185,
+                    183
+                ],
+                "value": "4/29/98",
+                "value_box": [
+                    973,
+                    193,
+                    1087,
+                    240
+                ],
+                "confidence": 96.96,
+                "page": 1,
+                "label_confidence": 99.82,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 93.71
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "document_id": "gmlv0002",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    612,
+                    1346,
+                    800,
+                    1375
+                ],
+                "value": "5606.25",
+                "value_box": [
+                    1084,
+                    1344,
+                    1256,
+                    1375
+                ],
+                "confidence": 99.91,
+                "page": 1,
+                "label_confidence": 99.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 91.69
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

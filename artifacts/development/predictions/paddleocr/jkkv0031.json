@@ -1,0 +1,60 @@
+{
+    "document_id": "jkkv0031",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1066,
+                    117,
+                    1289,
+                    154
+                ],
+                "value": "7/22/96",
+                "value_box": [
+                    1439,
+                    117,
+                    1573,
+                    156
+                ],
+                "confidence": 99.98,
+                "page": 1,
+                "label_confidence": 99.92,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 95.62
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1042,
+                    1780,
+                    1210,
+                    1817
+                ],
+                "value": "534.90",
+                "value_box": [
+                    1498,
+                    1775,
+                    1602,
+                    1815
+                ],
+                "confidence": 99.43,
+                "page": 1,
+                "label_confidence": 99.99,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 90.35
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

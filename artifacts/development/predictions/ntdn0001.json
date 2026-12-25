@@ -1,0 +1,58 @@
+{
+    "document_id": "ntdn0001",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1216,
+                    539,
+                    1329,
+                    552
+                ],
+                "value": "tE97~",
+                "value_box": [
+                    1224,
+                    561,
+                    1312,
+                    586
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 92.5,
+                "block_num": 27,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1058,
+                    539,
+                    1097,
+                    552
+                ],
+                "value": "2/4/77",
+                "value_box": [
+                    1037,
+                    559,
+                    1143,
+                    590
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 88.0,
+                "block_num": 26,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

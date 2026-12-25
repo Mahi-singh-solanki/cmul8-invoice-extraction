@@ -1,0 +1,104 @@
+{
+    "document_id": "htkp0045",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    973,
+                    1029,
+                    1101,
+                    1052
+                ],
+                "value": "#36106",
+                "value_box": [
+                    1125,
+                    1029,
+                    1232,
+                    1052
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 10,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE OF INVOICE",
+                "label_box": [
+                    1310,
+                    1017,
+                    1451,
+                    1029
+                ],
+                "value": "May 23, 1985",
+                "value_box": [
+                    1312,
+                    1029,
+                    1532,
+                    1058
+                ],
+                "confidence": 94.33,
+                "page": 1,
+                "label_confidence": 77.67,
+                "block_num": 8,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "YOUR ORDER NUMBER",
+                "label_box": [
+                    1255,
+                    1303,
+                    1444,
+                    1338
+                ],
+                "value": "84057/1308- 5100",
+                "value_box": [
+                    1259,
+                    1325,
+                    1534,
+                    1367
+                ],
+                "confidence": 87.0,
+                "page": 1,
+                "label_confidence": 72.0,
+                "block_num": 32,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1301,
+                    2021,
+                    1399,
+                    2039
+                ],
+                "value": "7151400177",
+                "value_box": [
+                    1503,
+                    2118,
+                    1683,
+                    2145
+                ],
+                "confidence": 61.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 52,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

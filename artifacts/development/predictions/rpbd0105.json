@@ -1,0 +1,35 @@
+{
+    "document_id": "rpbd0105",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    246,
+                    155,
+                    285,
+                    173
+                ],
+                "value": "BOX 4674 GRAND CENTRAL",
+                "value_box": [
+                    304,
+                    154,
+                    628,
+                    173
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

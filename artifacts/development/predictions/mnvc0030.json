@@ -1,0 +1,147 @@
+{
+    "document_id": "mnvc0030",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1533,
+                    157,
+                    1691,
+                    192
+                ],
+                "value": "No.2 2 7 3 1",
+                "value_box": [
+                    1707,
+                    130,
+                    1970,
+                    193
+                ],
+                "confidence": 89.2,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 2,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1560,
+                    112,
+                    1725,
+                    148
+                ],
+                "value": "No.2 2 4 3 8",
+                "value_box": [
+                    1739,
+                    76,
+                    1997,
+                    149
+                ],
+                "confidence": 91.4,
+                "page": 2,
+                "label_confidence": 96.0,
+                "block_num": 1,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1585,
+                    77,
+                    1747,
+                    111
+                ],
+                "value": "No.2 2 346",
+                "value_box": [
+                    1761,
+                    48,
+                    2029,
+                    111
+                ],
+                "confidence": 95.33,
+                "page": 3,
+                "label_confidence": 96.0,
+                "block_num": 1,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INV",
+                "label_box": [
+                    1643,
+                    1646,
+                    1730,
+                    1676
+                ],
+                "value": "#22116",
+                "value_box": [
+                    1741,
+                    1642,
+                    1880,
+                    1677
+                ],
+                "confidence": 53.0,
+                "page": 3,
+                "label_confidence": 53.0,
+                "block_num": 22,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1589,
+                    428,
+                    1707,
+                    462
+                ],
+                "value": "JUNE 14, 1982",
+                "value_box": [
+                    1831,
+                    466,
+                    2145,
+                    505
+                ],
+                "confidence": 95.67,
+                "page": 3,
+                "label_confidence": 96.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1653,
+                    2412,
+                    1887,
+                    2446
+                ],
+                "value": "$--45.0~98",
+                "value_box": [
+                    1993,
+                    2447,
+                    2220,
+                    2486
+                ],
+                "confidence": 14.0,
+                "page": 3,
+                "label_confidence": 95.0,
+                "block_num": 46,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

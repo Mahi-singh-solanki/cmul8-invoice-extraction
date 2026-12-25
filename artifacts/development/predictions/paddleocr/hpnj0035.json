@@ -1,0 +1,60 @@
+{
+    "document_id": "hpnj0035",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    986,
+                    236,
+                    1134,
+                    274
+                ],
+                "value": "7/25/84",
+                "value_box": [
+                    1173,
+                    310,
+                    1313,
+                    342
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 98.65,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 78.94
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    968,
+                    308,
+                    1119,
+                    333
+                ],
+                "value": "7/25/84",
+                "value_box": [
+                    1173,
+                    310,
+                    1313,
+                    342
+                ],
+                "confidence": 99.97,
+                "page": 1,
+                "label_confidence": 98.52,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.82
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

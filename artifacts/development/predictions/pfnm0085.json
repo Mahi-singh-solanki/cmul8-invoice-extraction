@@ -1,0 +1,146 @@
+{
+    "document_id": "pfnm0085",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1333,
+                    222,
+                    1478,
+                    253
+                ],
+                "value": "| 16779",
+                "value_box": [
+                    1327,
+                    255,
+                    1454,
+                    318
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 72.5,
+                "block_num": 4,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1354,
+                    235,
+                    1474,
+                    252
+                ],
+                "value": "16779",
+                "value_box": [
+                    1363,
+                    297,
+                    1451,
+                    322
+                ],
+                "confidence": 96.0,
+                "page": 2,
+                "label_confidence": 83.0,
+                "block_num": 5,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1160,
+                    230,
+                    1302,
+                    248
+                ],
+                "value": "6/02/98",
+                "value_box": [
+                    1157,
+                    293,
+                    1285,
+                    313
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 81.5,
+                "block_num": 4,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1157,
+                    235,
+                    1299,
+                    253
+                ],
+                "value": "6/02/98",
+                "value_box": [
+                    1153,
+                    297,
+                    1283,
+                    318
+                ],
+                "confidence": 91.0,
+                "page": 2,
+                "label_confidence": 94.0,
+                "block_num": 4,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1182,
+                    714,
+                    1227,
+                    730
+                ],
+                "value": "M4",
+                "value_box": [
+                    1032,
+                    808,
+                    1052,
+                    832
+                ],
+                "confidence": 34.0,
+                "page": 2,
+                "label_confidence": 78.0,
+                "block_num": 29,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1197,
+                    714,
+                    1260,
+                    735
+                ],
+                "value": "21, UNIT PRICE \"9",
+                "value_box": [
+                    1401,
+                    815,
+                    1564,
+                    835
+                ],
+                "confidence": 25.75,
+                "page": 3,
+                "label_confidence": 79.0,
+                "block_num": 36,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

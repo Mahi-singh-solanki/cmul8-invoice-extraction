@@ -1,0 +1,125 @@
+{
+    "document_id": "fklk0189",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    874,
+                    160,
+                    981,
+                    172
+                ],
+                "value": "NPC/034",
+                "value_box": [
+                    879,
+                    186,
+                    961,
+                    203
+                ],
+                "confidence": 59.0,
+                "page": 1,
+                "label_confidence": 83.0,
+                "block_num": 7,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    875,
+                    216,
+                    956,
+                    229
+                ],
+                "value": "25/07/2000",
+                "value_box": [
+                    882,
+                    240,
+                    997,
+                    257
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 83.0,
+                "block_num": 13,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1392,
+                    841,
+                    1424,
+                    870
+                ],
+                "value": "Guba (m3)",
+                "value_box": [
+                    1433,
+                    841,
+                    1500,
+                    870
+                ],
+                "confidence": 81.0,
+                "page": 1,
+                "label_confidence": 89.0,
+                "block_num": 69,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    1205,
+                    965,
+                    1238,
+                    978
+                ],
+                "value": "7280000",
+                "value_box": [
+                    1232,
+                    996,
+                    1323,
+                    1014
+                ],
+                "confidence": 10.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 77,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    580,
+                    1254,
+                    639,
+                    1271
+                ],
+                "value": "COMMODITY CODE: 24022090",
+                "value_box": [
+                    581,
+                    1283,
+                    854,
+                    1300
+                ],
+                "confidence": 95.67,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 100,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

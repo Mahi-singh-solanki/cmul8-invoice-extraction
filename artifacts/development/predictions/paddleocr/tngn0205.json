@@ -1,0 +1,60 @@
+{
+    "document_id": "tngn0205",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    868,
+                    764,
+                    1062,
+                    799
+                ],
+                "value": "MJA/729630/",
+                "value_box": [
+                    1073,
+                    766,
+                    1256,
+                    795
+                ],
+                "confidence": 92.83,
+                "page": 1,
+                "label_confidence": 95.27,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.53
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL COST",
+                "label_box": [
+                    336,
+                    1692,
+                    498,
+                    1718
+                ],
+                "value": "162.00",
+                "value_box": [
+                    1050,
+                    1690,
+                    1151,
+                    1716
+                ],
+                "confidence": 98.22,
+                "page": 1,
+                "label_confidence": 95.64,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 81.83
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "document_id": "kllh0042",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NUMBER",
+                "label_box": [
+                    1626,
+                    91,
+                    1872,
+                    125
+                ],
+                "value": "F1651355",
+                "value_box": [
+                    1691,
+                    162,
+                    1886,
+                    199
+                ],
+                "confidence": 99.82,
+                "page": 1,
+                "label_confidence": 88.97,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 96.83
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    205,
+                    87,
+                    444,
+                    132
+                ],
+                "value": "1/11/91",
+                "value_box": [
+                    260,
+                    162,
+                    427,
+                    199
+                ],
+                "confidence": 99.54,
+                "page": 1,
+                "label_confidence": 99.9,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 98.99
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

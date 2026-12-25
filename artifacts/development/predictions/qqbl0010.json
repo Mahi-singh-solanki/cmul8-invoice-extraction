@@ -1,0 +1,35 @@
+{
+    "document_id": "qqbl0010",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    1140,
+                    630,
+                    1178,
+                    644
+                ],
+                "value": "Richmond, Ko 23260",
+                "value_box": [
+                    1142,
+                    626,
+                    1331,
+                    671
+                ],
+                "confidence": 79.67,
+                "page": 1,
+                "label_confidence": 0.0,
+                "block_num": 15,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

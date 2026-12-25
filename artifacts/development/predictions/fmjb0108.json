@@ -1,0 +1,123 @@
+{
+    "document_id": "fmjb0108",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "CUSTOMER PO NUMBER",
+                "label_box": [
+                    430,
+                    600,
+                    731,
+                    619
+                ],
+                "value": "30052 \\",
+                "value_box": [
+                    427,
+                    635,
+                    567,
+                    692
+                ],
+                "confidence": 56.0,
+                "page": 1,
+                "label_confidence": 94.67,
+                "block_num": 26,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    482,
+                    147,
+                    754,
+                    167
+                ],
+                "value": "3e@52",
+                "value_box": [
+                    778,
+                    148,
+                    855,
+                    167
+                ],
+                "confidence": 27.0,
+                "page": 5,
+                "label_confidence": 94.0,
+                "block_num": 5,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    370,
+                    368,
+                    436,
+                    388
+                ],
+                "value": "420 ENGLISH STREET",
+                "value_box": [
+                    370,
+                    399,
+                    705,
+                    420
+                ],
+                "confidence": 94.67,
+                "page": 1,
+                "label_confidence": 5.0,
+                "block_num": 17,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    364,
+                    446,
+                    416,
+                    465
+                ],
+                "value": "420 ENGLISH",
+                "value_box": [
+                    365,
+                    477,
+                    566,
+                    497
+                ],
+                "confidence": 64.5,
+                "page": 3,
+                "label_confidence": 36.0,
+                "block_num": 28,
+                "line_num": 1
+            },
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    363,
+                    433,
+                    415,
+                    453
+                ],
+                "value": "420 ENGLICH STREET",
+                "value_box": [
+                    363,
+                    463,
+                    698,
+                    484
+                ],
+                "confidence": 64.0,
+                "page": 4,
+                "label_confidence": 57.0,
+                "block_num": 20,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "document_id": "qljn0026",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1140,
+                    706,
+                    1270,
+                    734
+                ],
+                "value": "NET 30 DAYS",
+                "value_box": [
+                    1144,
+                    760,
+                    1349,
+                    788
+                ],
+                "confidence": 95.33,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 28,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    955,
+                    887,
+                    1009,
+                    914
+                ],
+                "value": "1OPM",
+                "value_box": [
+                    786,
+                    921,
+                    861,
+                    949
+                ],
+                "confidence": 71.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 31,
+                "line_num": 1
+            }
+        ]
+    }
+}

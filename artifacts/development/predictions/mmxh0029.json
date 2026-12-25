@@ -1,0 +1,35 @@
+{
+    "document_id": "mmxh0029",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    2043,
+                    407,
+                    2233,
+                    441
+                ],
+                "value": "61344",
+                "value_box": [
+                    1927,
+                    501,
+                    2062,
+                    534
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 14,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

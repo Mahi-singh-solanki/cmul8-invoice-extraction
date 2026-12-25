@@ -1,0 +1,80 @@
+{
+    "document_id": "tkff0071",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "INVOICE DATE",
+                "label_box": [
+                    1291,
+                    979,
+                    1388,
+                    996
+                ],
+                "value": "deduct 2%",
+                "value_box": [
+                    1399,
+                    980,
+                    1485,
+                    996
+                ],
+                "confidence": 92.0,
+                "page": 1,
+                "label_confidence": 91.5,
+                "block_num": 92,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1234,
+                    603,
+                    1343,
+                    617
+                ],
+                "value": "S6A980.90",
+                "value_box": [
+                    955,
+                    643,
+                    1051,
+                    659
+                ],
+                "confidence": 0.0,
+                "page": 1,
+                "label_confidence": 86.5,
+                "block_num": 58,
+                "line_num": 1
+            },
+            {
+                "field": "amount_due",
+                "detected_label": "TOTAL DUE",
+                "label_box": [
+                    1325,
+                    916,
+                    1403,
+                    933
+                ],
+                "value": "payment made within 10",
+                "value_box": [
+                    1295,
+                    959,
+                    1486,
+                    977
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 74.5,
+                "block_num": 87,
+                "line_num": 1
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

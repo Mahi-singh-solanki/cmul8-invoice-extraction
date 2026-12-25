@@ -6,8 +6,11 @@ readme = "README.md"
 authors = [
     { name = "Mahi", email = "mahipalsinghapsit0@gmail.com" }
 ]
-requires-python = ">=3.13"
-dependencies = []
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "paddleocr==2.10.0",
+    "paddlepaddle==2.6.2",
+]
 
 [project.scripts]
 cmul8-invoice-extraction = "cmul8_invoice_extraction:main"

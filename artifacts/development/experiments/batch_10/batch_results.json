@@ -1,0 +1,1146 @@
+[
+    {
+        "document_id": "kllh0042",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_date",
+                "ground_truth": "1/11/91"
+            },
+            {
+                "field": "Invoice_number",
+                "ground_truth": "F1651355"
+            },
+            {
+                "field": "due_date",
+                "ground_truth": "1/26/91"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "$8.88"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "sao Funan we\n\nORIGINAL INVOICE\n\nrave\n\ni UF\n\nTE IN TNVOICE FoR\n\nese\n\nZe\n\n=\n\n=\n\nN' | “ENVOICE NUMBER |\n\n| “INVOICE NUMBER\n\nine\n\nEBBE\n\nNERERE\n\nPani | suerine | |\n\nOTRER CORRESPONDENCE TO\n\nsit to: TOBACCO INSTITUTE\n\nN15\n\nP.O. BOK 8 662,SEATTLE,\n\nPHONE 1-800~722-'\n\nIN WASHIN\n\nSTE 202\n\n=u\n\npheAd<,\n\n22 N CARROLL ST\n\nMADISON\n\nWI\n\n53703\n\ng 0%\n\nsen 3\n\nAIRBILL NUMBER\n\nCUSTOMER NUMBER\n\nCUSTONER NUNBER\n\n§:\n\n‘LD\n\nREC AT\n\nCHG\n\nCHARGES\n\nat\n\n# PCS\n\nTYPE\n\nORIGIN / DEST\n\nSENDER\n\nRECEIVER\n\nSHIP DATE\n\nWEIGHT\n\nYOU OWE AS\n\nSENT BY\n\nCHG WGT\n\nDESCRIPTION\n\nREFERENCE NUMBER\n\nATTENTION\n\nSCALE #\n\n=\n\nES nS TOE URES ONEROUS 0 SUE\n\n373081435\n\n31870414 N15\n\nsb\n\nEXP\n\n8.50\n\nOTH\n\n38\n\nNSN / NKE\n\nTOBACCO INSTITUTE\n\nATINSKY, KAHN, SICULA, &\n\n2/03/91\n\nSTE 202\n\nGERNAINA BLDG\n\nLX\n\nSENDER\n\n22 N CARROLL ST\n\n135 W WELLS STE 604\n\nUNK\n\nMADISON\n\nMILWAUKEE\n\n439\n\nWI 53703\n\nWI 53203\n\nNONE\n\nPAUL SICULA 414 271 8100\n\nNOHE\n\nADDITIONAL SHIPNENT INFORMATION:\n\nOTH-FUEL SURCHARGE 4.5% APPLIED\n\n$8.88\n\nTOTAL\n\n58\n\nBit\n\nwe\n\ni\n\n_\n\nsh\n\n1\n\ngle\n\n~\"\n\nv1\n\nie\n\n[\n\n\\sf\n\nia\n\n|\n\niA\n\na\n\npat\n\n‘iy\n\nacs\n\n4 git\n\nea neo ect\n\n—-\n\nwast\n\nween\n\nCHG TYPE: EXPSFREIGHT CHARGE, DLV=DELIVERY, PKUSPICKUP, INSSINSURANCE, DCV=DECLARED VALUE, CDF=COD FEE, SAT=SATURDAY DELIVERY\n\nAIRBORNE\n\nWGT cone ao DINENSTONAL WEIGHT, R=REHEIGHED, LX=LETTER\n\nSCAC ~\n\nFED i. De tO. 91-0857463\n\nTHANK YOU FOR SHIPPING WITH AIRBORNE EXPRESS\n\n1712791\n\neuosss6\n\n0018927\n\nene eee one\n\n=\n\n--\n\n—\n\nwee tee\n\ntee ree oe\n\n—\n\nny\n\nim eon\n\nTI4418-1468\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "1/11/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "F1651355",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "1/26/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$8.88",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "SEE WWOIES Bos uk BEES ORIGINAL INVOICE it rAGE it UF 4\n1/11/91 31870414 ES F1651355 1/26/91\nSEND OTHER CORRESPONDENCE To eee\nsui to: TOBACCO INSTITUTE N15 rote. T-oot-ras ape We es CESIOTAL =\nSTE 202 IN me A SES5-6605 5B BA ;\nMADISON WI 53703 N30 499\\\n3 i\nAIRBILL NUMBER | CUSTOMER NUMBER CUSTONER NUMBER GS 5: PREC AT | CHG CHARGES TOTAL AMOUNT\nORIGIN / DEST SENDER RECEIVER # PCS TYPE\nSHIP DATE WEIGHT .\nYOU QWE AS SENT BY CHG WGT\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "1/11/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "F1651355",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "1/26/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$8.88",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "com sauce or ORIGINAL INVOICE\n\nTHE INVOICE For your\n| “INVOICE DATE | CUSTOHER NUMBER fAL AIRBILLS\n\n1/11/91 31870414 Ta\n\nsito: TOBACCO INSTITUTE N15 .0.20K 66 Seats\nSTE 202 IN WASHINGEQ ia < eens\n22 N CARROLL ST\nMADISON WE 53703 499\\\n\nAIRBILL NUMBER | CUSTOMER NUMBER CUSTONER NUMBER GS AS Re CHG = CHARGES || TOTAL AMOUNT\n\nORIGIN / DEST SENDER RECEIVER\nSHIP DATE\nYOU QWE AS SENT BY\n\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "1/11/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "F1651355",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "1/26/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$8.88",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "rempiun we\n\nrave\n\ni UF\n\nTHE INVOICE For your\n\nORIGINAL INVOICE\n\nese\n\n=\n\n| “ENVOICE NUMBER |\n\nEMBE\n\nPani | suerine | |\n\nta\n\nOTRER CORRESPONDENCE TO\n\nee\n\nsit to: TOBACCO INSTITUTE\n\nN15\n\nPHONE 1-800~722-'\n\nP.O. BOK 8 662,SEATTLE,\n\nSTE 202\n\nIN WASHIN\n\nce\n\npheAd<,\n\n22 N CARROLL ST\n\nMADISON\n\nWI\n\n53703\n\n0n'\n\ngust\n\ncn &\n\n‘Li\n\nAIRBILL NUMBER\n\nCUSTOMER NUMBER\n\nCUSTONER NUNBER\n\n§:\n\nREC AT\n\nCHG\n\nCHARGES\n\nTOTAL AMOUNT\n\nORIGIN / DEST\n\nSENDER\n\nRECEIVER\n\nat\n\n# PCS\n\nTYPE\n\nSHIP DATE\n\nWEIGHT\n\nYOU QWE AS\n\nSENT BY\n\nCHG WGT\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "1/11/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "F1651355",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "1/26/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$8.88",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "ffcy0002",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_number",
+                "ground_truth": "17795"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "12/16/88"
+            },
+            {
+                "field": "Purchase_order",
+                "ground_truth": "M10874-M-193"
+            },
+            {
+                "field": "amount_due",
+                "ground_truth": "$15,726.56"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "Te a\n\n=e rmry\n\nj\n\npas\n\nMacNAUGHTON LITHOGRAPH COMPANY, INC.585 Winsor Drive, Secaucus, N.J. 07096-2399\n\nTal, {201} 866-8800 N.Y. (242) 279-0220\n\nwh”\n\nie\n\nINVOICE.NUMBER\n\n17795\n\nTO\n\na sane.\n\n—-\n\n(rere te «a see antine\n\npectic hie eens Ath ett\n\nmevecboe te ee\n\nDATE “ier 16/88\n\nat en\n\n_AMERTCAN TOBACCO CO\n\n—JOB-NUMBER\n\n“* 000\n\n,. GENERAL ACCT OFF\n\n“PG BOX 1100\n\nate\n\n—~----YOUR-ORDER NUMBER _ML0874-H-193\n\nCHESTER s VIRGINIA . 33831\n\nAtini.\n\na\n\nnw oe\n\n~TERMS.\n\nNET “10\n\nTITLE\n\nTAREYTON \"TALK “TAREYTON\"\n\nQUTDDOR,. POSTER\n\na\n\nPRINT CODE\n\nQUANTITY\n\nDESCRIPTION\n\nUNIT\n\nTOTAL\n\n1650\n\nKING SIZE BUS\n\nnie\n\n$2080\n\n$14,982.00\n\n82\n\nOVERRUN\n\neer\n\n“\n\n744,56\n\ne\n\n—_\n\nRECEIVED\n\nDEC # > 1988 |\n\nnt\n\nTOTAL. DUE\n\n$15,726.56\n\nORIGINAL\n\na\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "17795",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12/16/88",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "M10874-M-193",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$15,726.56",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "th, / Fo MacNAUGHTON LITHOGRAPH COMPANY. INC. 585 Winsor Drive, Secaucus, N.J. 07096-2398\n; e ‘ t aa . Tal, (201} 866-8800 N.Y. (212) 278-0220\nwe cece ee ster ram a ame a NVOICE.NUMBER 17795\na AMERICAN Topacco Go coset eens CL sop\n-, GENERAL, ACCT OFFICE 27 ; ;\n. op 71 BMY 4AhM uae . - se ee Mae Pa ne err atte et ree eee ele et ee ee ne tp meg ae\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "17795",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12/16/88",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "M10874-M-193",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$15,726.56",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "Pe\n\nba\n/ Be MacNAUGHTON LITHOGRAPH COMPANY. INC. 585 Winsor Drive, Secaucus, N.J. 07096-2398\n: a Teal, {201} 866-8800 N.Y. (212) 279-0220\n\nwh eat:\n~ INVOICE. NUMBER 17795\n—ANERICAN TOBACCO (Co ee Nie A B80\"\n\nGENERAL ACCT OFFICE\n\nhm min aan\n\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "17795",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12/16/88",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "M10874-M-193",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$15,726.56",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "——\n\nmz\n\ni\n\nBe\n\nMacNAUGHTON LITHOGRAPH COMPANY. INC. 585 Winsor Drive, Secaucus, N.J. 07096-2393\n\nTal, (201} 866-8800 N.Y. (212) 278-0220\n\nA.”\n\nry\n\n1 NVOICE NUMBER\n\n£7795\n\na\n\nay See we need\n\nTBATE “ia716/68\n\neo\n\n__CAMER IOAN ToeACcE Co\n\n—“i08 NUMBER —\n\nYeas, * Baby\" ¢\n\n-(—\n\neon pny tan\n\nGENERAL ACCT OFFICE\n\nSee mer'x 4s ‘2 ma\n\ntt eee\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "17795",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12/16/88",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "M10874-M-193",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$15,726.56",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "lkxd0060",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_date",
+                "ground_truth": "4/10/2000"
+            },
+            {
+                "field": "Invoice_number",
+                "ground_truth": "2750"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "$2,000.00"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "WH,\n\nInvoice\n\n—\n\nATE\n\nINVOICE #\n\n@\n\n=\n\n2750\n\nTREE\n\nL 4/10/2000\n\nPRODUCTIONS\n\nTEL 212 397 53809\n\nFAX 212 397 58357\n\na\n\nve\n\n—\n\nGCI ADVERSTISING\n\nOUR JOB #2889\n\n92 GRANDVIEW AVE.\n\nATTN: RUSS TILLMAN\n\nGREAT NECK NY 11020\n\nPHILIP MORRIS USA/YSP\n\n\"BROTHERS\" TV:60\n\na\n\net tt A\n\ni nt er\n\nDESCRIPTION\n\na\n\n_ AMOUNT\n\n=\n\n|Philip Morris USA/YSP \"Brothers\"\n\nT¥:69\n\n@.. & Bdit :60 Spot\n\n2,000.00\n\nSales Tax\n\n0.00\n\nLo\n\n=\n\n—\n\neas\n\n_\n\ne —_\n\nnn\n\nTotal\n\nPLEASE MAKE CHECK PAYABLE TO\n\n$2,000.00\n\n—~—.\n\nTHREE TREE PRODUTIONS, INC.\n\nED. # 11-3190084\n\nponerse cee\n\n~-\n\n—.\n\narneseinnn =\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/10/2000",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "2750",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2,000.00",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "E43 Invoice\nQe DATE. nee]\nTHREE TREE - [ 4/10/2000 7 2750\nPRODUCTIONS\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/10/2000",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "2750",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "E 3 Invoice\n@ ( DATE. | INVOICES |\n| 4/10/2000 2750\n\nia\n\nFa\n\nDUCTIONS\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/10/2000",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "2750",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "HF\n\n&\n\n3\n\nInvoice\n\n.\n\nFs\n\n(\n\nDUCT|\n\nTh\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/10/2000",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "2750",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2,000.00",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "smmk0117",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Purchase_order",
+                "ground_truth": "P072138"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "03-14-91"
+            },
+            {
+                "field": "Invoice_number",
+                "ground_truth": "330589"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "$949.50"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": ", ae\n\n_@OUNT =~\n\nCREDIT\n\nValves\n\n°\n\neco\n\n.\n\nMEMORANDUM.\n\naunt Wid\n\ne\n\ne\n\ne\n\neo\n\ne\n\ne\n\ne\n\ne\n\ne\n\ndo dex 75114\n\n°\n\neoene\n\no Daicage, IL 6673 USA\n\na\n\nlapdh\n\nTet (612) 941-5560\n\nch&\n\nei\n\nad\n\nCREDIT MEMO #\n\n16655\n\nen\n\n_—-~\n\nCUSTOMER P.O.\n\nINVOICE DATE\n\nINVOICE #\n\nHOUSE ORDER #\n\n“DATE\n\nP072138\n\n03-14-91\n\n330589\n\n186812\n\n05-07-91\n\nDIV 01\n\nPHILIP MORRIS INC.\n\nINVOICED\n\nP.O. BOX 26603\n\nTO\n\nRICHMOND,\n\nVA\n\n23261\n\nATTN: ACCOUNTS PAYABLE\n\nBILL TO #\n\n50225-00\n\nTAM\n\nQUANTITY\n\nDESCRIT\n\naa\n\nAMOUNT\n\nOust PRICE\n\nPRODUCT RETURN\n\n74\n\n1151DP5E22M1B1\n\n‘\n\n$949.50\n\n$949.50\n\npin\n\n?\n\nose\n\n=\n\na“\n\ncf\n\nyet\n\nbP\n\nSERIAL NUMBERS:\n\n1370020\n\nSUB TOTAL\n\n$949.50\n\nLESS RESTOCKING\n\nFREIGHT\n\nTAX\n\nOTHER\n\n4022\n\nTOTAL CREDIT\n\n203039,\n\n9.50\n\n=<<sSSas\n\nForm No. 62862, Rev. 8\n\nmen nw re eee ge eNOS TORS!\n\no\n\n“4\n",
+                "field_results": [
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "P072138",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "03-14-91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "330589",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$949.50",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "at lias\nAMOUNT CREDIT\n, a MEMORANDUM.\n",
+                "field_results": [
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "P072138",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "03-14-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "330589",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$949.50",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "Tel (612) 941-5560\n\nCREDIT\nMEMORANDUM.\n",
+                "field_results": [
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "P072138",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "03-14-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "330589",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$949.50",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "fe\n\n_«OUNT\n\nCREDIT\n\nMEMORANDUM.\n\ndo bes 76114\n\n1 66673 USA\n\nt inc.\n\nTel (612) 941-5560\n\nCh\n\neste )\n\ndp\n",
+                "field_results": [
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "P072138",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "03-14-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "330589",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$949.50",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "jjly0035",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_number",
+                "ground_truth": "PM-2153"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "4/1/91"
+            },
+            {
+                "field": "amount_due",
+                "ground_truth": "$17,000.00"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "ie\n\nhenubiinntatann es = =\n\nae\n\nasia RR gai Tit\n\n‘nach es RL aa ORR A gaa SETA\n\n—\n\nSAN DIEGO\n\nNet\n\nINVOICE\n\nSAN DIEGO PA\\DR\n\nfF\"\n\n.)\n\ni\n\nINVOICE #: PM~2153\n\nACCOUNTING EIT.\n\nP.O. BOX 200\n\nBASEBALL. CLUB\n\nDATE.\n\n4/1/91\n\nSAN DIEGO, C.\n\n112\n\nio\n\nJayne Mullen-Sampson\n\nPhilip Morris USA\n\n120 Park Avenue\n\nNew York, NY 10017\n\nL\n\nCugtomer #M-1546\n\n-\n\nMARLBORO\n\nDATE\n\nDESCRIPTION\n\nCHARGES\n\nCREDITS\n\nBALANCE DUE\n\nc\n\n4/1/91\n\n1991 PADRES MAGAZINE ad\n\n$20,000.00\n\nCommission\n\n3,000.00\n\nTotal Due\n\n$17,000.00\n\nee 04 fis/ qJ\n\nCOMMENTS:\n\nzs\n\netd\n\na\n\npak\n\naes\n\nByrne,\n\noe\n\n=\n\nee\n\npanial\n\naE\n\nthe\n\nti\n\nsie\n\n£3\n\nBy\n\nfH\n\nao)\n\nAES\n\neS\n\nat\n\nBS\n\nee\n\naoe\n\none\n\nKR\n\nro\n\nKa\n\nge\n\not\n\nae\n\nPoy\n\nay.\n\nwe\n\nney\n\nmy\n\nbe\n\nPte\n\nog\n\nmal\n\nJee\n\nay\n\nme\n\nee\n\n£a\n\nEge\n\n=\n\nExot\n\nae\n\nfe\n\npe)\n\nSt\n\npas\n\nEs\n\nPee\n\n= FS\n\nyet\n\nay\n\nSi\n\nmater\n\nax\n\nead\n\nyaar\n\nee\n\nree\n\nLes\n\nee\n\nKy\n\nae\n\nos\n\nae\n\nears\n\nwe\n\net\n\npe\n\nHY\n\noe\n\nee,\n\nBb\n\naoe\n\n&\n\naes\n\nae\n\nat\n\naes\n\nfete:\n\nTaeee\n\nSURGEON GENERAL'S WARNING: Smoking\n\nCauses Lung Cancer, Heart Disease,\n\nEmphysema, And May Complicate Pregnancy.\n\nvy\n\nRees\n\neee?\n\nax\n\nBe\n\nBie\n\nas\n\nos\n\nare\n\na:\n\nKee\n\ngt\n\nae:\n\nia en BE\n\nas\n\nSeek\n\nSure:\n\nSip ess\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PM-2153",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/1/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$17,000.00",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "aoe 1 | SAN DIEGO Jee igfetae INVOICE |\n“SAN DIEGO PADRES PP as)\nf ACCOUNTING betr. Sa RE sw - INVOICE it tial\n=| P.O. BOX 2000, | EE BASEBALLCLUB TE\n| SAN DIEGO, CAS2112 Ss | .\nie : Jayne Mullen-Sampson wo . ; - ;\nui. -Philip Morris USA : .\nay 120 Park Avenue : - :\nNew York, NY 10017 ; .\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PM-2153",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/1/91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$17,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "yh q\nSAN DIEGO PADRES\nACCOUNTING EIT.\n\nP.O. BOX 2000) |\n\n_ SAN DIEGO, CA+2112\n\nJayne Mullen-Sampson\n‘Philip Morris USA\n120 Park Avenue\n\nNew York, NY 10017\n\nicanG Kates. + adc Se RRB\n\nINVOICE\n\nINVOICE #: PM-2153. .\n\nDATE: 4/1/91\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PM-2153",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/1/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$17,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "See\n\nsi\n\nmani acnnatinde RR\n\nee aT\n\ni\n\nicanG Kates. + adc Se RRB\n\nhewtnutiinenianeens\n\n—\n\n—\n\nINVOICE\n\nSAN DIEGO P.\n\nSAN DIESQ\n\nACCOUNTING\n\nDEI\n\ni\n\nINVOICE #: PM-2153\n\nP.O, BOX 2000)\n\nDATE:\n\n4/1/91\n\nBASEBALL CLUB\n\nSAN DIEGO, CA-32112\n\nJayne Mullen-Sampson\n\nPhilip Morris USA\n\n120 Park Avenue\n\nNew York, NY 10017\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PM-2153",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "4/1/91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "amount_due",
+                        "ground_truth": "$17,000.00",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "pnnp0115",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_date",
+                "ground_truth": "07/01/85"
+            },
+            {
+                "field": "Invoice_number",
+                "ground_truth": "1123"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "$2244.90"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "ren\n\nREMITTANCE COPY\n\n6833 &\n\nwoe\n\na\n\none\n\nGUILFORD LABORATORIES, INC\n\n\"|\n\nDATE\n\n07/01/85\n\nPIEDMONT RESEARCH LABORATORIES\n\nINVOICE NO.\n\nP.O. BOX 9755\n\n1123\n\nGREENSBORO, NORTH CAROLINA 27408\n\nc\n\n~\n\nRILLARD RESEARCH CENTER\n\nSOLD\n\n420 ENGLISH STREET\n\nSHIPPED\n\nGREENSBORO\n\nNC 27405\n\nLO ATTN MR. NEIL THAGGARD\n\n~\n\n-\n\nKINDLY RETURN YELLOW COPY WITH YOUR REMITTANCE\n\nDESCRIPTION\n\nCR SOD oes SMOKED 10,000/$1750.00\n\n2244.90\n\nDes, D2&\n\nTOTAL NET 30\n\n\\\n\n1A\n\nVeti-L 3\n\nit\n\n‘7. -“4e-\n\n“dsao\n\n+. AUS\n\nee\n\nMerch cn\n\nalt ag ona\n\nSRN\n\n®\n\nluction of the artic!\n\ncovered by this Invoice, it has fully com,\n\nthe provisions of the Falr Labor Standards Act at 1038, se amended.”\n\n“Seller represents that with respect to the\n\nAFINANCE C\n\nRGE OF 114% PER MONTH ‘EQUAL TO 18% PER ANNUM IS CHAR\n\nD 10! ALL ACCOUNTS wx DAYS | PAST DUE.\n\n“\n\n“\n\n—\n\n+\n\nvELEESOS\n\n+4\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "07/01/85",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1123",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2244.90",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "| xe oe REMITTANCE COPY =~ (59 Foy RI emcees | ; 8\n\\ ot GUILFORD LABORATORIES, INC. — pS Og\n| DATE: 07/o1/a -- PIEDMONT RESEARCH LABORATORIES » os\nINVOICE NO. 1123 P.O. BOX 9759 eo z\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "07/01/85",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1123",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2244.90",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "eer\n\nee REMITTANCE COPY 2c 9 RAD RR ee nna\n\n| a GUILFORD LABORATORIES, INC.\nDATE: 07/01/e5 PIEDMONT RESEARCH LABORATORIES -\n\n; INVOICE NO. 1123 P.O. BOX 9755\ni )\n\nCDOCCRICOMDMN AIMOTLI CADMALINA DIANA\n\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "07/01/85",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1123",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2244.90",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "ots\n\n\"\n\n*\n\n=\n\nwee,\n\nee nee te\n\noie\n\ni\n\n~\n\n“REMITTANCE COPY\n\nGUILFORD LABORATORIES, INC.\n\nPIEDMONT RESEARCH LABORATORIES |\n\nDATE:\n\n07/01/85\n\nINVOICE NO.\n\n1123\n\nCDOCCRICOMDMN AIMOTLI CADMALINA DIANA\n\nP.O. BOX 9735\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "07/01/85",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1123",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$2244.90",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "fzng0129",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_date",
+                "ground_truth": "September 24, 1982"
+            },
+            {
+                "field": "Purchase_order",
+                "ground_truth": "#166C"
+            },
+            {
+                "field": "Invoice_number",
+                "ground_truth": "1414-9"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "$1,610.00"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "a\n\n-\n\n“ e\n\nBORRISTON\n\nLABORATORIES, INC.\n\nBorriston Laboratories, Inc.\n\n1.\n\n5050 Beech Place\n\nTNA\n\nTemple Hills, Maryland 20748\n\n“4\n\nTelephone: 301-899-3536\n\nTelex 248838\n\nwkkkek INVOICE * * * *\n\n8/0 BIT vd\n\n@ fag W502\n\nB05\n\n4\n\nBIT\n\nSeptember 24, 1982\n\n'\n\n.\n\nok fs\n\n(S\n\nJor AT-PrE ©\n\n“\n\nLORILLARD, INC.\n\nDept\n\n4590 Det aes 4\n\n420 English Street\n\ntll\n\nGreensboro, N.C. 27405\n\ngeet\n\nBohuie 46022\n\nAttention: Dr. Harry Minnemeyer\n\nREFERENCE:\n\n. 0. #166C\n\nBd\n\nBLI REFERENCE:\n\nSandan\n\nt\n\nae\n\nInvoice No.:\n\n1414-9\n\nOry\n\nDESCRIPTION\n\n590\n\nAMOUNT\n\nDept\n\nStatistical Re-evaluation of\n\n$1,610.00\n\ney\n\ngil\n\nCardiovascular _Respirat\n\nB-10\\ B-\n\nBrkenw 230.2\n\nB-7\n\n-9\n\n-65 and”\n\nB-1p)\n\naE\n\n. “735\n\n30.00 per Ccompoun\n\nep\n\nREMITTANCE ADDRESS:\n\n© Pag 230. 673\n\nBorriston Laboratories, Inc.\n\nDYNAMAC BUILDING\n\n11140 Rockville Pike\n\n°\n\nPs\n\nRockville, Md. 20852\n\nAceT. YI\n\n*\n\nAttn:\n\nB. Belford\n\nAccounting\n\n* * * * INVOICE * * * *\n\neset\n\nA Subsidiary of Dynamac Intemational, Inc.\n\nom\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "September 24, 1982",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "#166C",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1414-9",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$1,610.00",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "BORRISTON oe me\nLABORATORIES, INC. : , ae\n\n‘ Borriston Laboratories, Inc. any\n5050 Beech Place . covag\nTemple Hilis, Marytand 20748 ae if -\n. Telephone: 301-899-3536 ‘ “4\nTelex: 248838 : toe\n: * * & * INVOICE * * * * Saal\n0 1k\nLAP #.. T/50 2 go BIT et\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "September 24, 1982",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "#166C",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1414-9",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$1,610.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "BORRISTON\n\nLABORATORIES, INC.\n\nBorriston Laboratories, Inc.\n5050 Beech Place\nTemple Hilis, Marytand 20748\n\nTelephone: 301-899-3536\nTelex 248838\n* * * * INVOICE * * * *\n\nLD) #.. 1/50 2 aro BIT ¢\n\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "September 24, 1982",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "#166C",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1414-9",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$1,610.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "“8\n\n”\n\na\n\nrery\n\nDORRISTON\n\nLABORATORIES, INC.\n\nBorriston Laboratories, Inc.\n\n5050 Beech Place\n\nBae 3\n\nTemple Hilis, Marytand 20748\n\naw\n\nTelephone: 301-899-3536\n\nav\n\nTelex 248838\n\nkkEkK* INVOICE * * * *\n\nLD 8... [1/50 2 = ayo BIT «\n\nit\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "September 24, 1982",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Purchase_order",
+                        "ground_truth": "#166C",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "1414-9",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "$1,610.00",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "tgmf0040",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_number",
+                "ground_truth": "019114"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "01/31/82"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "70.00"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "=\n\n“\n\nca\n\nORIGINAL INVOICE.\n\nMANNING, SELVAGE & LEE, INC.\n\nACCOUNTING DEPARTMENT\n\n99 PARK AVENUE, NEW YORK, N.Y. 10016\n\n(212) 599-6900\n\nI THE TOBACCO INSTITUTE\n\n2601 FLOWERS ROAD, SOUTH\n\nINVOICE No-o1g144\n\nSUITE 160\n\nATLANTA\n\nGA 30041\n\nATTN: JOHN R. BANKHEAD\n\nINVOICE DATE: 01/31/82\n\nDESCRIPTION\n\n| AMOUNT\n\n6628 —\n\nTV NEWS MONITOR TAPES\n\n45. 00\n\n7120\n\nCENTRAL DELIVERY\n\n5. 00\n\nce ekameeemetoons Ianmtanmntonndametonnkeratentekanted\n\n70. GO\n\nSUBTOTAL\n\nne ee Cmts cee On ea oe Akay a ames soma aan\n\nTOTAL\n\n70. 90\n\n| INVOICE TOTAL:\n\n70. 00\n\nSRS SSS\n\nee\n\nPeas |\n\nann?\n\n3\n\nsD ta\n\nBi\n\n=\n\nRECHIVED\n\nVe!\n\nyet\n\ne\n\nGi\n\nFEB.2\n\n1982\n\nMb\n\nCCOUNTING\n\nTERMS: NET - 10 DAYS FROM RECEIPT OF INVOICE\n\n1750 Pennsylvania Ave., N.W.\n\n333 No. Michigan Ave.\n\n228 Peachtree St, N.E., Suite 1600\n\n1821 Wilshire Blvd.\n\nWashington, D.C, 20006\n\nAtfanta, Georgia 30303\n\nChteage, ilinois 606C1\n\nSanta Monica, CA, 90403\n\nThe Landmark Bldg.\n\n251 Post Street\n\nAtamo Plaza\n\nSan Francisco, CA. 94109\n\nSan Antonio, Texas 78205\n\nuy\n\n—_——\n\nee ee ee ee\n\nme ee ee\n\n—— +\n\nsee\n\nenor\n\nx\n\n7139882719\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "019114",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "01/31/82",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "70.00",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "os ORIGINAL INVOICE ~- OF . |\n: Ma MANNING, SELVAGE & LEE, INC.\nACCOUNTING DEPARTMENT\n99 PARK AVENUE, NEW YORK, N.Y. 10016\n. (212) 599-6900\n. lH TOBACCO INSTITUTE .\n‘ 2601 FLOWERS ROAD, SOUTH INVOICE NO. 9191414\n- SUITE 160\n\nATLANTA GA 30341 ;\n\n: ATTN: JOHN R. BANKHEAD INVOICE DATE: 94/91/82\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "019114",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "01/31/82",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "70.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "“~\n\nORIGINAL INVOICE.\n\nMANNING, SELVAGE & LEE, INC.\nACCOUNTING DEPARTMENT\n99 PARK AVENUE, NEW YORK, N.Y. 10016\n\n(212) 599-6300\nrue TOBACCO INSTITUTE\n2601 FLOWERS ROAD, SOUTH INVOICE NO. 919114\ngut TE 1460 .\nATLANTA GA 30341\n\nATTN: JOHN R. BANKHEAD INVOICE DATE: 94/31/82\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "019114",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "01/31/82",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "70.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "“\n\nca\n\nORIGINAL INVOICE.\n\nMANNING, SELVAGE & LEE, INC.\n\nACCOUNTING DEPARTMENT\n\n99 PARK AVENUE, NEW YORK, N.Y. 10016\n\n(212) 599-6900\n\nI THE TOBACCO INSTITUTE\n\n2601 FLOWERS ROAD, SOUTH\n\nSUITE 160\n\nINVOICE No-o1g144\n\nGA 30041\n\nATLANTA\n\nATTN: JOHN R. BANKHEAD\n\nINVOICE DATE: 01/31/82\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "019114",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "01/31/82",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "70.00",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "hjfp0094",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_number",
+                "ground_truth": "PR01-005651"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "JAN04/00"
+            },
+            {
+                "field": "due_date",
+                "ground_truth": "JAN24/00"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "31,000.00"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "Bozell Worldwide, Inc.\n\n40 WEST 23RD STREET\n\nNEW YORK, N¥ 10010-5201\n\nINVOICE DATE JANo4/00\n\nINVOICE PRO1-005651\n\nDUE DATE\n\nJAN24/00\n\nPAGE\n\n1\n\nCLIENT\n\nLRL\n\nLORILLARD TOBACCO COMPANY INC.\n\nLORILLARD TOBACCO COMPANY INC.\n\nPRODUCT\n\nYSPP YOUTH SMOKING PREVENTION PROG.\n\nYOUTH SMOKING PREVENTION PRGM.\n\n714 GREEN VALLEY RD, BOX 10529\n\nJOB NUM\n\nQ6020 Tracking Study-Benchmark\n\nPISCAL YR\n\n1999\n\nGREENSBORO NC\n\n27404\n\nATTN: VICTOR LINDSLEY\n\n—\n\nThis is a Final Bill\n\nInvoice Amt\n\nNon-Commissionable Charges\n\n31,000.00\n\n0.00\n\nCommissionable Charges\n\nAgency Commission\n\n0.00\n\n--\n\nween ne\n\nInvoice Amount\n\n31,000.00\n\nPLEASE PAY THIS AMOUNT 31,000.00\n\n@\n\n_ 9.00\n\nRemit To:\n\nPreviously Billed _\n\nInc.\n\nBOZELL WORLDWIDE,\n\nP.O. BOX 198261\n\nATLANTA, GA 30384-8261\n\nem\n\nClhig\n\nORIGINAL\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PR01-005651",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "JAN04/00",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "JAN24/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "31,000.00",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "vy °\nee Bozell Worldwide, Inc.\n40 WEST 23RD STREET\nNEW YORK, N¥ 10010-5201\n@ INVOICE DATE JAN04/00 INVOICE PRO1-005651\nDUE DATE JAN24/00 PAGE 1\nCLIENT . LRL LORILLARD TOBACCO COMPANY INC. LORILLARD TOBACCO COMPANY INC.\nPRODUCT YSPP YOUTH SMOKING PREVENTION PROG. YOUTH SMOKING PREVENTION PRGM.\neee ee ee pe =—74 4 CDUDON VATT.RVY PR ROY 10579\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PR01-005651",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "JAN04/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "JAN24/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "31,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "Bozell Worldwide, Inc.\n\n40 WEST 23RD STREET\nNEW YORK, N¥ 10010-5201\n\nINVOICE DATE JAN04/00 INVOICE PRO1-005651\nDUE DATE JAN24/00 PAGE 1\nCLIENT ° LRB LORTLLARD TOBACCO COMPANY INC. LORILLARD TOBACCO COMPANY INC.\n\nPRODUCT YSPP YOUTH SMOKING PREVENTION PROG. YOUTH SMOKING PREVENTION PRGM.\n— + 44 FDUON VATT.EVY PR ROY 19579\n\noS en mR mt mb dee MH\n\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PR01-005651",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "JAN04/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "JAN24/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "31,000.00",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "Bozell Worldwide, Inc.\n\n40 WEST 23RD STREET\n\nNEW YORK, N¥ 10010-5201\n\nINVOICE PRO1-005651\n\nINVOICE DATE JAN04/00\n\nPAGE\n\n1\n\nDUE DATE\n\nJAN24/00\n\nCLIENT\n\nLRL\n\nLORILLARD TOBACCO COMPANY INC\n\nLORILLARD TOBACCO COMPANY INC.\n\nYOUTH SMOKING PREVENTION PRGM.\n\nPRODUCT\n\noS\n\nYSPP YOUTH SMOKING PREVENTION PROG\n\nnme mt\n\nom\n\n+\n\n44 FDUON VATT.EVY PR ROY 19579\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "PR01-005651",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "JAN04/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "JAN24/00",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "31,000.00",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    },
+    {
+        "document_id": "rpbd0105",
+        "page": 1,
+        "ground_truth": [
+            {
+                "field": "Invoice_number",
+                "ground_truth": "00784"
+            },
+            {
+                "field": "Invoice_date",
+                "ground_truth": "12-03-91"
+            },
+            {
+                "field": "due_date",
+                "ground_truth": "12-15-91"
+            },
+            {
+                "field": "total_amount",
+                "ground_truth": "23,078.35"
+            }
+        ],
+        "experiments": {
+            "baseline_psm_11_full_page": {
+                "ocr_text": "wet\n\nww eA\n\n~\n\nMetropolitan Sunday Newspapers, Inc\n\nP.O. BOX 4674 GRAND CENTRAL STATION ¢ NEW YORK, N.Y. 10163\n\n(212) 689-8200 © FAX (212) 779-9795\n\nPAGE\n\n1\n\nLORWS TNC,\n\n(LORILLARD t2V)\n\nTRUE CIGARETTES\n\nCONTRACT NO.\n\nS33¢10\n\nINVOICE NO\n\n00784\n\n69442\n\nDATE\n\nLORTLLARD COMPANY\n\n44\n\nTERMS NET: DUE\n\n12-03~91\n\n002\n\nQNE FARK AVENUE\n\nL7TH FL\n\n12-15-91\n\nNEW YORK NEW YORK 10016\n\nATTNE\n\nEILEEN ANTONIELLO\n\nSUNDAY CARD\n\n4 COLOR\n\na\n\nBOSTON HERALT\n\n7710 FI\n\n12/01/91\n\n3441.00\n\n2924.85\n\nPHILADELPHIA INQUIRER 290\n\n7/40\n\nPe\n\nOPEN\n\n12/01/91,\n\n232 710-00\n\n20,153.50\n\nTOTAL\n\n275181.00\n\n23,078.35\n\nCASH DUTSCOUNT NOT APPLICABLE PLEASE PAY THIS AMOUNT\n\n23,978.35\n\nPLEASE PAY METRO DIRECT.\n\nos\n\neee\n\n—\n\n——\n\n—\n\nTe\n\nnL SRT: FE.\n\n=\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "00784",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12-03-91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "12-15-91",
+                        "exact_match": true
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "23,078.35",
+                        "exact_match": true
+                    }
+                ]
+            },
+            "experiment_psm_6_header": {
+                "ocr_text": "Meee i ee er\nTt Metropolitan Sunday Newspapers, Inc.\n. “P.O. BOX 4674 GRAND CENTRAL STATION ¢ NEW YORK, N.Y. 10163 © (212) 689-8200 © FAX (242) 779-9795\n. PAGE Ka\nLOEUS INC, CLORILLARB fv) TRUE CIGARETTES\nCONTRACT NO, SB39i0\nINVOICE NO. AWS A £04a°7\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "00784",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12-03-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "12-15-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "23,078.35",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_4_header": {
+                "ocr_text": "ene ee i\n\nmeg | Metropolitan Sunday Newspapers, Inc.\n\n. P.O. BOX 4674 GRAND CENTRAL STATION ® NEW YORK, N.Y. 10163 © (212) 689-8200 © FAX (212) 779-9795\n\nPAGE L\nLORWS TNC. CLORILLARD DIV) TRUE CIGARETTES\n\nCONTRACT NO, SZSPiL0\nINVOICE NO. AWS A £04a°7\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "00784",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12-03-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "12-15-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "23,078.35",
+                        "exact_match": false
+                    }
+                ]
+            },
+            "diagnostic_psm_11_header": {
+                "ocr_text": "ene ee i\n\noo\n\nMetropolitan Sunday Newspapers, Inc.\n\nP.O. BOX 4674 GRAND CENTRAL STATION ¢ NEW YORK, N.Y. 10163 © (212) 689-8200 © FAX (212) 779-9795\n\nPAGE\n\n1\n\nLORWS TNC,\n\nCLORILLARD LTV)\n\nTRUE CIGARETTES\n\nCONTRACT NO,\n\nINVOICE NO.\n\nFave wit? a\n\nS3Sip\n\n£04a°7\n",
+                "field_results": [
+                    {
+                        "field": "Invoice_number",
+                        "ground_truth": "00784",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "Invoice_date",
+                        "ground_truth": "12-03-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "due_date",
+                        "ground_truth": "12-15-91",
+                        "exact_match": false
+                    },
+                    {
+                        "field": "total_amount",
+                        "ground_truth": "23,078.35",
+                        "exact_match": false
+                    }
+                ]
+            }
+        }
+    }
+]

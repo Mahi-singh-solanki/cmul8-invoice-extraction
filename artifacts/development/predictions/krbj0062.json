@@ -1,0 +1,127 @@
+{
+    "document_id": "krbj0062",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    1066,
+                    931,
+                    1180,
+                    948
+                ],
+                "value": "95116",
+                "value_box": [
+                    1095,
+                    978,
+                    1157,
+                    997
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 76.0,
+                "block_num": 33,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    970,
+                    929,
+                    1018,
+                    946
+                ],
+                "value": "01/03/1996",
+                "value_box": [
+                    915,
+                    976,
+                    1029,
+                    996
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 32,
+                "line_num": 1
+            }
+        ],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    1252,
+                    932,
+                    1343,
+                    948
+                ],
+                "value": "31/03/1996",
+                "value_box": [
+                    1239,
+                    979,
+                    1354,
+                    999
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 34,
+                "line_num": 1
+            }
+        ],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    249,
+                    759,
+                    280,
+                    780
+                ],
+                "value": "Box 7566",
+                "value_box": [
+                    287,
+                    759,
+                    385,
+                    780
+                ],
+                "confidence": 95.5,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 26,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": [
+            {
+                "field": "total_tax_amount",
+                "detected_label": "TAX",
+                "label_box": [
+                    927,
+                    929,
+                    964,
+                    945
+                ],
+                "value": "01/03/1996",
+                "value_box": [
+                    915,
+                    976,
+                    1029,
+                    996
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 95.0,
+                "block_num": 32,
+                "line_num": 1
+            }
+        ]
+    }
+}

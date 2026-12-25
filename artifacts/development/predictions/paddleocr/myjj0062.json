@@ -1,0 +1,36 @@
+{
+    "document_id": "myjj0062",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [
+            {
+                "field": "amount_due",
+                "detected_label": "NET DUE",
+                "label_box": [
+                    556,
+                    1672,
+                    835,
+                    1702
+                ],
+                "value": "510",
+                "value_box": [
+                    267,
+                    1859,
+                    623,
+                    1894
+                ],
+                "confidence": 91.24,
+                "page": 1,
+                "label_confidence": 71.79,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 76.23
+            }
+        ],
+        "total_tax_amount": []
+    }
+}

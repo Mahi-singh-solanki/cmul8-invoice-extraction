@@ -1,0 +1,35 @@
+{
+    "document_id": "pkbf0145",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1369,
+                    256,
+                    1493,
+                    277
+                ],
+                "value": "88774",
+                "value_box": [
+                    1294,
+                    317,
+                    1384,
+                    338
+                ],
+                "confidence": 94.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 13,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

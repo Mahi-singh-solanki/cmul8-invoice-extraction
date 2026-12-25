@@ -1,0 +1,60 @@
+{
+    "document_id": "pjvh0129",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE NO",
+                "label_box": [
+                    267,
+                    846,
+                    477,
+                    878
+                ],
+                "value": "1553-1",
+                "value_box": [
+                    496,
+                    843,
+                    605,
+                    878
+                ],
+                "confidence": 99.85,
+                "page": 1,
+                "label_confidence": 99.67,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.4
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "PURCHASE ORDER NO",
+                "label_box": [
+                    498,
+                    777,
+                    906,
+                    809
+                ],
+                "value": "143 B",
+                "value_box": [
+                    498,
+                    777,
+                    906,
+                    809
+                ],
+                "confidence": 96.13,
+                "page": 1,
+                "label_confidence": 96.13,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.29
+            }
+        ],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

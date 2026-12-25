@@ -1,0 +1,60 @@
+{
+    "document_id": "fhhh0144",
+    "predictions": {
+        "Invoice_number": [],
+        "Invoice_date": [],
+        "due_date": [
+            {
+                "field": "due_date",
+                "detected_label": "DUE DATE",
+                "label_box": [
+                    719,
+                    282,
+                    1113,
+                    315
+                ],
+                "value": "AUGUST 20 1984",
+                "value_box": [
+                    719,
+                    282,
+                    1113,
+                    315
+                ],
+                "confidence": 96.75,
+                "page": 1,
+                "label_confidence": 96.75,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 97.72
+            }
+        ],
+        "Purchase_order": [],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "PLEASE PAY THIS AMOUNT",
+                "label_box": [
+                    933,
+                    1724,
+                    1302,
+                    1757
+                ],
+                "value": "1250.00",
+                "value_box": [
+                    1296,
+                    1726,
+                    1452,
+                    1750
+                ],
+                "confidence": 98.99,
+                "page": 1,
+                "label_confidence": 97.48,
+                "block_num": 0,
+                "line_num": 0,
+                "candidate_score": 99.7
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

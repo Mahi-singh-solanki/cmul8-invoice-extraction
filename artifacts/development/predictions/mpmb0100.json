@@ -1,0 +1,192 @@
+{
+    "document_id": "mpmb0100",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    786,
+                    181,
+                    882,
+                    201
+                ],
+                "value": "034 SAN BERNARDINO",
+                "value_box": [
+                    977,
+                    212,
+                    1209,
+                    228
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 96.0,
+                "block_num": 20,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    376,
+                    1892,
+                    463,
+                    1908
+                ],
+                "value": "-5652920-A1EAOOXAIGE",
+                "value_box": [
+                    401,
+                    1936,
+                    660,
+                    1952
+                ],
+                "confidence": 53.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 124,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    248,
+                    682,
+                    284,
+                    694
+                ],
+                "value": "01/20",
+                "value_box": [
+                    202,
+                    702,
+                    267,
+                    720
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 92.0,
+                "block_num": 40,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    350,
+                    682,
+                    386,
+                    694
+                ],
+                "value": "01/24",
+                "value_box": [
+                    319,
+                    703,
+                    382,
+                    719
+                ],
+                "confidence": 95.0,
+                "page": 1,
+                "label_confidence": 9.0,
+                "block_num": 40,
+                "line_num": 1
+            },
+            {
+                "field": "Invoice_date",
+                "detected_label": "DATE",
+                "label_box": [
+                    1070,
+                    1766,
+                    1097,
+                    1776
+                ],
+                "value": "01/24",
+                "value_box": [
+                    1091,
+                    1783,
+                    1160,
+                    1800
+                ],
+                "confidence": 75.0,
+                "page": 1,
+                "label_confidence": 88.0,
+                "block_num": 110,
+                "line_num": 1
+            }
+        ],
+        "due_date": [],
+        "Purchase_order": [
+            {
+                "field": "Purchase_order",
+                "detected_label": "P O",
+                "label_box": [
+                    197,
+                    180,
+                    231,
+                    209
+                ],
+                "value": "Box 2959, Winston-Salem,",
+                "value_box": [
+                    251,
+                    184,
+                    574,
+                    201
+                ],
+                "confidence": 88.33,
+                "page": 1,
+                "label_confidence": 72.0,
+                "block_num": 19,
+                "line_num": 1
+            }
+        ],
+        "total_amount": [
+            {
+                "field": "total_amount",
+                "detected_label": "INVOICE AMOUNT",
+                "label_box": [
+                    1378,
+                    1761,
+                    1501,
+                    1773
+                ],
+                "value": "17,069.73",
+                "value_box": [
+                    1395,
+                    1783,
+                    1507,
+                    1801
+                ],
+                "confidence": 70.0,
+                "page": 1,
+                "label_confidence": 82.0,
+                "block_num": 111,
+                "line_num": 1
+            },
+            {
+                "field": "total_amount",
+                "detected_label": "TOTAL",
+                "label_box": [
+                    191,
+                    1760,
+                    233,
+                    1773
+                ],
+                "value": "172",
+                "value_box": [
+                    274,
+                    1784,
+                    308,
+                    1799
+                ],
+                "confidence": 96.0,
+                "page": 1,
+                "label_confidence": 94.0,
+                "block_num": 107,
+                "line_num": 1
+            }
+        ],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}

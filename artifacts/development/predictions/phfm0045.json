@@ -1,0 +1,35 @@
+{
+    "document_id": "phfm0045",
+    "predictions": {
+        "Invoice_number": [
+            {
+                "field": "Invoice_number",
+                "detected_label": "INVOICE #",
+                "label_box": [
+                    1964,
+                    379,
+                    2154,
+                    409
+                ],
+                "value": "86237",
+                "value_box": [
+                    1847,
+                    472,
+                    1989,
+                    503
+                ],
+                "confidence": 93.0,
+                "page": 1,
+                "label_confidence": 93.0,
+                "block_num": 11,
+                "line_num": 1
+            }
+        ],
+        "Invoice_date": [],
+        "due_date": [],
+        "Purchase_order": [],
+        "total_amount": [],
+        "amount_due": [],
+        "total_tax_amount": []
+    }
+}
